@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-11-29 07:02 WIB (cloud heartbeat: 07:00 readout done; next poll 11/29 13:00; next retro ≈ 12/05)_
+_Last updated: 2026-11-29 08:01 WIB (cloud heartbeat: groundwork; 07:00 readout done; next poll 11/29 13:00; next retro ≈ 12/05)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -19,8 +19,8 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 ## Groundwork backlog (for quiet runs; must be useful even if no ask is ever applied)
 1. **WA script (M-001 site copy):** send-ready check vs live claims (800 / G6 / All-in). Page claims unchanged per 11/28 19:01 snapshot, so re-run only after any site change.
 2. **M-002 Incess 11/28–11/29 rows for 030:** at the 11/30 pull, read 030 as a count line vs the locked 11/21–11/27 rows (watch line if ≤ 1 lead in 11/28–11/29).
-3. **Research for the 12/05 criterion-2 re-date:** Dec–Jan Jakarta storage demand (year-end renovation/move season, Natal/Tahun Baru travel) from 2–3 public sources → one fact line in `2026-12-05_criterion1_path.md` facts list, labelled INFERRED. Useful whatever is applied.
-_(Done 11/28 22:02: WA script price lines vs the price scan → no copy edit, no "termurah", ~700rb objection routed to Reply B. Done 21:01: Jaksel price scan → Fab 197k/m³ ≈ Tiger 200k/m³, SpaceHub from 388k; fact in the 12/05 path. Done 20:02: 11/30 weekly Fab 5d pre-read 804,935 / 12 = 67.1k, R4 safe unless 11/28–11/29 spend > 335k. Done 19:01: 047/030 daily rows → 030 P(≤3) 4% real drop, 047 noise. Done 17:01: zero-action floor → BC drift ≈ Rp 100–160k/day at ≤ 95k, line in the 12/05 facts. Done 16:01: 12/05 one-paste `--paste`. Done 15:01: stale-default sweep. Dropped 11/28 retro: W3 guardrail one-paste = staging for the unapplied site ask.)_
+3. **12/05 criterion-2 message check:** re-read the pre-written A/B/C texts in `2026-12-05_criterion1_path.md` against the 3 new facts (zero-action floor, price position, flat Dec–Jan) and cut any line that implies waiting helps. Useful whatever is applied.
+_(Done 11/29 08:01: Dec–Jan seasonality → account Dec 85.3k / Jan 87.5k vs median 85.3k, flat demand, fact in the 12/05 path. Done 11/28 22:02: WA script price lines vs the price scan → no copy edit, no "termurah", ~700rb objection routed to Reply B. Done 21:01: Jaksel price scan → Fab 197k/m³ ≈ Tiger 200k/m³, SpaceHub from 388k; fact in the 12/05 path. Done 20:02: 11/30 weekly Fab 5d pre-read 804,935 / 12 = 67.1k, R4 safe unless 11/28–11/29 spend > 335k. Done 19:01: 047/030 daily rows → 030 P(≤3) 4% real drop, 047 noise. Done 17:01: zero-action floor → BC drift ≈ Rp 100–160k/day at ≤ 95k, line in the 12/05 facts. Done 16:01: 12/05 one-paste `--paste`. Done 15:01: stale-default sweep. Dropped 11/28 retro: W3 guardrail one-paste = staging for the unapplied site ask.)_
 
 ## Waiting on Alvian (asks live in OUTBOX "Needs you")
 - #1 BC Wave 0 (204 + 3-21 + N2). #2 Site W1 + W2 + who edits.
