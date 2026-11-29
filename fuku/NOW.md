@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-11-29 10:02 WIB (cloud heartbeat: groundwork; 07:00 readout done; next poll 11/29 13:00; next retro ≈ 12/05)_
+_Last updated: 2026-11-29 13:02 WIB (cloud heartbeat: 13:00 poll done; next poll 11/29 19:00; next retro ≈ 12/05)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -10,7 +10,7 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 
 ## Next actions (dated or triggered)
 1. **Every run:** INBOX/OUTBOX for "W0 done", "W1 W2 done", Kuningan answer.
-2. **Polls:** 11/29 07:00 done (0 log entries). Next = 11/29 13:00, then 19:00, then 11/30 07:00 readout (activity log + `w1w2_snapshot.py --no-save`).
+2. **Polls:** 11/29 07:00 + 13:00 done (0 log entries). Next = 11/29 19:00, then 11/30 07:00 readout (activity log + `w1w2_snapshot.py --no-save`).
 3. **"W1 W2 done" seen:** follow the 6-step runbook at the top of `w1w2_lift_template.md` (snapshot PASS → log → `w1w2_read.py day0 "<edit WIB>"` → d7/d14 `read --rows`).
 4. **"W0 done" seen in the log:** follow the 6-step runbook at the top of `2026-11-20_bc_cap_ladder_card.md` (log → re-base §D–§E → N2 check → daily: one BC ad-set pull → `bc_rest_inputs.py` → paste its `bc_ladder_read.py` line → d7 ladder / d14 N2). 201 = control (in `--rest`).
 5. **11/30–12/05 07:00 readouts** (11/29 run: 1d locked 112,727 / 2, 9 needed / 14.6 expected): after locking, run `fuku/bin/c1_closeout.py --locked <window spend> <leads> <days> --rate <latest 7d spend/day> --cpl <latest 7d CPL>` (12/05: add `--w1 <date|none> --lever <W0|W1|site> --paste` → prints the filled A/B/C OUTBOX block + MISSIONS line; re-check the "facts in every branch" list by hand) (window 11/28–12/04; rules in `2026-12-05_criterion1_path.md` close-out). Needs ≥ 11 leads at ~987k; P(miss) 12% *(calc)*.
@@ -35,7 +35,7 @@ _(Done 11/29 10:02: post-12/05 mission candidates → `fuku/missions_candidates_
 - Locks PEIKIRA: 11/22 208 0 · 11/23 650 0 · 11/24 242 0 · 11/25 28 0 · 11/26 143 0 · 11/27 0 0 · 11/28 14 0. BC: 11/22 96167 3 · 11/23 166269 1 · 11/24 145539 4 · 11/25 186123 2 · 11/26 178399 3 (relocked +193) · 11/27 127753 2 (relocked +211) · 11/28 112713 2. Model: `--peik 1285 0 --peik-cpl 190609 --bc 1012963 17 --p2 924806 8 --budget 650 --cap-throttled`.
 
 ## Open loops (current state, one line each)
-- Activity log (11/29 07:02): 0 entries since 11/28 19:00; no human edits since 11/15 00:42. Caps 105k / 94,250, all ACTIVE.
-- BC sliding 3 days at unchanged caps: 178.4k → 127.8k → 112.7k (11/26–11/28). 7d BC avg 144.7k/day *(calc)*. If < 100k/day on 11/29 too, pull BC ad sets at the 11/30 readout.
+- Activity log (11/29 13:02): 0 entries since 11/28 19:00; no human edits since 11/15 00:42. Caps 105k / 94,250, all ACTIVE.
+- BC sliding 3 days at unchanged caps: 178.4k → 127.8k → 112.7k (11/26–11/28). 7d BC avg 144.7k/day *(calc)*. 11/29 by 13:02: BC Rp 67,783 / 0 leads, linear pace ≈ 125k/day *(calc, INFERRED)*. If 11/29 locks < 100k, pull BC ad sets at the 11/30 readout.
 - Site (11/29 07:02 snapshot `--no-save`, unchanged, gate NOT MET): Jakarta Pusat ×9, Kelapa Gading ×2, 800.000 ×3, akan launching ×3. WA script NOT sent; page re-check 11/27 14:01 = no claim changed (gates: 800, G6, All-in).
 - Pixel (pulled 11/27): 11/16–11/25 PT VC 1,382 / Lead 49 = 3.55% *(calc)*; ~1,000 VC/week. Lift rule in `w1w2_lift_template.md` (11/27 section). W3 unreadable (MDE +21% at d14) → no-regret ship after W1/W2 d14, only if the field doesn't route.
