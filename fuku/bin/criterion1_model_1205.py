@@ -2,7 +2,7 @@
 # Judged window: 7d 11/28-12/04 (12/05 07:00 readout). Base = 7d 11/07-11/13 rates (tracker 11/14 row).
 # A lever live by 11/27 eve counts all 7 days; live later -> fewer days. BC flat. Run: python3 fuku/bin/criterion1_model_1205.py
 # Daily use (07:00 readout): pass the fresh 7d base + today's date, e.g.
-#   python3 fuku/bin/criterion1_model_1205.py --peik 1297 0 --peik-cpl 190609 --bc 985446 15 --budget 650 --cap-throttled --today 2026-11-28   (11/28 base; bump every 07:00)
+#   python3 fuku/bin/criterion1_model_1205.py --peik 1285 0 --peik-cpl 190609 --bc 1012963 17 --budget 650 --cap-throttled --today 2026-11-29   (11/29 base; bump every 07:00)
 # --budget = PEIKIRA daily SPEND for the window (re-base, added 2026-11-15): expected actual spend, not the CBO setting.
 #   CPLs stay the 7d CPLs (INFERRED: flat with spend under the bid cap). Default = PEIKIRA 7d spend / 7.
 # Added 2026-11-16 (lesson: two-part criterion): prints the assumed account spend/day next to the LWD

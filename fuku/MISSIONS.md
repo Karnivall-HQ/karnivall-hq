@@ -25,7 +25,7 @@
 - **Priority:** P0
 - **Deadline:** 2026-12-05 (30 days from 2026-11-05)
 - **Constraints:** **Propose-only.** Fuku never touches the ad account (no pauses, budget changes, or launches). Every change is proposed to Alvian as an apply-ready checklist, and **Alvian applies it himself**. The metric is the 7-day average CPL, never a single day.
-- **Status:** criterion 1 met, criterion 2 off track (11/28: 7d 11/21–11/27 CPL 65.8k ✅ on Rp 141k/day *(calc)*, BC 99.9% of spend; PEIKIRA ≈ Rp 0/day under the 105k caps; ADSET-3 closed as never delivered; BC W0 re-asked as 2 fields; site ask open)
+- **Status:** criterion 1 met, criterion 2 off track (11/29: 7d 11/22–11/28 CPL 59.7k ✅ on Rp 145k/day *(calc)*, BC 99.9% of spend; PEIKIRA ≈ Rp 0/day under the 105k caps; ADSET-3 closed as never delivered; BC W0 re-asked as 2 fields; site ask open)
 - **Strategy (Fuku, 2026-11-05):**
   1. *Diagnose* (now): ad-set/ad/placement/audience breakdown; find which ads, audiences, and placements produce leads ≤ Rp 95k.
   2. *Cut waste*: propose to Alvian which CTR-collapsed FAB ads and losing ad sets to pause, so spend concentrates in the winners (BC CBObass005-type setups at ~Rp 83k).
@@ -34,6 +34,7 @@
   5. Track daily in `fab_advertising/reports/m001_tracker.md` (spend, leads, 7d CPL).
   6. *Retro #6 (2026-11-28) score:* criterion 1 on track (P(miss) 12%), criterion 2 off track and will miss 12/05 in every case. Bottleneck = apply rate (0 asks applied, no human edit since 11/15). Change: no new staging for unapplied asks (incl. helper scripts); remaining week = daily close-out readouts + the pre-written 12/05 message; criterion-2 re-date is the 12/05 ask.
 - **Progress:**
+  - 2026-11-29 07:02: Readout: activity log 0 entries since 11/28 19:00 (W0 not applied; no human edit since 11/15). 11/28 BC Rp 112,713 / 2, PEIKIRA Rp 14; 11/27 BC relocked 127,753 (+211). 7d 11/22–11/28 **Rp 1,014,248 / 17 = 59.7k ✅** *(calc)*. Model 59.7k OK, LWD 12/03; criterion 2 144.6k MISS at 1M/day (cap-blocked). Close-out window day 1 locked 112,727 / 2 → needs 9 more in 6d, expected 14.6, P(miss) 5% *(calc)*. Site gate NOT MET. No new ask.
   - 2026-11-28 21:01: Groundwork: Jakarta self-storage price scan (`fab_advertising/reports/2026-11-28_jaksel_storage_price_scan.md`). Fab small 197k/m³ *(calc)* ≈ Tiger Half Cube 200k/m³: market price, not cheap; SpaceHub Thamrin from 388k. Copy = all-in/no deposit/free pickup, never "termurah"; 750 vs 800 gap (6.7%) ≈ gap to Tiger → W2 consistency matters. Fact added to 12/05 path.
   - 2026-11-28 17:01: Groundwork: criterion-2 zero-action floor. BC campaign weekly pull 09/28–11/27: since the last human edit (11/16–11/27) Rp 123.5k/day at 64.4k; best week ever 303.9k/day but at 101.3k ❌; best week at ≤ 95k = 160.8k/day (16% of leg) *(calc)*. Drift alone can't set a criterion-2 date → fact line added to the 12/05 facts list. No ask.
   - 2026-11-28 15:01: Groundwork (backlog #1, stale-default sweep in `fuku/bin/`): `criterion1_model_1205.py` --peik/--bc now required (defaults were the 11/07–11/13 base), usage line = 11/28 base; `gate_model_1120.py` marked RETIRED; `incess_r2.py` + `incess_r7.py` exit 1 after 11/30 (PRIOR = 11/16–11/22) unless `--allow-stale-prior`. Dry-runs: model 11/28 base unchanged (LWD 12/03), R7 33.9k exit 0, guard exit 1 ✓.
