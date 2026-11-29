@@ -102,12 +102,13 @@ if a.paste:
             print(f"MISSIONS: criterion 1 ✅ met 12/05 ({k(cpl)}); criterion 2 ❌ ({pct} of leg), new date {d['mid']} asked")
         else:
             print("> 👉 No honest date while nothing that adds volume is live: each week W1 waits = +7 days (from a 12/08 start: mid 02/23).")
+            print("> ⚠️ Waiting alone won't get there: with no team edit since 11/15, BC tops out ≈ Rp 100–160k/day at ≤ 95k, and last Dec–Jan was flat (85.3k / 87.5k), so no seasonal lift is coming *(INFERRED, account data)*.")
             print(f"> ❓ Apply {LEVER_TXT[a.lever]}? My recommendation: yes.")
             print(f"MISSIONS: criterion 1 ✅ met 12/05 ({k(cpl)}); criterion 2 ❌ ({pct} of leg), date not set (W1 not live)")
     else:
         ratio = base / PRE_RATE
         why = ("lead count: spend/day stayed within ±30% of 141k "
-               f"({ratio:.2f}x) *(calc)*, so the window simply drew too few leads") if 0.7 <= ratio <= 1.3 else (
+               f"({ratio:.2f}x) *(calc)*, so a Rp ~140k/day base drew too few leads; re-running the same week without a lever repeats the odds") if 0.7 <= ratio <= 1.3 else (
                f"spend moved to {ratio:.2f}x the 141k/day base *(calc)*: name the change from the activity log here (HAND EDIT)")
         print(f"> ⚠️ **[REPORT] 12/05 · M-001 deadline: both criteria ❌.** 7d Rp {s_lock:,.0f} / {l_lock} = {k(cpl)} vs 95k *(calc)*; spend {pct} of Rp 1M (Rp {base:,.0f}/day).")
         print(f"> Why: {why}.")

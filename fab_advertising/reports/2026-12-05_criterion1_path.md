@@ -89,11 +89,12 @@ Purpose: the 12/05 text is decided now, on today's facts, so on 12/05 only the n
 **Branch B · criterion 1 MET, W1 not live** (`--w1 none`)
 > Same first two lines as A, then:
 > 👉 No honest date while nothing that adds volume is live: each week W1 waits = +7 days (from a 12/08 start: mid ⟨02/23⟩).
+> ⚠️ Waiting alone won't get there: with no team edit since 11/15, BC tops out ≈ Rp 100–160k/day at ≤ 95k, and last Dec–Jan was flat (85.3k / 87.5k), so no seasonal lift is coming *(INFERRED, account data)*.
 > ❓ = the open volume lever as one line (W0 if still open, else W1), **no date ask** (rule 6). My recommendation: yes.
 
 **Branch C · criterion 1 MISSED** (exit verdict MISSED)
 > ⚠️ **[REPORT] 12/05 · M-001 deadline: both criteria ❌.** 7d Rp ⟨spend⟩ / ⟨leads⟩ = ⟨cpl⟩ vs 95k *(calc)*; spend ⟨%⟩ of Rp 1M.
-> Why: ⟨lead count vs CPL drift: lead count if spend/day stayed within ±30% of 141k, else name the change from the log⟩.
+> Why: ⟨lead count vs CPL drift: lead count if spend/day stayed within ±30% of 141k ("a Rp ~140k/day base drew too few leads; re-running the same week without a lever repeats the odds"), else name the change from the log⟩.
 > ❓ Move criterion 1 to 12/19 (window 12/12–12/18), same 95k, with ⟨W0 | site⟩ live that week? My recommendation: yes, only with the lever (rule 3).
 
 **Mission status line on 12/05 (MISSIONS.md):**
@@ -107,3 +108,5 @@ Purpose: the 12/05 text is decided now, on today's facts, so on 12/05 only the n
 
 **12/05 one-paste (11/28 16:01, cloud heartbeat):** branch text above is now printed filled by the script, so 12/05 needs no hand edit except a branch-C spend change (flagged "HAND EDIT").
 `python3 fuku/bin/c1_closeout.py --locked <spend> <leads> 7 --w1 <date|none> --lever <W0|W1|site> --paste` (`--lever` = the open volume lever; not needed for branch A). It picks A/B/C from the verdict, fills the OUTBOX block + the MISSIONS line; branch C "Why" = lead count if window spend/day is within ±30% of 141k (7d 11/21–11/27), else asks for the log change. Before pasting, still re-check the "facts that hold in every branch" list by hand. Also fixed: 0 leads printed "infk" → "n/a (0 leads)". Dry runs: A (15, 12/01) → 02/16 ✓; B (15, none, W0) ✓; C (9) lead-count Why ✓; C (0 leads, site) ✓; C (1.5M spend) → 1.52x HAND EDIT ✓; B/C without --lever → exit 1 ✓; 4 locked days + --paste → exit 1 ✓.
+
+**"Waiting helps" check (11/29 09:02, cloud heartbeat):** re-read A/B/C against the 3 new facts (zero-action floor, price position, flat Dec–Jan). No line claimed waiting helps, but two left room for it: B had no answer to "just wait" → added the ⚠️ line above (script + this file); C's "Why" read as bad luck ("simply drew too few leads") → now says the same week without a lever repeats the odds. A already ties the date to W1; price fact needs no message line (it routes to copy, not to the deadline). Script re-run: B prints the new line, C the new Why, A unchanged (0 hits) ✓.
