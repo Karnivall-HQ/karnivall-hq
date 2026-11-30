@@ -219,6 +219,7 @@
 - **Status:** in progress
 - **Strategy:** The cloud heartbeat runs it on the first Monday run (07:00 WIB). Turn it into a playbook after the first report.
 - **Progress:**
+  - 2026-11-30 09:02: 047 watch line checked (`fab_advertising/reports/2026-11-30_incess_047_postclick_check.md`): not post-click, not fatigue: link CTR 1.95 → 1.65%, Lead ÷ LPV 4.76 → 5.94% (noise), CPL 40.1k → 38.6k *(calc)*, freq falling, page unchanged. Weekly #4 label corrected. Rule for 12/07: link CTR < 1.5% and CPL > 40k → refresh brief, else close.
   - 2026-11-30 07:02: Weekly #4 shipped on time (`reports/weekly/2026-11-30.md`): Fab 73.4k ✅ (+12.9% WoW); Incess 33.8k (−10.5% WoW) → R2 placement watch CLOSED (FB 1.83× IG feed, 7d ≤ 35k), R7 picks CLOSED (32.9k); watch lines 047 38.6k (post-click, CTR −16%) and 030 47.0k (9 leads, recovering). 0 fatigue flags, same 4 disabled accounts, 1 human edit session (Markus 11/29). Both scripts ran first try on live data.
   - 2026-11-28 19:01: 047 + 030 daily rows 11/21–11/27 locked (prepull file, 19:01 section): 030 5d 3 leads vs 8.1 expected, P(≤ 3) 4% *(calc)* → real drop, CTR steady → watch line justified; 047 5d 22 vs 21.7 expected (P 58%) → noise, CTR 3.02% on 11/27 = back in range. Pointer added under R7 in the 11/30 weekly.
   - 2026-11-28 14:01: Retro #6 score: on track (3 weeklies shipped on time; 11/30 skeleton + both Incess scripts dry-run 11/28). No strategy change.

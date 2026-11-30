@@ -1,11 +1,11 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-11-30 08:02 WIB (quiet run: pixel split done; next polls 13:00, 19:00; next retro ≈ 12/05)_
+_Last updated: 2026-11-30 09:02 WIB (quiet run: Incess 047 check done; next polls 13:00, 19:00; next retro ≈ 12/05)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
 - **M-001 (P0):** 7d 11/23–11/29 **Rp 1,101,040 / 15 = 73.4k ✅** *(calc)*, Rp 157k/day, BC 99.9%. Close-out window 11/28–12/04: 2d locked Rp 295,894 / 3; needs 9 in 5d, expected 10.7, **P(miss) 26%** *(calc)* (was 5%). Model 73.3k OK, LWD 12/03. Criterion 2 projected MISS (15% of leg).
 - **Volume lever asked:** OUTBOX #1 = BC W0 (204 + 3-21 → 105k + N2), dated line 11/30. Week: 204 Rp 16,373 / 0, 3-21 Rp 41,586 / 1, 201 Rp 426,446 / 7 (38.8% of BC). 8-wk CPL ÷ cap 0.58 / 0.63 / 0.59 *(calc)*.
-- **M-002 (P1):** weekly #4 shipped 07:02. Incess 33.8k → R2 + R7 CLOSED; watch 047 38.6k (post-click), 030 47.0k (9 leads). Next weekly 12/07 (skeleton not built: build only on a quiet run after 12/05).
+- **M-002 (P1):** weekly #4 shipped 07:02. Incess 33.8k → R2 + R7 CLOSED; watch 047 38.6k (09:02: pre-click CTR softening, post-click up, CPL −3.6% WoW, not page/fatigue), 030 47.0k (9 leads). Next weekly 12/07 (skeleton not built: build only on a quiet run after 12/05).
 
 ## Next actions (dated or triggered)
 1. **Every run:** INBOX/OUTBOX for "W0 done", "W1 W2 done", Kuningan answer.
@@ -17,7 +17,7 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 
 ## Groundwork backlog (for quiet runs; must be useful even if no ask is ever applied)
 1. **Post-12/05 one-line asks check:** re-read `missions_candidates_post_1205.md` proposal line vs OUTBOX slots on 12/05 (3 asks max) — no other work on it before 12/05.
-2. **Incess 047 post-click watch (M-002):** 047 at 38.6k with CTR −16% — on a quiet run, pull its creative + destination and say whether it's fatigue or page (read-only; feeds weekly #5).
+2. **Weekly #5 (12/07) 047 line:** link CTR < 1.5% **and** CPL > 40k → refresh brief (propose-only, `meta-creative-build.md`); else close. Source `reports/2026-11-30_incess_047_postclick_check.md`.
 3. **WA script (M-001 site copy):** re-run the send-ready check only after any site change (page unchanged 11/30 07:02).
 
 ## Standing facts
