@@ -16,7 +16,7 @@ _Ad-account ask: #1 (W0). Old #2 (Ad015 + ADSET-3 min) parked 11/23: moot while 
 - **[REPORT] 2026-11-30 07:02 · 📊 Weekly #4 (11/23–11/29): Fab 7d CPL Rp 73.4k ✅ (+12.9% WoW) on Rp 157k/day (16% of the Rp 1M leg).** Rp 1,101,040 / 15 *(calc)*. BC 99.9% of spend; BC201 (runs free) carried 38.8% at 60.9k, the W0 pair got Rp 58k all week. PEIKIRA Rp 1,143 / 0. 1 human edit (Markus 11/29, tail pause), 0 asks applied, 0 fatigue flags, same 4 disabled accounts.
   - ⚠️ Criterion 1 close-out (window 11/28–12/04): needs 9 more leads in 5 days, expected 10.7 → **P(miss) 26%** (was 12% at the retro) *(calc)*. W0 is the only lever left; LWD 12/03.
   - 🚀 Incess: Rp 7.30M / 216 = **33.8k (−10.5% WoW)**: placement watch + pick watch both closed (no cut list). Watch: 047 38.6k (post-click, CTR −16%), 030 47.0k (small counts).
-  - Pixel: Form÷ViewContent 6.1% → 4.6% on an unchanged page (INFERRED page leak → ask #2). Report: `fab_advertising/reports/weekly/2026-11-30.md`.
+  - Pixel: Form÷ViewContent 6.1% → 4.6% on an unchanged page. _08:02 correction: day split says noise, not a page leak (forms 28 → 24, visits +17%, z 1.15) `fab_advertising/reports/2026-11-30_pixel_form_vc_split.md`. Ask #2 stands on the wrong area/price, not on this ratio._ Report: `fab_advertising/reports/weekly/2026-11-30.md`.
 
 - **[REPORT] 2026-11-28 14:01 · 🔧 Retro #6 (self-improvement, week 11/22–11/28).**
   - 🚀 Win: 7d CPL **65.8k ✅** (11/21–11/27, best yet); criterion 1 on track for 12/05: window needs ≥ 11 leads, expected 15, P(miss) 12% *(calc)*.

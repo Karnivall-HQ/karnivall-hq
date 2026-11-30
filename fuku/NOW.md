@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-11-30 07:02 WIB (cloud heartbeat: 07:00 readout + weekly #4 done; next polls 13:00, 19:00; next retro ≈ 12/05)_
+_Last updated: 2026-11-30 08:02 WIB (quiet run: pixel split done; next polls 13:00, 19:00; next retro ≈ 12/05)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -17,7 +17,7 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 
 ## Groundwork backlog (for quiet runs; must be useful even if no ask is ever applied)
 1. **Post-12/05 one-line asks check:** re-read `missions_candidates_post_1205.md` proposal line vs OUTBOX slots on 12/05 (3 asks max) — no other work on it before 12/05.
-2. **Pixel Form÷VC drop (6.1% → 4.6%, 11/23–11/29):** split by day/URL (`aggregation=url`) on a quiet run to see if it is one page/day or broad — evidence for ask #2, not new staging.
+2. **Incess 047 post-click watch (M-002):** 047 at 38.6k with CTR −16% — on a quiet run, pull its creative + destination and say whether it's fatigue or page (read-only; feeds weekly #5).
 3. **WA script (M-001 site copy):** re-run the send-ready check only after any site change (page unchanged 11/30 07:02).
 
 ## Standing facts
@@ -32,4 +32,4 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 - Activity log (11/30 07:02): last human edit = Markus 11/29 13:53 (13 BC tail ad sets paused, Rp 3,079 / 0 in 7d). W0 NOT applied. Caps 105k / 94,250 unchanged; campaigns ACTIVE.
 - BC daily 11/26–11/29: 178.4k → 127.8k → 112.7k → 183.1k: slide reversed on spend, but 1 lead on 11/29. CPL drift 59.7k → 73.4k in one day of window roll *(calc)*.
 - Site (11/30 snapshot `--no-save`, unchanged, gate NOT MET): Jakarta Pusat ×9, Kelapa Gading ×2, 800.000 ×1 visible / ×3 raw, akan launching ×1 / ×3. WA script NOT sent.
-- Pixel 11/23–11/29 (PT buckets): VC 1,010 / Form 46 / Lead 30 = 2.97%; prior 888 / 54 / 35 = 3.94% *(calc)*. Form→Lead flat (65%) → leak is pre-form.
+- Pixel Form÷VC drop 11/23–11/29 = noise + lighter traffic, NOT a page leak (forms 28 → 24, VC web +17%, z 1.15) *(calc)*: `reports/2026-11-30_pixel_form_vc_split.md`.
