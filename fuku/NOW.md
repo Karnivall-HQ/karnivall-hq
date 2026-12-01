@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-01 07:01 WIB (07:00 readout, re-base day 1 of Static Test 01; P(miss) 45% → W0 re-asked; next = 13:00 poll, 12/02 07:00 readout)_
+_Last updated: 2026-12-01 13:01 WIB (13:00 poll: 0 human edits, W0 not applied, test Rp 1,763; next = 19:00 poll, 12/02 07:00 readout)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -10,7 +10,7 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 
 ## Next actions (dated or triggered)
 1. **Every run:** INBOX/OUTBOX for "W0 done", "W1 W2 done", Kuningan answer.
-2. **Polls:** 13:00 + 19:00 today (log since 07:00 with limit ≥ 500, group by actor name; test spend so far). 12/02–12/05 07:00 readouts.
+2. **Polls:** 19:00 today (log since 07:00 with limit ≥ 500, group by actor name; test spend so far). 12/02–12/05 07:00 readouts.
 3. **12/02 07:00:** lock 12/01 = BC + PEIKIRA + **test**; read card rule 1 (test spend ÷ 3M, ad-set share > 50%) + rule 2 kills + rule 3 guard (> Rp 150k/day at > 113k CPL and P(miss) > 40% → if W0 still unapplied, the guard ask *replaces* nothing: keep one ask; choose the bigger lever and say why).
 4. **"W0 done" seen:** 6-step runbook at the top of `2026-11-20_bc_cap_ladder_card.md` (201 = control); re-base day per playbook §D.
 5. **"W1 W2 done" seen:** 6-step runbook at the top of `w1w2_lift_template.md`.
@@ -30,6 +30,7 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 - Locks (spend leads) PEIKIRA: 11/24 242 0 · 11/25 28 0 · 11/26 143 0 · 11/27 0 0 · 11/28 14 0 · 11/29 66 0 · 11/30 97 0. BC: 11/24 145539 4 · 11/25 186123 2 · 11/26 178399 3 · 11/27 127753 2 · 11/28 112717 2 · 11/29 183097 1 · 11/30 135373 0 (7d BC campaign row 1,069,033 = locks +32 relock drift). Test: 11/30 0.
 
 ## Open loops (current state, one line each)
-- Activity log (12/01 07:01): 0 human edits since 11/30 18:57; only Meta "started delivery" ×6 on the test. W0 NOT applied: 204 + 3-21 at 94,250, no N2.
+- Activity log (12/01 13:01): 0 human edits since 11/30 18:57; Meta "started delivery" on 19/20 test ads (13 more 07:16–12:19). W0 NOT applied: 204 + 3-21 at 94,250, no N2.
+- Today so far (13:00, part-day, not a lock): BC Rp 58,421 / 1 lead; test Rp 1,763 / 50 impr (cap-throttled); PEIKIRA Rp 0.
 - BC daily 11/26–11/30: 178.4k → 127.8k → 112.7k → 183.1k → 135.4k; leads 3, 2, 2, 1, 0. 11/30: 201 Rp 45.7k, 3-21 Rp 6.1k, 204 < Rp 1k.
-- Site (11/30 snapshot, unchanged, gate NOT MET): Jakarta Pusat ×9, Kelapa Gading ×2, 800.000 ×1 visible / ×3 raw. WA script NOT sent.
+- Site (12/01 13:01 curl, unchanged, gate NOT MET): Jakarta Pusat ×9, Kelapa Gading ×2, 800.000 ×1 visible / ×3 raw. WA script NOT sent.
