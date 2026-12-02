@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-02 13:01 WIB (13:00 poll: 0 human edits since 07:00; BC Rp 83,511 / 3 part-day; Fab Real group Rp 6,306 = cap-throttled; next = 19:00 poll)_
+_Last updated: 2026-12-02 19:02 WIB (19:00 poll: 0 human edits since 13:00; BC Rp 128,413 / 6 part-day ≥ the 4 needed; next = 12/03 07:00 lock)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -10,7 +10,7 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 
 ## Next actions (dated or triggered)
 1. **Every run:** INBOX/OUTBOX for "W1 W2 done", Kuningan answer, any reply on W0.
-2. **Polls:** 19:00 today; 12/03–12/05 07:00 readouts (+13:00/19:00). Group activity log by actor 1684366339 + 61594758338050.
+2. **Polls:** 12/03–12/05 07:00 readouts (+13:00/19:00). Group activity log by actor 1684366339 + 61594758338050.
 3. **12/03 07:00:** lock 12/02 = BC + PEIKIRA + test. Fab Real group (16 sets) read rules 1–3 of the 12/02 card + test card rules 2–3. `c1_closeout.py --locked <4d+12/02> <leads> 5 --rate <latest 7d/day> --cpl <latest 7d>`. P(miss) > 40% → re-raise W0 as one line (parked in OUTBOX), unless the Fab Real guard fired (then the bigger lever only, one ask).
 4. **"W1 W2 done" seen:** 6-step runbook at the top of `w1w2_lift_template.md`.
 5. **12/05 readout:** `c1_closeout.py ... --w1 <date|none> --lever <W0|W1|site> --paste` (W0 is parked, still the open lever name); re-check "facts in every branch" by hand. Rules in `2026-12-05_criterion1_path.md`. Mention the 12/01 BC restructure in the verdict.
@@ -30,5 +30,6 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 
 ## Open loops (current state, one line each)
 - W0 parked 12/02 (trigger gone). 204 + 3-21 still at 94,250, no N2. 082 cap 72,500 → 94,250 (12/01, Markus).
-- Today by 13:00 (part-day): BC Rp 83,511 / **3** (Fab Real group Rp 6,306 / 0, 7.6% of BC *(calc)*, max set Rp 1,254); test Rp 2,289 / 0; PEIKIRA 0. If 12/02 locks ≥ 3, close-out needs ≤ 1 in 12/03–12/04.
+- Today by 19:00 (part-day): BC Rp 128,413 / **6** (Fab Real group Rp 9,420 / 1 = Adset005, 7.3% of BC *(calc)*, max set Rp 1,459); test Rp 4,302 / 0; PEIKIRA 0. If 12/02 locks ≥ 4, criterion 1 close-out count is met; report as [WIN] only after the 07:00 lock.
+- Meta 17:51: PEIKIRA ads KENJI-013 v02 + KENJI-001 v03 → "Update Required" (4469003). Immaterial: PEIKIRA Rp 0/day under caps; mention in 12/07 weekly only.
 - Site (12/02 07:0x curl, unchanged): Jakarta Pusat ×9, Kelapa Gading ×2, 800.000 ×3 raw. WA script NOT sent. Ask #1 (W1+W2) open.
