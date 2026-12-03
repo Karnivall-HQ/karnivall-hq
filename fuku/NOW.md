@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-03 07:02 WIB (07:00 readout: 12/02 locked BC 152,553 / 6; criterion 1 window safe at 14 leads ≥ 12 needed)_
+_Last updated: 2026-12-03 08:02 WIB (quiet run: 12/05 close-out text de-staled; 07:00 readout: criterion 1 window safe at 14 ≥ 12 leads)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -13,12 +13,12 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 2. **Polls:** 12/03 13:00 + 19:00, 12/04 07/13/19, 12/05 07:00. Activity log by actor 1684366339 + 61594758338050. Kill rule 2 of the 12/02 card (≥ Rp 190k / 0 per set) at each.
 3. **Re-run `c1_closeout.py` only if** a day's spend > Rp 195k (1.3× rate). Criterion-1 guard (card rule 3) now moot: window can't miss on any realistic spend.
 4. **"W1 W2 done" seen:** 6-step runbook at the top of `w1w2_lift_template.md`.
-5. **12/05 readout:** `c1_closeout.py --locked <7d> --w1 none --lever site --paste` (W0 parked, trigger can no longer fire); check "facts in every branch" by hand. Rules `2026-12-05_criterion1_path.md`. Mention the 12/01 BC restructure. Then retro #7 (last 11/28).
+5. **12/05 readout:** `c1_closeout.py --locked <7d> --w1 none --lever site --paste` (W0 parked, trigger can no longer fire); check "facts in every branch" by hand (de-staled 12/03 08:02: team edits 11/29–12/01 now named; dry run B exit 0). Rules `2026-12-05_criterion1_path.md`. Mention the 12/01 BC restructure. Then retro #7 (last 11/28).
 
 ## Groundwork backlog (for quiet runs; must be useful even if no ask is ever applied)
-1. **12/05 close-out prep (quiet run 12/03–12/04):** re-read `2026-12-05_criterion1_path.md` + criterion-2 re-date message; fix any stale number with `sweep.sh` (no new staging files).
-2. **Post-12/05 one-line asks check:** `missions_candidates_post_1205.md` vs OUTBOX slots on 12/05 — not before.
-3. **Weekly #5 (12/07) 047 line:** link CTR < 1.5% **and** CPL > 40k → refresh brief (propose-only); else close. Source `reports/2026-11-30_incess_047_postclick_check.md`.
+1. **Post-12/05 one-line asks check:** `missions_candidates_post_1205.md` vs OUTBOX slots on 12/05 — not before.
+2. **Weekly #5 (12/07) 047 line:** link CTR < 1.5% **and** CPL > 40k → refresh brief (propose-only); else close. Source `reports/2026-11-30_incess_047_postclick_check.md`.
+3. **M-002 weekly 12/07 skeleton** (quiet run 12/06): headings + data pulls list only, numbers on 12/07.
 
 ## Standing facts
 - Re-scope or revised number → `fuku/bin/sweep.sh "<old>"` same run. Scripts/runbooks → `playbooks/fuku-scripts-and-runbooks.md`.

@@ -95,14 +95,14 @@ if a.paste:
     print("\n---- PASTE (OUTBOX M-001 latest report; re-check the 'facts in every branch' list first) ----")
     if met:
         print(f"> 📊 **[REPORT] 12/05 · M-001 deadline: criterion 1 ✅, criterion 2 ❌.**")
-        print(f"> ✅ 7d 11/28–12/04 Rp {s_lock:,.0f} / {l_lock} = **{k(cpl)}** vs 95k *(calc)*. ❌ {head2}. Reason: the 11/15 caps hold PEIKIRA at ≈ 0 and BC under 94,250; volume levers unapplied.")
+        print(f"> ✅ 7d 11/28–12/04 Rp {s_lock:,.0f} / {l_lock} = **{k(cpl)}** vs 95k *(calc)*. ❌ {head2}. Reason: bid caps, not budget: PEIKIRA (105k) ≈ Rp 0/day, BC's proven sets at 94,250, and the team's new 113k-capped sets (Static Test 01 + 16 Fab Real, 11/30–12/01) spent ≈ Rp 15k/day together on 12/02 *(calc)*; W0/W1/site unapplied.")
         if a.w1.lower() != "none":
             print(f"> 👉 With W1 live {w1.strftime('%m/%d')}: honest Rp 1M/day date mid **{d['mid']}** (good {d['good']}, low {d['low']}) *(calc, INFERRED hit rates)*.")
             print(f"> ❓ Set criterion 2's new deadline = {d['mid']} (depends on W1 staying live)? My recommendation: yes.")
             print(f"MISSIONS: criterion 1 ✅ met 12/05 ({k(cpl)}); criterion 2 ❌ ({pct} of leg), new date {d['mid']} asked")
         else:
             print("> 👉 No honest date while nothing that adds volume is live: each week W1 waits = +7 days (from a 12/08 start: mid 02/23).")
-            print("> ⚠️ Waiting alone won't get there: with no team edit since 11/15, BC tops out ≈ Rp 100–160k/day at ≤ 95k, and last Dec–Jan was flat (85.3k / 87.5k), so no seasonal lift is coming *(INFERRED, account data)*.")
+            print("> ⚠️ Waiting alone won't get there: with no cap change on BC's proven sets since 11/15 (the team's 11/29–12/01 edits added new capped sets, not volume), BC tops out ≈ Rp 100–160k/day at ≤ 95k, and last Dec–Jan was flat (85.3k / 87.5k), so no seasonal lift is coming *(INFERRED, account data)*.")
             print(f"> ❓ Apply {LEVER_TXT[a.lever]}? My recommendation: yes.")
             print(f"MISSIONS: criterion 1 ✅ met 12/05 ({k(cpl)}); criterion 2 ❌ ({pct} of leg), date not set (W1 not live)")
     else:
