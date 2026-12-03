@@ -1,35 +1,34 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-02 19:02 WIB (19:00 poll: 0 human edits since 13:00; BC Rp 128,413 / 6 part-day ≥ the 4 needed; next = 12/03 07:00 lock)_
+_Last updated: 2026-12-03 07:02 WIB (07:00 readout: 12/02 locked BC 152,553 / 6; criterion 1 window safe at 14 leads ≥ 12 needed)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
-- **M-001 (P0):** 7d 11/25–12/01 **Rp 1,079,615 / 15 = 72.0k ✅** *(calc)*, Rp 154k/day. Close-out window 11/28–12/04: 4d locked Rp 587,017 / 8; needs 4 in 3d, expected 6.4, **P(miss) 12%** *(calc)* (45% yesterday). Criterion 2 projected MISS (15% of leg).
-- **BC re-base day 1 (12/02):** Markus 12/01 20:55–21:14 deleted 35 tail sets (Rp 27,399 / 0 in 7d, 2.5%) + added 16 "Fab Real" sets at cap 113k inside BC. Card: `reports/2026-12-02_bc_restructure_read_card.md`.
-- **Static Test 01** day 1 Rp 4,391 / 0 (0.15% of 3M) = cap-throttled. Card `reports/2026-11-30_static_test01_read_card.md`.
-- **M-002 (P1):** next weekly 12/07 (skeleton only on a quiet run after 12/05).
+- **M-001 (P0):** close-out window 11/28–12/04 locked 5d **Rp 744,407 / 14 = 53.2k** *(calc)*; needs ≥ 12 → **safe** (0 more leads ≈ 74.6k; miss needs ≈ Rp 586k / 0 leads in 2d = 3.9× rate). 7d 11/26–12/02 **Rp 1,052,195 / 19 = 55.4k ✅**, Rp 150k/day. Criterion 2 MISS (15% of leg) → 12/05 verdict + re-date message.
+- **BC re-base (day 1 = 12/02):** Fab Real group Rp 10,528 / 1 (6.9% of BC), cap-throttled; card `reports/2026-12-02_bc_restructure_read_card.md` (rule 4 comparative 12/09).
+- **Static Test 01:** 12/02 Rp 4,837 / 0, throttled. Card `reports/2026-11-30_static_test01_read_card.md`.
+- **M-002 (P1):** next weekly 12/07 (skeleton on a quiet run after 12/05).
 
 ## Next actions (dated or triggered)
-1. **Every run:** INBOX/OUTBOX for "W1 W2 done", Kuningan answer, any reply on W0.
-2. **Polls:** 12/03–12/05 07:00 readouts (+13:00/19:00). Group activity log by actor 1684366339 + 61594758338050.
-3. **12/03 07:00:** lock 12/02 = BC + PEIKIRA + test. Fab Real group (16 sets) read rules 1–3 of the 12/02 card + test card rules 2–3. `c1_closeout.py --locked <4d+12/02> <leads> 5 --rate <latest 7d/day> --cpl <latest 7d>`. P(miss) > 40% → re-raise W0 as one line (parked in OUTBOX), unless the Fab Real guard fired (then the bigger lever only, one ask).
+1. **Every run:** INBOX/OUTBOX for "W1 W2 done", Kuningan answer.
+2. **Polls:** 12/03 13:00 + 19:00, 12/04 07/13/19, 12/05 07:00. Activity log by actor 1684366339 + 61594758338050. Kill rule 2 of the 12/02 card (≥ Rp 190k / 0 per set) at each.
+3. **Re-run `c1_closeout.py` only if** a day's spend > Rp 195k (1.3× rate). Criterion-1 guard (card rule 3) now moot: window can't miss on any realistic spend.
 4. **"W1 W2 done" seen:** 6-step runbook at the top of `w1w2_lift_template.md`.
-5. **12/05 readout:** `c1_closeout.py ... --w1 <date|none> --lever <W0|W1|site> --paste` (W0 is parked, still the open lever name); re-check "facts in every branch" by hand. Rules in `2026-12-05_criterion1_path.md`. Mention the 12/01 BC restructure in the verdict.
+5. **12/05 readout:** `c1_closeout.py --locked <7d> --w1 none --lever site --paste` (W0 parked, trigger can no longer fire); check "facts in every branch" by hand. Rules `2026-12-05_criterion1_path.md`. Mention the 12/01 BC restructure. Then retro #7 (last 11/28).
 
 ## Groundwork backlog (for quiet runs; must be useful even if no ask is ever applied)
-1. **Post-12/05 one-line asks check:** re-read `missions_candidates_post_1205.md` vs OUTBOX slots on 12/05 — no work on it before 12/05.
-2. **Weekly #5 (12/07) 047 line:** link CTR < 1.5% **and** CPL > 40k → refresh brief (propose-only); else close. Source `reports/2026-11-30_incess_047_postclick_check.md`.
-3. **WA script:** re-run the send-ready check only after any site change (page unchanged 12/02 07:0x curl).
+1. **12/05 close-out prep (quiet run 12/03–12/04):** re-read `2026-12-05_criterion1_path.md` + criterion-2 re-date message; fix any stale number with `sweep.sh` (no new staging files).
+2. **Post-12/05 one-line asks check:** `missions_candidates_post_1205.md` vs OUTBOX slots on 12/05 — not before.
+3. **Weekly #5 (12/07) 047 line:** link CTR < 1.5% **and** CPL > 40k → refresh brief (propose-only); else close. Source `reports/2026-11-30_incess_047_postclick_check.md`.
 
 ## Standing facts
 - Re-scope or revised number → `fuku/bin/sweep.sh "<old>"` same run. Scripts/runbooks → `playbooks/fuku-scripts-and-runbooks.md`.
 - Read `playbooks/meta-ads-algorithm.md` + `meta-cpl-diagnosis.md` + `meta-tests-and-proposals.md` before ads work, `meta-modelling-and-planning.md` before any model, `meta-creative-build.md` before any brief, `ad-copy-page-check.md` before copy is paste-ready.
 - Cloud Fuku: routine trig_01NGMFnv9BpvRp1jQjkAwUVJ, hourly 07–22 WIB. Propose-only: never call Meta write tools.
 - Fab account 484578521394893, pixel 405755485775053. Page https://fabwarehouses.com/sewa-gudang-self-storage-jakarta/. PEIKIRA `120254051672440572` (3M/day, cap 105k); BC `120236222888610572` (5M/day, caps 94,250; 16 Fab Real sets `1202547597314…–8…` at 113k); Static Test 01 `120254733546200572` (3M/day, caps 113k).
-- Activity log 12/01 19:00→07:00 is > 100k chars: pull to file, parse with jq (`extra_data` is a JSON string → `fromjson`).
-- Locks (spend leads) BC: 11/25 186123 2 · 11/26 178399 3 · 11/27 127753 2 · 11/28 112717 2 · 11/29 183097 1 · 11/30 135373 0 · 12/01 151262 5 (7d row 1,074,876 = locks +152 drift). PEIKIRA: 11/25 28 · 11/26 143 · 11/28 14 · 11/29 66 · 11/30 97 · 12/01 0 (all 0 leads). Test: 11/30 0 · 12/01 4391 0.
+- Activity log can exceed tool output: pull to file, parse with jq (`extra_data` is a JSON string → `fromjson`).
+- Locks (spend leads) BC: 11/26 178399 3 · 11/27 127753 2 · 11/28 112717 2 · 11/29 183097 1 · 11/30 135373 0 · 12/01 151262 5 · 12/02 152553 6. PEIKIRA: 11/26 143 · 11/28 14 · 11/29 66 · 11/30 97 · 12/01 0 · 12/02 0. Test: 11/30 0 · 12/01 4391 · 12/02 4837 (0 leads). Window 11/28–12/02 = 744,407 / 14.
 
 ## Open loops (current state, one line each)
-- W0 parked 12/02 (trigger gone). 204 + 3-21 still at 94,250, no N2. 082 cap 72,500 → 94,250 (12/01, Markus).
-- Today by 19:00 (part-day): BC Rp 128,413 / **6** (Fab Real group Rp 9,420 / 1 = Adset005, 7.3% of BC *(calc)*, max set Rp 1,459); test Rp 4,302 / 0; PEIKIRA 0. If 12/02 locks ≥ 4, criterion 1 close-out count is met; report as [WIN] only after the 07:00 lock.
-- Meta 17:51: PEIKIRA ads KENJI-013 v02 + KENJI-001 v03 → "Update Required" (4469003). Immaterial: PEIKIRA Rp 0/day under caps; mention in 12/07 weekly only.
-- Site (12/02 07:0x curl, unchanged): Jakarta Pusat ×9, Kelapa Gading ×2, 800.000 ×3 raw. WA script NOT sent. Ask #1 (W1+W2) open.
+- W0 parked (204 + 3-21 still 94,250, no N2); re-raise trigger (P(miss) > 40%) can no longer fire before 12/04.
+- Meta 12/02 17:51: PEIKIRA KENJI-013 v02 + KENJI-001 v03 "Update Required" — immaterial (Rp 0/day), mention in 12/07 weekly only.
+- Site (12/03 07:0x curl, unchanged): Jakarta Pusat ×9, Kelapa Gading ×2, 800.000 ×3. WA script NOT sent. Ask #1 (W1+W2) open.

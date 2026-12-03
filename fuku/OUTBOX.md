@@ -5,13 +5,12 @@
 
 ## Open
 
-- 🚀 **[WIN] 2026-12-02 07:01 · Criterion 1 back on track: 12/01 BC Rp 151,262 / 5 leads → close-out P(miss) 45% → 12%** *(calc)*. Window 11/28–12/04 locked 4d Rp 587,017 / 8; needs 4 more in 3 days, expected 6.4. 7d 11/25–12/01 **Rp 1,079,615 / 15 = 72.0k ✅** on Rp 154k/day *(calc)*. Criterion 2 still MISS (15% of the Rp 1M leg).
-  - 🔧 **Markus restructured BC last night (20:55–21:14):** deleted 35 dead tail ad sets (2.5% of BC 7d spend, 0 leads) and added **16 "Fab Real" ad sets at bid cap 113k** inside BC (real phone photos + story stickers = our winning style ✅; body still says "dari 800rb" like the old BC ads). All 16 delivering since midnight; Rp 2,958 by 07:00. 204 + 3-21 not touched. Read rules + guard: `fab_advertising/reports/2026-12-02_bc_restructure_read_card.md`.
-  - Static Test 01 day 1: Rp 4,391 / 136 impr = 0.15% of its Rp 3M budget *(calc)* → cap-throttled, guard not near.
-  - 👉 W0 ask **parked** (its trigger was P(miss) > 40%; now 12%, and a fresh BC change needs a clean read). Re-raised only if P(miss) > 40% at a readout before 12/04.
+- 🚀 **[WIN] 2026-12-03 07:02 · Criterion 1 is now safe: 12/02 BC Rp 152,553 / 6 leads → close-out window 11/28–12/04 locked 5d Rp 744,407 / 14 = 53.2k** *(calc)*. It needed ≥ 12 leads; it has 14 with 2 days left. Even at 0 leads on 12/03–12/04 at today's pace the window ends ≈ 74.6k ✅; a miss needs ≈ Rp 586k spend with 0 leads in 2 days (3.9× the current rate) *(calc)*. 7d 11/26–12/02 **Rp 1,052,195 / 19 = 55.4k ✅** on Rp 150k/day *(calc)*. Criterion 2 still MISS (15% of the Rp 1M leg); formal verdict + re-date message 12/05.
+  - 🔧 Markus's 16 "Fab Real" sets day 1: Rp 10,528 / 1 lead (6.9% of BC) *(calc)*, cap-throttled at 113k like the test; no kill rule near. Static Test 01 Rp 4,837 / 0; PEIKIRA Rp 0. 0 human edits since 12/01 21:14.
+  - 👉 Only open ask: site W1+W2 (page re-curled 07:0x: still "Jakarta Pusat" ×9, "800.000" ×3).
 
 ### Needs you (max 3, ranked)
-1. ❓ **[DECISION] 2026-11-13 → re-asked 11/23 · Site W1+W2 (10 min): "Jakarta Pusat" → "Jakarta Selatan" ×9 + FAQ "Rp 800.000" → 750?** Still unchanged today (curl 07:20). Paste-ready: §F of `fab_advertising/reports/2026-11-11_w1w2_paste_ready.md`. My recommendation: **yes**. Reply "W1 W2 done" + who edits.
+1. ❓ **[DECISION] 2026-11-13 → re-asked 11/23 · Site W1+W2 (10 min): "Jakarta Pusat" → "Jakarta Selatan" ×9 + FAQ "Rp 800.000" → 750?** Still unchanged (curl 12/03 07:0x). Paste-ready: §F of `fab_advertising/reports/2026-11-11_w1w2_paste_ready.md`. My recommendation: **yes**. Reply "W1 W2 done" + who edits.
 
 _Ad-account asks: none open (W0 parked 12/02). Old #2 (Ad015 + ADSET-3 min) parked 11/23: moot while the caps hold PEIKIRA at Rp 5k/day._
 
@@ -88,6 +87,11 @@ _Ad-account asks: none open (W0 parked 12/02). Old #2 (Ad015 + ADSET-3 min) park
 - **[FYI] 2026-11-05 · Questions only you can answer:** What is a lead worth for each business (close rate, deal value)? Which businesses does Karnivall run vs. serve as clients (Incess, Travell Fi, The North Case, GudangHub, Jinhe, Karnivall)? What is `fab_advertising/` (ad names use "FAB")?
 
 ## Resolved
+
+- 🚀 **[WIN] 2026-12-02 07:01 · Criterion 1 back on track: 12/01 BC Rp 151,262 / 5 leads → close-out P(miss) 45% → 12%** *(calc)*. Window 11/28–12/04 locked 4d Rp 587,017 / 8; needs 4 more in 3 days, expected 6.4. 7d 11/25–12/01 **Rp 1,079,615 / 15 = 72.0k ✅** on Rp 154k/day *(calc)*. Criterion 2 still MISS (15% of the Rp 1M leg).
+  - 🔧 **Markus restructured BC last night (20:55–21:14):** deleted 35 dead tail ad sets (2.5% of BC 7d spend, 0 leads) and added **16 "Fab Real" ad sets at bid cap 113k** inside BC (real phone photos + story stickers = our winning style ✅; body still says "dari 800rb" like the old BC ads). All 16 delivering since midnight; Rp 2,958 by 07:00. 204 + 3-21 not touched. Read rules + guard: `fab_advertising/reports/2026-12-02_bc_restructure_read_card.md`.
+  - Static Test 01 day 1: Rp 4,391 / 136 impr = 0.15% of its Rp 3M budget *(calc)* → cap-throttled, guard not near.
+  - 👉 W0 ask **parked** (its trigger was P(miss) > 40%; now 12%, and a fresh BC change needs a clean read). Re-raised only if P(miss) > 40% at a readout before 12/04. → **Resolved 12/03 07:02:** superseded by the 12/03 [WIN] (window locked safe).
 
 - ⚠️ **[RISK] 2026-11-30 19:01 · Markus launched a new campaign today: "FAB | Bid Cap | Static Test 01"**: 20 ad sets × 1 ad, Rp 3M/day CBO, bid cap **113k**, optimizing for pixel Lead, **starts 12/01 00:00**, inside the criterion-1 window (11/28–12/04). ✅ Copy + page check OK (750 headline, realistic home-clutter images = our winning style). 📊 If the cap throttles it like PEIKIRA → no effect (most likely, INFERRED). If it spends Rp 100k/day at 113k CPL → P(miss) 26% → 33%; at 300k/day → 53% *(calc)*. No ask now. Pre-set guard: if day 1 or day 2 spends > Rp 150k at > 113k CPL and P(miss) > 40%, I'll ask for one change: test CBO → Rp 100k/day until 12/05. Read card: `fab_advertising/reports/2026-11-30_static_test01_read_card.md`. _12/01 07:01: Meta started delivery on 6 of 20 ads overnight (03:43–06:24); spend Rp 158 by 07:00. No human edits since 18:57. Day-1 delivery read 12/02 07:00. The scenario P(miss)s above used the 26% base; base is now 45% (11/30: 0 leads). 13:01: 19/20 ads delivering, test Rp 1,763 by 13:00 (cap-throttled, guard not near); 0 human edits._ → **Resolved 12/02 07:01:** day 1 Rp 4,391 = 0.15% of budget (cap-throttled); superseded by the 12/02 [WIN] note.
 
