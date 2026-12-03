@@ -1,12 +1,12 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-03 14:01 WIB (13:00 poll: 0 human edits, BC part-day Rp 101,668 / 1; criterion 1 window safe at 14 ≥ 12)_
+_Last updated: 2026-12-03 15:02 WIB (quiet run: 12/07 weekly skeleton written; 13:00 poll 0 human edits, BC part-day Rp 101,668 / 1)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
 - **M-001 (P0):** close-out window 11/28–12/04 locked 5d **Rp 744,407 / 14 = 53.2k** *(calc)*; needs ≥ 12 → **safe** (0 more leads ≈ 74.6k; miss needs ≈ Rp 586k / 0 leads in 2d = 3.9× rate). 7d 11/26–12/02 **Rp 1,052,195 / 19 = 55.4k ✅**, Rp 150k/day. Criterion 2 MISS (15% of leg) → 12/05 verdict + re-date message.
 - **BC re-base (day 1 = 12/02):** Fab Real group Rp 10,528 / 1 (6.9% of BC), cap-throttled; card `reports/2026-12-02_bc_restructure_read_card.md` (rule 4 comparative 12/09).
 - **Static Test 01:** 12/02 Rp 4,837 / 0, throttled. Card `reports/2026-11-30_static_test01_read_card.md`.
-- **M-002 (P1):** next weekly 12/07 (skeleton on a quiet run after 12/05).
+- **M-002 (P1):** weekly #5 12/07: skeleton + run sheet ready `fab_advertising/reports/weekly/2026-12-07.md` (rules R1–R8 pre-set 12/03).
 
 ## Next actions (dated or triggered)
 1. **Every run:** INBOX/OUTBOX for "W1 W2 done", Kuningan answer.
@@ -17,8 +17,8 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 
 ## Groundwork backlog (for quiet runs; must be useful even if no ask is ever applied)
 1. **Post-12/05 one-line asks check:** `missions_candidates_post_1205.md` vs OUTBOX slots on 12/05 — not before.
-2. **Weekly #5 (12/07) 047 line:** link CTR < 1.5% **and** CPL > 40k → refresh brief (propose-only); else close. Source `reports/2026-11-30_incess_047_postclick_check.md`.
-3. **M-002 weekly 12/07 skeleton** (quiet run 12/06): headings + data pulls list only, numbers on 12/07.
+2. **Weekly #5 (12/07) 047 line:** now pre-set as R6 in the skeleton; apply on 12/07.
+3. **12/07 skeleton dry run** (quiet run 12/05–12/06): walk every ⟨…⟩ cell → run-sheet row; fill Known locks from each 07:00 readout.
 
 ## Standing facts
 - Re-scope or revised number → `fuku/bin/sweep.sh "<old>"` same run. Scripts/runbooks → `playbooks/fuku-scripts-and-runbooks.md`.
