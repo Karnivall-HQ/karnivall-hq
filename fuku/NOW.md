@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-04 07:01 WIB (07:00 readout: 12/03 locked; PEIKIRA paused by Markus 12/03 19:52)_
+_Last updated: 2026-12-04 13:01 WIB (13:00 poll: Markus set 13 PEIKIRA ads inactive 11:07, no effect; BC part-day 117,966 / 1)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -11,7 +11,7 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 
 ## Next actions (dated or triggered)
 1. **Every run:** INBOX/OUTBOX for "W1 W2 done", Kuningan answer.
-2. **Polls:** 12/04 13/19, 12/05 07:00. Activity log by actor 1684366339 + 61594758338050. Kill rule 2 of the 12/02 card (≥ Rp 190k / 0 per set): skip the per-set pull while the whole BC campaign < 190k or has leads.
+2. **Polls:** 12/04 19:00, 12/05 07:00. Activity log by actor 1684366339 + 61594758338050. Kill rule 2 of the 12/02 card (≥ Rp 190k / 0 per set): skip the per-set pull while the whole BC campaign < 190k or has leads.
 3. **12/05 07:00 readout:** lock 12/04 → full window 11/28–12/04. `c1_closeout.py --locked <7d> --w1 none --lever site --paste`; check "facts in every branch" by hand (PEIKIRA pause added 12/04). Rules `2026-12-05_criterion1_path.md`. Mention the 12/01 BC restructure + 12/03 PEIKIRA pause. Then retro #7 (last 11/28).
 4. **"W1 W2 done" seen:** 6-step runbook at the top of `w1w2_lift_template.md`.
 
@@ -29,5 +29,6 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 - Locks (spend leads) BC: 11/27 127753 2 · 11/28 112717 2 · 11/29 183097 1 · 11/30 135373 0 · 12/01 151262 5 · 12/02 152553 6 · 12/03 187967 2. PEIKIRA: 11/28 14 · 11/29 66 · 11/30 97 · 12/01 0 · 12/02 0 · 12/03 38. Test: 11/30 0 · 12/01 4391 · 12/02 4837 · 12/03 5343 (0 leads). Window 11/28–12/03 = 937,755 / 16.
 
 ## Open loops (current state, one line each)
+- 12/04 11:07 Markus (Power Editor) set 13 ads inside the 2 paused PEIKIRA sets (WAVE-PEIKIRA2, ADSET-3) to Inactive: follow-through of the 12/03 pause, Rp 0–215 7d → no re-base. 12/04 to 13:00: BC 117,966 / 1, Test 4,969 / 0.
 - W0 + both PEIKIRA asks resolved 12/04 (window over / campaign paused); none were applied.
 - Site (12/03 07:0x curl, unchanged): Jakarta Pusat ×9, Kelapa Gading ×2, 800.000 ×3. WA script NOT sent. Ask #1 (W1+W2) open.
