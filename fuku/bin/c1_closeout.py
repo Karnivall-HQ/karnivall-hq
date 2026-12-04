@@ -95,7 +95,7 @@ if a.paste:
     print("\n---- PASTE (OUTBOX M-001 latest report; re-check the 'facts in every branch' list first) ----")
     if met:
         print(f"> 📊 **[REPORT] 12/05 · M-001 deadline: criterion 1 ✅, criterion 2 ❌.**")
-        print(f"> ✅ 7d 11/28–12/04 Rp {s_lock:,.0f} / {l_lock} = **{k(cpl)}** vs 95k *(calc)*. ❌ {head2}. Reason: bid caps, not budget: PEIKIRA (105k) ≈ Rp 0/day, BC's proven sets at 94,250, and the team's new 113k-capped sets (Static Test 01 + 16 Fab Real, 11/30–12/01) spent ≈ Rp 15k/day together on 12/02 *(calc)*; W0/W1/site unapplied.")
+        print(f"> ✅ 7d 11/28–12/04 Rp {s_lock:,.0f} / {l_lock} = **{k(cpl)}** vs 95k *(calc)*. ❌ {head2}. Reason: bid caps, not budget: PEIKIRA (105k) ≈ Rp 0/day, then paused by the team 12/03 19:52, BC's proven sets at 94,250, and the team's new 113k-capped sets (Static Test 01 + 16 Fab Real, 11/30–12/01) spent ≈ Rp 15k/day together on 12/02 *(calc)*; W0/W1/site unapplied.")
         if a.w1.lower() != "none":
             print(f"> 👉 With W1 live {w1.strftime('%m/%d')}: honest Rp 1M/day date mid **{d['mid']}** (good {d['good']}, low {d['low']}) *(calc, INFERRED hit rates)*.")
             print(f"> ❓ Set criterion 2's new deadline = {d['mid']} (depends on W1 staying live)? My recommendation: yes.")
