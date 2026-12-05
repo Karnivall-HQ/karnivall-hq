@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-05 08:01 WIB (quiet run: 12/07 skeleton dry run)_
+_Last updated: 2026-12-05 09:01 WIB (quiet run: lead-value payback template)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -14,12 +14,12 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 3. **12/06 07:00 readout:** lock 12/05; Fab Real + test day rows; Known locks in the 12/07 skeleton.
 4. **12/07 07:00:** weekly #5 (R4 = copy the 12/05 verdict verbatim).
 5. **"W1 W2 done" seen:** 6-step runbook at the top of `w1w2_lift_template.md`.
-6. **M-003 yes:** build the lead-value sheet template + tagging guide from `fuku/missions_candidates_post_1205.md`.
+6. **M-003 yes:** template + export spec + tagging guide ready: `fab_advertising/reports/lead_value_payback_template.md` → send §5/§6 to the Fab team via Alvian.
 
 ## Groundwork backlog (for quiet runs; must be useful even if no ask is ever applied)
-1. **Lead-value payback sheet template** (one file; useful for Fab and Incess whether or not M-003 is approved; no data needed).
-2. **Weekly #5 R6 (047 line):** pre-set; apply on 12/07.
-3. **Price scan, Jakarta self-storage (Dec):** competitor list prices vs Fab 750/800, for M-003 payback + the W2 price question (research, no ask).
+1. **Weekly #5 R6 (047 line):** pre-set; apply on 12/07.
+2. **Price scan, Jakarta self-storage (Dec):** refresh the 11/28 scan (Tiger, SpaceHub, Digudang) for the payback template's price input + W2 (research, no ask).
+3. **M-005 groundwork:** read-only 12-month spend/CPL per dormant ad account → ranked one-pager (useful as an asset map even if never launched).
 
 ## Standing facts
 - Re-scope or revised number → `fuku/bin/sweep.sh "<old>"` same run. Pre-written text: re-pull every dated claim before pasting (retro #7).

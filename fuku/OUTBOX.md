@@ -17,6 +17,7 @@
    → **12/05 07:01:** still unchanged (curl: Pusat ×9, 800 ×1 + WA form ×1). Criterion 1 is met without it; it is now the cheapest lever for criterion 2 (more leads per click on the extra spend the 113k sets just started taking).
 
 2. ❓ **[DECISION] 2026-12-05 · Start M-003 "Fab lead value"?** You send an export of the last 60 days' WA leads/rentals (names can be hashed; I never need phone numbers) → by 01/15 I return close rate, months stayed and the max CPL that pays back in 2 months, and re-set M-001's 95k target from it. My recommendation: **yes**: criterion 2's real question is whether Rp 1M/day is worth buying, and only lead value answers it. Plan + 2 other candidates: `fuku/missions_candidates_post_1205.md`.
+   → **12/05 09:01 (no new ask):** template ready: at Rp 750k and ≥ 2 months stayed, 95k pays back in 2 months if **≥ 7.0% of leads rent** *(calc)*. Export columns + 5-question WA tagging guide: `fab_advertising/reports/lead_value_payback_template.md`.
 
 _Ad-account asks: none open (W0 + both PEIKIRA asks resolved 12/04; PEIKIRA paused by the team 12/03)._
 
