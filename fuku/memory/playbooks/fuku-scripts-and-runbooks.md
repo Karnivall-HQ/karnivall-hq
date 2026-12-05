@@ -13,6 +13,9 @@ Any time Fuku writes or changes a script in `fuku/bin/`, a runbook step in NOW.m
 7. **Before sizing or re-scoping a backlog item, grep MISSIONS progress + `reports/` for its code** (W3, W4, R7 …) and carry earlier verdicts and gates forward. (11/27: W3 was called "the bigger lever" though 11/11 had gated it on routing.)
 8. **Dry-run every new script on real rows + the edge cases** (L = 0, missing row, window unlocked) and hand-check one number before wiring it into a runbook. Exit codes match the printed verdict.
 
+- Step (retro #7): before pasting pre-written text, grep it for "since", "no ", "0 ", "unapplied", "≈ Rp" and re-pull each dated claim or number for the current window (12/03: "no edit since 11/15" was false; 12/05: "113k sets ≈ Rp 15k/day" had become 101.7k). sweep.sh only finds numbers you already know are old.
+- Step (retro #7): when a backlog date and a playbook timing disagree, the playbook wins.
+
 ## Quality bar
 A run 5 days from now can paste the runbook command as written and get today-correct output, or a loud error.
 

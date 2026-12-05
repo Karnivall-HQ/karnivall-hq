@@ -39,5 +39,11 @@ Any scenario table ("if X goes live by date D, 7d CPL ≈ …"), break-even for 
 5. **Branch labels carry the target's entry condition** ("revert (caps removed)"); re-check every label the run a recommendation changes (11/16). (Retro #5)
 6. **Chained templates hand off a dated state snapshot** (every setting the next card branches on); the downstream log window starts at it, not at the next readout (11/18). (Retro #5)
 
+## F. Capacity, external inputs (retro #7, 2026-12-05)
+- F1. Rp/day ceilings and drift floors come from the **campaign (or account) row**, all ad sets, never from an ad-set slice (11/28: a 4-set "8-week" pull covered ≈ 30% of BC).
+- F2. Seasonality: account monthly rows (`time_increment=monthly`, ≥ 12 months) first, web second; ID niches have no public seasonality data. Label INFERRED (1 year, mix changed).
+- F3. Competitor prices (ID self-storage): compare per m³ on the 2–3 operators that publish, INFERRED with n; use for copy angle ("all-in", never "termurah"), not for a pricing ask.
+- F4. A capped group that sat throttled can ramp with no edit in the log (12/04: Fab Real Rp 21k → 94k in a day at the same 113k cap). Treat it as delivery change, not a re-base; read it on the card's pre-written comparative date, not on the ramp day.
+
 ## Last validated
 2026-11-28 (Retro #6: A6–A7) · 2026-11-21 (Retro #5: A5, C4, E4–E6) · 2026-11-16 (Retro #4: §D, §E, C1 order) · 2026-11-14 · M-001 (11/20 gate brief, 12/05 criterion-1 path, ADSET-3 read card, weekly photo calendar).

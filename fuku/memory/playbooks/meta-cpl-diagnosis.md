@@ -25,5 +25,8 @@
 - **Empty creative `body`** (flexible/multi-image creatives): `ads_get_ad_preview` → curl `preview_url` → parse `"textData":{"primaryText":…}`. The destination URL isn't in either, so label it INFERRED (11/13). (Retro #3)
 - Test design, read rules and re-asks: see `meta-tests-and-proposals.md`.
 
+- Activity log (retro #7): poll by time window with `limit` ≥ 500; group by actor **name** + every known ID (Markus = 1684366339 and 61594758338050); big pulls → save to file, jq, `extra_data | fromjson`. `extra_data.campaign_id` can hold an **ad set** id: confirm with the object's own `campaign_id` before calling it a new campaign.
+- Funnel ratios (retro #7): before calling a ratio drop a leak, z-test it and say whether numerator or denominator moved (< 30 conversions/week → noise unless z > 2). Label pre- vs post-click only from link-CTR → LPV÷click → Lead÷LPV for both weeks in one pull.
+
 ## Output
 An apply-ready change list (exact object name + ID, current → proposed value, expected effect, revert rule) in OUTBOX, and a tracker row in `fab_advertising/reports/m001_tracker.md`.

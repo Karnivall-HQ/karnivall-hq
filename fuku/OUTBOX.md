@@ -5,13 +5,18 @@
 
 ## Open
 
-- 📊 **[REPORT] 2026-12-04 07:01 · Criterion 1 locked in: window 11/28–12/03 (6 of 7 days) Rp 937,755 / 16 = 58.6k** *(calc)*, needs ≥ 12 leads → **met**. Worst case today (12/04 at Rp 193k, 0 leads) ≈ 70.7k ✅ *(calc)*. 7d 11/27–12/03 **Rp 1,067,001 / 18 = 59.3k ✅** on Rp 152k/day *(calc)*. Criterion 2 MISS (15% of the Rp 1M leg); verdict + re-date message tomorrow 12/05.
-  - 🔧 12/03: BC Rp 187,967 / 2, Static Test 01 Rp 5,343 / 0, PEIKIRA Rp 38.
-  - ⚠️ **Markus paused the whole PEIKIRA campaign (+ 3 ad sets, 13 ads) 12/03 19:52.** No delivery effect (it spent Rp ~0/day under the 105k caps). My 2 old PEIKIRA asks are now moot → Resolved. W0 ask also closed (window over, not needed).
-  - 👉 Only open ask: site W1+W2.
+- 📊 **[REPORT] 2026-12-05 07:01 · M-001 deadline: criterion 1 ✅, criterion 2 ❌.**
+  - ✅ 7d 11/28–12/04 Rp 1,238,242 / 19 = **65.2k** vs 95k *(calc)*. Met by mix: BC ≈ 98% of spend.
+  - ❌ Spend Rp 176,892/day = **18% of Rp 1M** *(calc)*. Reason: bid caps, not budget (BC used ≈ 2–6% of its Rp 5M a day in the window *(calc)*). PEIKIRA (105k caps) ran ≈ Rp 0/day, then paused by the team 12/03; BC's proven sets stay at 94,250.
+  - 📊 New 12/04: the team's 113k-capped sets finally took spend: Fab Real group Rp 20,939 (12/03) → **Rp 93,659 / 0 leads** (12/04), Static Test 01 Rp 8,041 / 0 *(calc)*. That is why BC hit Rp 290,569 / 3. No edit in the log; Meta loosened delivery. Too early to judge: card rule 4 reads it 12/09 (pooled CPL vs the rest of BC).
+  - ⚠️ Waiting alone won't get there: BC's proven sets top out ≈ Rp 100–160k/day at ≤ 95k, and last Dec–Jan was flat (85.3k / 87.5k) *(INFERRED, account data)*. No honest criterion-2 date while no volume lever is live (from a 12/08 W1 start: mid 02/23 *(calc, INFERRED hit rates)*).
+  - 👉 The one ❓ today = Needs you #1 (site W1+W2). No date ask.
 
 ### Needs you (max 3, ranked)
 1. ❓ **[DECISION] 2026-11-13 → re-asked 11/23 · Site W1+W2 (10 min): "Jakarta Pusat" → "Jakarta Selatan" ×9 + FAQ "Rp 800.000" → 750?** Still unchanged (curl 12/03 07:0x). Paste-ready: §F of `fab_advertising/reports/2026-11-11_w1w2_paste_ready.md`. My recommendation: **yes**. Reply "W1 W2 done" + who edits.
+   → **12/05 07:01:** still unchanged (curl: Pusat ×9, 800 ×1 + WA form ×1). Criterion 1 is met without it; it is now the cheapest lever for criterion 2 (more leads per click on the extra spend the 113k sets just started taking).
+
+2. ❓ **[DECISION] 2026-12-05 · Start M-003 "Fab lead value"?** You send an export of the last 60 days' WA leads/rentals (names can be hashed; I never need phone numbers) → by 01/15 I return close rate, months stayed and the max CPL that pays back in 2 months, and re-set M-001's 95k target from it. My recommendation: **yes**: criterion 2's real question is whether Rp 1M/day is worth buying, and only lead value answers it. Plan + 2 other candidates: `fuku/missions_candidates_post_1205.md`.
 
 _Ad-account asks: none open (W0 + both PEIKIRA asks resolved 12/04; PEIKIRA paused by the team 12/03)._
 
@@ -22,12 +27,13 @@ _Ad-account asks: none open (W0 + both PEIKIRA asks resolved 12/04; PEIKIRA paus
   - 🚀 Incess: Rp 7.30M / 216 = **33.8k (−10.5% WoW)**: placement watch + pick watch both closed (no cut list). Watch: 047 38.6k (_09:02: pre-click CTR −15%, post-click up, CPL −3.6% WoW; not page, not fatigue_ `fab_advertising/reports/2026-11-30_incess_047_postclick_check.md`), 030 47.0k (small counts).
   - Pixel: Form÷ViewContent 6.1% → 4.6% on an unchanged page. _08:02 correction: day split says noise, not a page leak (forms 28 → 24, visits +17%, z 1.15) `fab_advertising/reports/2026-11-30_pixel_form_vc_split.md`. Ask #2 stands on the wrong area/price, not on this ratio._ Report: `fab_advertising/reports/weekly/2026-11-30.md`.
 
-- **[REPORT] 2026-11-28 14:01 · 🔧 Retro #6 (self-improvement, week 11/22–11/28).**
-  - 🚀 Win: 7d CPL **65.8k ✅** (11/21–11/27, best yet); criterion 1 on track for 12/05: window needs ≥ 11 leads, expected 15, P(miss) 12% *(calc)*.
-  - ⚠️ Miss: criterion 2 will miss 12/05 in every case (Rp 141k/day = 14% of the Rp 1M leg *(calc)*). And my own miss: I kept building read scripts for asks that weren't applied (broke my "stage less" rule).
-  - 🔧 Changed: 12 lessons → playbooks (new `fuku-scripts-and-runbooks.md`); new `fuku/bin/sweep.sh` finds stale numbers in live files (caught 1 in the 11/30 weekly today); "stage less" now bans helper scripts too.
-  - ❓ Need: **one** of the 2 asks above applied. #1 (W0, Markus ~10 min) is the only volume lever left before 12/05. 0 asks applied and no human edit since 11/15.
-  - 👉 Next week: 11/29–12/05 daily close-out readouts, 11/30 weekly, 12/05 verdict + criterion-2 re-date message (pre-written).
+- **[REPORT] 2026-12-05 07:01 · 🔧 Retro #7 (self-improvement, week 11/29–12/05).**
+  - 🚀 Win: **M-001 criterion 1 met on the deadline**: 7d 65.2k vs 95k on 19 leads *(calc)*.
+  - ⚠️ Miss: criterion 2 at 18% of Rp 1M; 0 of my asks applied in 3 weeks while the team made 5 edit sessions of its own. My own miss: a pre-written "≈ Rp 15k/day" line went stale and I caught it only by hand.
+  - 🔧 Changed: 10 lessons → playbooks (new modelling §F: capacity, seasonality, price scans, capped-group ramps); rule: re-pull every dated claim in pre-written text before pasting.
+  - ❓ Need: ask #1 (site, 10 min) and #2 (M-003 export).
+  - 👉 Next week: weekly #5 12/07; Static Test comparative 12/08 + Fab Real 12/09 → if ≤ 95k at volume, I propose a criterion-2 date from it.
+
 ## Parked
 
 > Still valid, not being pushed right now. Full detail kept so an ask can be re-raised as one line.
@@ -78,6 +84,18 @@ _Ad-account asks: none open (W0 + both PEIKIRA asks resolved 12/04; PEIKIRA paus
 - **[FYI] 2026-11-05 · Questions only you can answer:** What is a lead worth for each business (close rate, deal value)? Which businesses does Karnivall run vs. serve as clients (Incess, Travell Fi, The North Case, GudangHub, Jinhe, Karnivall)? What is `fab_advertising/` (ad names use "FAB")?
 
 ## Resolved
+
+- **[REPORT] 2026-11-28 14:01 · 🔧 Retro #6 (self-improvement, week 11/22–11/28).**
+  - 🚀 Win: 7d CPL **65.8k ✅** (11/21–11/27, best yet); criterion 1 on track for 12/05: window needs ≥ 11 leads, expected 15, P(miss) 12% *(calc)*.
+  - ⚠️ Miss: criterion 2 will miss 12/05 in every case (Rp 141k/day = 14% of the Rp 1M leg *(calc)*). And my own miss: I kept building read scripts for asks that weren't applied (broke my "stage less" rule).
+  - 🔧 Changed: 12 lessons → playbooks (new `fuku-scripts-and-runbooks.md`); new `fuku/bin/sweep.sh` finds stale numbers in live files (caught 1 in the 11/30 weekly today); "stage less" now bans helper scripts too.
+  - ❓ Need: **one** of the 2 asks above applied. #1 (W0, Markus ~10 min) is the only volume lever left before 12/05. 0 asks applied and no human edit since 11/15.
+  - 👉 Next week: 11/29–12/05 daily close-out readouts, 11/30 weekly, 12/05 verdict + criterion-2 re-date message (pre-written).
+
+- _(superseded 12/05 07:01 by the deadline report)_ 📊 **[REPORT] 2026-12-04 07:01 · Criterion 1 locked in: window 11/28–12/03 (6 of 7 days) Rp 937,755 / 16 = 58.6k** *(calc)*, needs ≥ 12 leads → **met**. Worst case today (12/04 at Rp 193k, 0 leads) ≈ 70.7k ✅ *(calc)*. 7d 11/27–12/03 **Rp 1,067,001 / 18 = 59.3k ✅** on Rp 152k/day *(calc)*. Criterion 2 MISS (15% of the Rp 1M leg); verdict + re-date message tomorrow 12/05.
+  - 🔧 12/03: BC Rp 187,967 / 2, Static Test 01 Rp 5,343 / 0, PEIKIRA Rp 38.
+  - ⚠️ **Markus paused the whole PEIKIRA campaign (+ 3 ad sets, 13 ads) 12/03 19:52.** No delivery effect (it spent Rp ~0/day under the 105k caps). My 2 old PEIKIRA asks are now moot → Resolved. W0 ask also closed (window over, not needed).
+  - 👉 Only open ask: site W1+W2.
 
 - 🚀 **[WIN] 2026-12-03 07:02 · Criterion 1 is now safe: 12/02 BC Rp 152,553 / 6 leads → close-out window 11/28–12/04 locked 5d Rp 744,407 / 14 = 53.2k** *(calc)*. It needed ≥ 12 leads; it has 14 with 2 days left. Even at 0 leads on 12/03–12/04 at today's pace the window ends ≈ 74.6k ✅; a miss needs ≈ Rp 586k spend with 0 leads in 2 days (3.9× the current rate) *(calc)*. 7d 11/26–12/02 **Rp 1,052,195 / 19 = 55.4k ✅** on Rp 150k/day *(calc)*. Criterion 2 still MISS (15% of the Rp 1M leg); formal verdict + re-date message 12/05.
   - 🔧 Markus's 16 "Fab Real" sets day 1: Rp 10,528 / 1 lead (6.9% of BC) *(calc)*, cap-throttled at 113k like the test; no kill rule near. Static Test 01 Rp 4,837 / 0; PEIKIRA Rp 0. 0 human edits since 12/01 21:14.

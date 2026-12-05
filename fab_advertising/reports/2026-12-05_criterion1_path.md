@@ -1,3 +1,5 @@
+> **12/05 07:01: USED.** Verdict branch B: criterion 1 MET 65.2k, criterion 2 18%. The "≈ Rp 15k/day" fact was stale on 12/05 (113k sets Rp 101.7k on 12/04) and was hand-edited in OUTBOX. File is closed; don't reuse its fact lines.
+
 # M-001 criterion 1 (7d CPL ≤ Rp 95k) by the 12/05 deadline: what still gets there
 
 > **11/27 16:02: sections below 11/27 are superseded (old levers, old LWD 11/29). Use "12/05 close-out" at the bottom + `fuku/bin/c1_closeout.py`.**

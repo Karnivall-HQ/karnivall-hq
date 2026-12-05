@@ -48,6 +48,9 @@ Any new ad, ad set, creative wave, bid-cap or structure change that Fuku propose
 - Stalled > 24h → one-line yes/no re-ask (CLAUDE.md Evolving rule); one push notification per re-ask per day.
 - **Before re-asking a bid-cap change, check it per ad set:** each row's 7d Rp/day and CPL ÷ cap. Drop a row whose spend jumped ≥ 3× at the same cap or whose CPL ÷ cap < 0.6 while it spends: the cap no longer binds there (BC201, 11/26). A campaign-level "spends 2–4% of budget" test is not enough. (Retro #6)
 
+- D-retro7a. Small-count close-outs (< 20 leads) swing on one window roll (59.7k → 73.4k, P(miss) 5% → 26% in a day): carry a P(miss) line, never "on track", and pre-set a re-ask trigger **plus** its park condition (trigger false again, or a structural change in the same campaign) and re-raise condition.
+- D-retro7b. A team edit that isn't the ask is still news: size it from 7d rows (status-only on < 1% of spend → no re-base; caps/budgets always re-base), then tie it to the open ask the same run.
+
 ## Quality bar
 Every proposal names: the lever type, the read rules (absolute + comparative), the window, and labels each number account data / *(calc)* / INFERRED.
 
