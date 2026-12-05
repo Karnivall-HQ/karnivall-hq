@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-05 10:01 WIB (quiet run: dormant-account 12m map → M-005 downgraded)_
+_Last updated: 2026-12-05 12:01 WIB (quiet run: payback template §8 external priors)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -14,11 +14,11 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 3. **12/06 07:00 readout:** lock 12/05; Fab Real + test day rows; Known locks in the 12/07 skeleton.
 4. **12/07 07:00:** weekly #5 (R4 = copy the 12/05 verdict verbatim).
 5. **"W1 W2 done" seen:** 6-step runbook at the top of `w1w2_lift_template.md`.
-6. **M-003 yes:** template + export spec + tagging guide ready: `fab_advertising/reports/lead_value_payback_template.md` → send §5/§6 to the Fab team via Alvian.
+6. **M-003 yes:** template + export spec + tagging guide + §8 external priors ready: `fab_advertising/reports/lead_value_payback_template.md` → send §5/§6 to the Fab team via Alvian.
 
 ## Groundwork backlog (for quiet runs; must be useful even if no ask is ever applied)
 1. **Weekly #5 R6 (047 line):** pre-set; apply on 12/07.
-2. **Price scan, Jakarta self-storage (Dec):** refresh the 11/28 scan (Tiger, SpaceHub, Digudang) for the payback template's price input + W2 (research, no ask).
+2. **Weekly #5 skeleton pre-fill:** write the M-003 line from payback §8 (95k pays back on lifetime at ≥ 1.44% close if stay ≥ 9 mo; 2-mo window needs 7.0%) so 12/07 only pastes numbers.
 3. **Incess 047 / 030 watch notes for weekly #5:** pull 11/30–12/06 per-ad CPL in the 12/07 readout call (no extra poll); pre-write the watch line format only.
 
 ## Standing facts

@@ -61,3 +61,29 @@ Minimum for a verdict: ≥ 50 leads (M-003 draft). Below that, report rented cou
 - With real inputs: read the 2-month column of §3 (or recompute §1) → that is the new M-001 CPL target; replace "95k" everywhere with `fuku/bin/sweep.sh "95k"`.
 - Criterion 2 question: Rp 1M/day is worth buying if the marginal CPL of the extra spend stays under the §1 max CPL, not under a guessed 95k (INFERRED).
 - Incess: same formula with order value × margin in place of price × months; needs its own inputs.
+
+## 8. External priors until the export arrives (added 2026-12-05 12:01 WIB, desk research)
+US/UK operator data only; nothing found for Indonesia. Use as a range, never as Fab's number.
+
+| Prior | Value | Source | Fit for Fab |
+|---|---|---|---|
+| Avg length of stay, all tenants | 18.5–19.3 mo (2026) | Sparefoot stats 03/2026; Storable Q1 2026 Pulse (as summarised by search) | weak: US, mixed commercial |
+| Residential tenants | 9–14 mo; military/students 4–6 mo | Self-Storage Almanac via Modern Storage Media | best match for Fab's small unit |
+| Stay < 3 months | 12% of tenants | Neighbor 2024 | |
+| Reservation lead → move-in | 42–67% | Cubby | much higher intent than a Meta form lead |
+| Call → rental | ≈ 35% | Storeganise | same caveat |
+
+### Break-even close rate on **lifetime** value (price 750k, one-off 150k) *(calc)*
+| Months stayed | Lifetime value / rental | 65.2k CPL | 95k CPL | 113k CPL |
+|---|---|---|---|---|
+| 4 (student-type) | Rp 2.85M | 2.29% | 3.33% | 3.96% |
+| 9 (residential low) | Rp 6.60M | 0.99% | **1.44%** | 1.71% |
+| 14 (residential high) | Rp 10.35M | 0.63% | 0.92% | 1.09% |
+| 19 (all-tenant avg) | Rp 14.10M | 0.46% | 0.67% | 0.80% |
+
+Reads (INFERRED):
+1. If Fab tenants stay anything like residential renters elsewhere (≥ 9 mo), 95k leads pay back over their life at **≥ 1 in 70 leads renting**. That bar is far below every published close rate, even discounting a Meta form lead to a tenth of a US reservation (4–7%).
+2. So the binding constraint is the **2-month payback window** (§4: 7.0% at 95k), i.e. cash timing, not lead value. If Alvian accepts a 6-month payback instead, the max CPL at 5% close is 218k (§3).
+3. This does not replace M-003: Fab's real close rate on WA leads could be < 1% (no visit, price shoppers). One export settles it. Until then, "95k is too expensive" has no support in any prior found.
+
+Sources: https://sparefoot.com/blog/self-storage-industry-statistics · https://www.modernstoragemedia.com/msm-exclusives/length-of-stay · https://www.neighbor.com/storage-blog/self-storage-industry-statistics/ · https://www.cubbystorage.com/blog/self-storage-reservation-conversion · https://storeganise.com/blog/self-storage-conversion-rate
