@@ -1,12 +1,12 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-05 09:01 WIB (quiet run: lead-value payback template)_
+_Last updated: 2026-12-05 10:01 WIB (quiet run: dormant-account 12m map → M-005 downgraded)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
 - **M-001 (P0):** deadline passed. Criterion 1 ✅ 65.2k (11/28–12/04, Rp 1,238,242 / 19). Criterion 2 ❌ 18% of Rp 1M, no date. Mission open until c2 holds or Alvian re-scopes. Keep tracking 7d (slip > 95k = report, not re-open).
 - **113k-capped groups ramping (no log edit):** 12/04 Fab Real Rp 93,659 / 0 (Adset013 45,930), Static Test 01 8,041 / 0. Comparatives: Static Test rule 4 **12/08**, Fab Real rule 4 **12/09**. If ≤ 95k at volume → propose a criterion-2 date from it (team-applied lever, no Fuku ask needed).
 - **M-002 (P1):** weekly #5 Mon 12/07, skeleton `fab_advertising/reports/weekly/2026-12-07.md` (dry-run 12/05 08:01, 13-row run sheet; Known locks to 12/04).
-- **M-003 proposed** (OUTBOX #2, lead value).
+- **M-003 proposed** (OUTBOX #2, lead value). M-005 downgraded 12/05 (dormant map: no cheaper-lead account).
 
 ## Next actions (dated or triggered)
 1. **Every run:** INBOX/OUTBOX for "W1 W2 done", M-003 answer, Kuningan answer.
@@ -19,7 +19,7 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 ## Groundwork backlog (for quiet runs; must be useful even if no ask is ever applied)
 1. **Weekly #5 R6 (047 line):** pre-set; apply on 12/07.
 2. **Price scan, Jakarta self-storage (Dec):** refresh the 11/28 scan (Tiger, SpaceHub, Digudang) for the payback template's price input + W2 (research, no ask).
-3. **M-005 groundwork:** read-only 12-month spend/CPL per dormant ad account → ranked one-pager (useful as an asset map even if never launched).
+3. **Incess 047 / 030 watch notes for weekly #5:** pull 11/30–12/06 per-ad CPL in the 12/07 readout call (no extra poll); pre-write the watch line format only.
 
 ## Standing facts
 - Re-scope or revised number → `fuku/bin/sweep.sh "<old>"` same run. Pre-written text: re-pull every dated claim before pasting (retro #7).

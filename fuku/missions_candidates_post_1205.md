@@ -23,6 +23,7 @@ _Sources: `fuku/memory/company.md`, `fab_advertising/reports/2026-11-05_meta_acc
 - **Gate:** don't start while OUTBOX #2 (site W1+W2) is unapplied. (Stage-less rule.)
 
 ### 3. M-005 · Dormant-business relaunch scan: pick the one worth a test (rank 3)
+- **12/05 10:0x: DOWNGRADED.** 12-month map done (`fab_advertising/reports/2026-12-05_dormant_accounts_12m_map.md`): 20 of 22 readable dormant accounts Rp 0; only Babycess (134.4k, Mar–Jul) and Kemitraan (92.2k, Dec–Jan) spent, both above Fab's 65.2k. No 'cheaper lead' case; a second business would be picked by lead value (M-003 method), not CPL.
 - **Goal:** 34 of 36 ad accounts spent Rp 0 in Oct–Nov (STATED, 11/05 scan): Jinhe Korean BBQ, GudangHub/OMO rental, Travell Fi brands, The North Case Sumobaby, Karnivall Venue/Rental. Find whether one of them has a cheaper lead than Fab today.
 - **Success criterion:** by 2027-01-31, a ranked one-pager of the dormant accounts (last-12-month spend, CPL, last active month, whether the business still operates) + **one** relaunch test card (≤ Rp 100k/day × 7 days, read rules written first) for the top pick. Launch itself = Alvian's call.
 - **Fuku can do alone:** read-only historic pulls per account (12 months), last creatives, landing-page checks (curl), test card.

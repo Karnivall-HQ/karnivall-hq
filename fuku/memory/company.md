@@ -25,6 +25,7 @@
 - Other connectors (Gmail, Calendar, Drive, Notion, Slack, ...) only after Alvian authorizes them on claude.ai
 
 ## Key numbers
+- 2026-12-05 dormant map (12/2025–11/2026): only Babycess Ad (wedding dress, Rp 32.7M / 243 = 134.4k, Mar–Jul 2026) and Kemitraan (Jinhe, Rp 3.6M / 39 = 92.2k, Dec–Jan) spent outside Fab + Incess; 20 others Rp 0. `fab_advertising/reports/2026-12-05_dormant_accounts_12m_map.md`
 - 2026-11-05 Meta, last 30d: Incess Ads Rp 21.8M → 633 leads @ Rp 34k (campaign OMO ADVLeads). Warehouse Storage Rp 12.3M → 93 leads @ ~Rp 133k. All other accounts Rp 0. Full scan: `fab_advertising/reports/2026-11-05_meta_account_scan.md`
 
 ## Fab website & tracking (2026-11-06 audit)
