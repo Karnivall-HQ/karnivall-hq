@@ -1,16 +1,16 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-05 12:01 WIB (quiet run: payback template §8 external priors)_
+_Last updated: 2026-12-05 13:01 WIB (13:00 poll + weekly #5 M-003 row)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
 - **M-001 (P0):** deadline passed. Criterion 1 ✅ 65.2k (11/28–12/04, Rp 1,238,242 / 19). Criterion 2 ❌ 18% of Rp 1M, no date. Mission open until c2 holds or Alvian re-scopes. Keep tracking 7d (slip > 95k = report, not re-open).
-- **113k-capped groups ramping (no log edit):** 12/04 Fab Real Rp 93,659 / 0 (Adset013 45,930), Static Test 01 8,041 / 0. Comparatives: Static Test rule 4 **12/08**, Fab Real rule 4 **12/09**. If ≤ 95k at volume → propose a criterion-2 date from it (team-applied lever, no Fuku ask needed).
+- **113k-capped groups ramping (no log edit):** 12/04 Fab Real Rp 93,659 / 0 (Adset013 45,930), Static Test 01 8,041 / 0. 12/05 to 13:00: Fab Real 81,196 / 1 (Adset013 52,590 / 1, first lead), test 8,241 / 0; Fab Real 12/02–12/05 206,469 / 2 *(calc, part-day)*. Comparatives: Static Test rule 4 **12/08**, Fab Real rule 4 **12/09**. If ≤ 95k at volume → propose a criterion-2 date from it (team-applied lever, no Fuku ask needed).
 - **M-002 (P1):** weekly #5 Mon 12/07, skeleton `fab_advertising/reports/weekly/2026-12-07.md` (dry-run 12/05 08:01, 13-row run sheet; Known locks to 12/04).
 - **M-003 proposed** (OUTBOX #2, lead value). M-005 downgraded 12/05 (dormant map: no cheaper-lead account).
 
 ## Next actions (dated or triggered)
 1. **Every run:** INBOX/OUTBOX for "W1 W2 done", M-003 answer, Kuningan answer.
-2. **Polls today:** 13:00 + 19:00 (activity log by time window, limit ≥ 500, both Markus IDs). Kill rule 2 per Fab Real / test set: ≥ Rp 190k / 0 or ≥ 285k / ≤ 1 → pause proposal (propose-only). Adset013 ≈ Rp 50k cumulative now.
+2. **Poll today:** 19:00 (13:00 done) (activity log by time window, limit ≥ 500, both Markus IDs). Kill rule 2 per Fab Real / test set: ≥ Rp 190k / 0 or ≥ 285k / ≤ 1 → pause proposal (propose-only). Adset013 102,135 / 1 cumulative (12/02–13:00) → far from 285k.
 3. **12/06 07:00 readout:** lock 12/05; Fab Real + test day rows; Known locks in the 12/07 skeleton.
 4. **12/07 07:00:** weekly #5 (R4 = copy the 12/05 verdict verbatim).
 5. **"W1 W2 done" seen:** 6-step runbook at the top of `w1w2_lift_template.md`.
@@ -18,8 +18,8 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 
 ## Groundwork backlog (for quiet runs; must be useful even if no ask is ever applied)
 1. **Weekly #5 R6 (047 line):** pre-set; apply on 12/07.
-2. **Weekly #5 skeleton pre-fill:** write the M-003 line from payback §8 (95k pays back on lifetime at ≥ 1.44% close if stay ≥ 9 mo; 2-mo window needs 7.0%) so 12/07 only pastes numbers.
-3. **Incess 047 / 030 watch notes for weekly #5:** pull 11/30–12/06 per-ad CPL in the 12/07 readout call (no extra poll); pre-write the watch line format only.
+2. **Incess 047 / 030 watch notes for weekly #5:** pull 11/30–12/06 per-ad CPL in the 12/07 readout call (no extra poll); pre-write the watch line format only.
+3. **Fab Real capacity read (team lever, no ask):** after the 12/06 lock, per-day Fab Real spend 12/03–12/05 vs 16 × 113k caps → is the ramp one set (Adset013 ≈ 64% of 12/05) or broad? Feeds the 12/09 criterion-2 date.
 
 ## Standing facts
 - Re-scope or revised number → `fuku/bin/sweep.sh "<old>"` same run. Pre-written text: re-pull every dated claim before pasting (retro #7).
@@ -31,5 +31,5 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 
 ## Open loops (current state, one line each)
 - Site (12/05 07:0x curl): Jakarta Pusat ×9, 800 ×1 + WA form ×1 → NOT MET. Ask #1 open since 11/13. WA script NOT sent.
-- Log 12/04 19:00 → 12/05 07:00: Meta only (Fab Real Ad005 delivered 06:40). Last human edit 12/04 11:07 (PEIKIRA ads inactive).
+- Log 12/04 19:00 → 12/05 13:00: Meta only (Fab Real Ad005 06:40, Ad008 11:06, Ad004 11:29 delivery starts). Last human edit 12/04 11:07 (PEIKIRA ads inactive).
 - Retro #7 done 12/05 07:01; next retro ≈ 12/12.
