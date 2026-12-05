@@ -1,16 +1,16 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-05 13:01 WIB (13:00 poll + weekly #5 M-003 row)_
+_Last updated: 2026-12-05 19:01 WIB (19:00 poll: no human edits; Fab Real 12/05 part-day 157,768 / 2)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
 - **M-001 (P0):** deadline passed. Criterion 1 ✅ 65.2k (11/28–12/04, Rp 1,238,242 / 19). Criterion 2 ❌ 18% of Rp 1M, no date. Mission open until c2 holds or Alvian re-scopes. Keep tracking 7d (slip > 95k = report, not re-open).
-- **113k-capped groups ramping (no log edit):** 12/04 Fab Real Rp 93,659 / 0 (Adset013 45,930), Static Test 01 8,041 / 0. 12/05 to 13:00: Fab Real 81,196 / 1 (Adset013 52,590 / 1, first lead), test 8,241 / 0; Fab Real 12/02–12/05 206,469 / 2 *(calc, part-day)*. Comparatives: Static Test rule 4 **12/08**, Fab Real rule 4 **12/09**. If ≤ 95k at volume → propose a criterion-2 date from it (team-applied lever, no Fuku ask needed).
+- **113k-capped groups ramping (no log edit):** 12/04 Fab Real Rp 93,659 / 0 (Adset013 45,930), Static Test 01 8,041 / 0. 12/05 to 19:00: Fab Real 157,768 / 2 (Adset013 109,489 / 2 = 69% of group), test 9,683 / 0, BC 284,924 / 5 (Fab Real 55%); Fab Real 12/02–12/05 283,041 / 3 *(calc, part-day)*. Comparatives: Static Test rule 4 **12/08**, Fab Real rule 4 **12/09**. If ≤ 95k at volume → propose a criterion-2 date from it (team-applied lever, no Fuku ask needed).
 - **M-002 (P1):** weekly #5 Mon 12/07, skeleton `fab_advertising/reports/weekly/2026-12-07.md` (dry-run 12/05 08:01, 13-row run sheet; Known locks to 12/04).
 - **M-003 proposed** (OUTBOX #2, lead value). M-005 downgraded 12/05 (dormant map: no cheaper-lead account).
 
 ## Next actions (dated or triggered)
 1. **Every run:** INBOX/OUTBOX for "W1 W2 done", M-003 answer, Kuningan answer.
-2. **Poll today:** 19:00 (13:00 done) (activity log by time window, limit ≥ 500, both Markus IDs). Kill rule 2 per Fab Real / test set: ≥ Rp 190k / 0 or ≥ 285k / ≤ 1 → pause proposal (propose-only). Adset013 102,135 / 1 cumulative (12/02–13:00) → far from 285k.
+2. **Polls 12/06:** 07:00 readout, ~13:00, ~19:00 (activity log by time window, limit ≥ 500, both Markus IDs). Kill rule 2 per Fab Real / test set: ≥ Rp 190k / 0 or ≥ 285k / ≤ 1 → pause proposal (propose-only). Adset013 159,034 / 2 cumulative (12/02–12/05 19:00) → rule 2 not hit (has 2 leads).
 3. **12/06 07:00 readout:** lock 12/05; Fab Real + test day rows; Known locks in the 12/07 skeleton.
 4. **12/07 07:00:** weekly #5 (R4 = copy the 12/05 verdict verbatim).
 5. **"W1 W2 done" seen:** 6-step runbook at the top of `w1w2_lift_template.md`.
@@ -31,5 +31,5 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 
 ## Open loops (current state, one line each)
 - Site (12/05 07:0x curl): Jakarta Pusat ×9, 800 ×1 + WA form ×1 → NOT MET. Ask #1 open since 11/13. WA script NOT sent.
-- Log 12/04 19:00 → 12/05 13:00: Meta only (Fab Real Ad005 06:40, Ad008 11:06, Ad004 11:29 delivery starts). Last human edit 12/04 11:07 (PEIKIRA ads inactive).
+- Log 12/04 19:00 → 12/05 19:00: Meta only (delivery starts + 16:14 billing Rp 942,390). Last human edit 12/04 11:07 (PEIKIRA ads inactive).
 - Retro #7 done 12/05 07:01; next retro ≈ 12/12.
