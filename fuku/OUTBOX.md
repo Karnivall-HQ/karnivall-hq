@@ -11,6 +11,7 @@
   - 📊 New 12/04: the team's 113k-capped sets finally took spend: Fab Real group Rp 20,939 (12/03) → **Rp 93,659 / 0 leads** (12/04), Static Test 01 Rp 8,041 / 0 *(calc)*. That is why BC hit Rp 290,569 / 3. No edit in the log; Meta loosened delivery. Too early to judge: card rule 4 reads it 12/09 (pooled CPL vs the rest of BC).
   - ⚠️ Waiting alone won't get there: BC's proven sets top out ≈ Rp 100–160k/day at ≤ 95k, and last Dec–Jan was flat (85.3k / 87.5k) *(INFERRED, account data)*. No honest criterion-2 date while no volume lever is live (from a 12/08 W1 start: mid 02/23 *(calc, INFERRED hit rates)*).
   - 👉 The one ❓ today = Needs you #1 (site W1+W2). No date ask.
+  - 📊 **12/06 07:01 (no new ask):** Fab Real 12/05 locked at Rp 220,603 / 2; 12/02–12/05 = Rp 345,729 / 3 = **115.2k**, above 95k but only 3 leads *(calc, small count)*. 70% of it is one set (Adset013). BC 7d 11/29–12/05 ≈ 68.9k at 22% of Rp 1M *(calc)*. Read stays 12/09.
 
 ### Needs you (max 3, ranked)
 1. ❓ **[DECISION] 2026-11-13 → re-asked 11/23 · Site W1+W2 (10 min): "Jakarta Pusat" → "Jakarta Selatan" ×9 + FAQ "Rp 800.000" → 750?** Still unchanged (curl 12/03 07:0x). Paste-ready: §F of `fab_advertising/reports/2026-11-11_w1w2_paste_ready.md`. My recommendation: **yes**. Reply "W1 W2 done" + who edits.
