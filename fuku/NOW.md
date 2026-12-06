@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-06 13:01 WIB (13:00 poll: log empty since 07:00; kill rule 2 not hit)_
+_Last updated: 2026-12-06 19:01 WIB (19:00 poll: log Meta-only since 07:00; kill rule 2 not hit; polls done for 12/06)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -10,7 +10,7 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 
 ## Next actions (dated or triggered)
 1. **Every run:** INBOX/OUTBOX for "W1 W2 done", M-003 answer, Kuningan answer.
-2. **Polls 12/06:** ~19:00 (07:00, 13:00 done) (activity log by time window, limit ≥ 500, both Markus IDs). Kill rule 2 per Fab Real / test set: ≥ Rp 190k / 0 or ≥ 285k / ≤ 1 → pause proposal (propose-only). Adset013 12/04–12/06 13:00 ≈ 305k / 3 *(calc, 12/06 partial 104,572 / 1)* → rule 2 not hit (3 leads); no other set > 20k today.
+2. **Polls 12/06 done (3/3).** Next poll = 12/07 07:00 readout. Kill rule 2 (≥ 190k / 0 or ≥ 285k / ≤ 1 per set): Adset013 12/02–12/06 19:00 = Rp 396,684 / 3 = 132.2k *(calc, partial; 12/06 191,689 / 1)* → not hit, but CPL > 95k and rising: lead the 12/07 weekly with it; read stays 12/09 rule 4.
 3. **12/07 07:00 readout:** lock 12/06 into the weekly skeleton (12/05 locks already pasted).
 4. **12/07 07:00:** weekly #5 (R4 = copy the 12/05 verdict verbatim).
 5. **"W1 W2 done" seen:** 6-step runbook at the top of `w1w2_lift_template.md`.
@@ -31,5 +31,5 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 
 ## Open loops (current state, one line each)
 - Site (12/05 07:0x curl): Jakarta Pusat ×9, 800 ×1 + WA form ×1 → NOT MET. Ask #1 open since 11/13. WA script NOT sent.
-- Log 12/04 19:00 → 12/06 13:00: Meta only (0 entries 07:00–13:00) (delivery starts + 12/05 16:14 billing Rp 942,390). Last human edit 12/04 11:07 (PEIKIRA ads inactive).
+- Log 12/04 19:00 → 12/06 19:00: Meta only (6 Fab Real "started delivery" 14:15–17:31 12/06) (delivery starts + 12/05 16:14 billing Rp 942,390). Last human edit 12/04 11:07 (PEIKIRA ads inactive).
 - Retro #7 done 12/05 07:01; next retro ≈ 12/12.
