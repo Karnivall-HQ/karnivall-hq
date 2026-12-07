@@ -34,6 +34,19 @@ Cell = **max CPL at 2-month payback / lifetime lead value**.
 | Rp 65.2k | M-001 7d 11/28–12/04 (STATED, OUTBOX 12/05) | **4.8%** | 10.9% |
 | Rp 95k | M-001 target | **7.0%** (6.6% at 800k) | 15.8% |
 | Rp 113k | Fab Real / Static Test bid cap | **8.4%** | 18.8% |
+| Rp 67.4k | M-001 7d 11/30–12/06, Rp 1,751,265 / 26 (weekly #5) | **5.0%** | 11.2% |
+| Rp 50.1k | Rest of BC 12/02–12/06, Rp 801,958 / 16 (weekly #5) | **3.7%** | 8.4% |
+| Rp 124.8k | **Fab Real group 12/02–12/06, Rp 623,944 / 5 (weekly #5): the marginal spend** | **9.2%** (8.6% at 800k) | 20.8% |
+
+### 4b. The marginal-spend line for the 12/09 read (added 2026-12-07 08:01 WIB) *(calc)*
+Criterion 2 is decided by the CPL of the *extra* spend (the 113k-capped Fab Real group), not the blended 7d CPL. Same inputs (750k, one-off 150k):
+
+| Payback window → | 2 mo | 6 mo | lifetime 4 mo stay | lifetime 9 mo | lifetime 14 mo |
+|---|---|---|---|---|---|
+| Close rate needed at **124.8k** | **9.2%** | 2.9% | 4.4% | 1.9% | 1.2% |
+| Close rate needed at 95k (for reference) | 7.0% | 2.2% | 3.3% | 1.4% | 0.9% |
+
+Read (INFERRED): at 124.8k the extra spend pays back in 2 months only if **≥ 1 in 11 leads rents** (vs 1 in 14 at 95k). On a 6-month payback it needs only 1 in 35. So if the 12/09 read lands > 95k, the honest answer is not "too expensive" but "depends on Fab's close rate and the payback window Alvian accepts" → the M-003 export (ask #2) is what turns the 12/09 number into a yes/no. 5 leads is a small count: treat 124.8k as a range, not a rate. Paste this line into the 12/09 OUTBOX outcome only after re-pulling the Fab Real CPL for 12/02–12/08.
 
 Read: if ≥ 1 in 14 leads rents for ≥ 2 months, the 95k target already pays back in 2 months, and the cap is not the limit on profit, only on volume (INFERRED). If customers stay 1 month, 95k needs 1 in 6 leads to rent: tight.
 

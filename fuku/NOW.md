@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-07 07:01 WIB (07:00 readout + weekly #5 shipped; poll 1 of 3 done)_
+_Last updated: 2026-12-07 08:01 WIB (groundwork: 124.8k payback line done; poll 1 of 3 done)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -14,12 +14,13 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 3. **12/08 07:00 readout:** lock 12/07; Static Test 01 rule 4 (card `fab_advertising/reports/2026-11-30_static_test01_read_card.md`).
 4. **12/09 07:00 readout:** Fab Real rule 4 (card `fab_advertising/reports/2026-12-02_bc_restructure_read_card.md`); outcome → OUTBOX one line (date ask or change list).
 5. **"W1 W2 done" seen:** 6-step runbook at the top of `w1w2_lift_template.md`.
-6. **M-003 yes:** `fab_advertising/reports/lead_value_payback_template.md` → send §5/§6 to the Fab team via Alvian.
+6. **12/09 outcome line:** re-pull Fab Real 12/02–12/08 CPL, then paste the §4b payback line (`lead_value_payback_template.md`) with it.
+7. **M-003 yes:** `fab_advertising/reports/lead_value_payback_template.md` → send §5/§6 to the Fab team via Alvian.
 
 ## Groundwork backlog (for quiet runs; must be useful even if no ask is ever applied)
-1. **Lead-value sensitivity at 124.8k:** add a row to `lead_value_payback_template.md` §3 (close rate needed for 124.8k to pay back in 2 months), so the 12/09 read has a payback line.
-2. **Weekly #6 skeleton (12/14):** only after 12/09; prior columns from 12/07; pixel rows via hourly WIB epochs (lesson 12/07).
-3. **Dec price/competitor scan refresh:** only if a copy claim needs it (11/28 scan stands).
+1. **Weekly #6 skeleton (12/14):** only after 12/09; prior columns from 12/07; pixel rows via hourly WIB epochs (lesson 12/07).
+2. **Dec price/competitor scan refresh:** only if a copy claim needs it (11/28 scan stands).
+3. **WA tagging guide → paste-ready WA message (ID)** from §6 of the payback template, so ask #2 can start the day it is answered.
 
 ## Standing facts
 - Re-scope or revised number → `fuku/bin/sweep.sh "<old>"` same run. Pre-written text: re-pull every dated claim before pasting.
