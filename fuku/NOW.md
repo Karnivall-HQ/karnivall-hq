@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-07 08:01 WIB (groundwork: 124.8k payback line done; poll 1 of 3 done)_
+_Last updated: 2026-12-07 09:01 WIB (groundwork: WA message §6b done; poll 1 of 3 done)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -15,12 +15,12 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 4. **12/09 07:00 readout:** Fab Real rule 4 (card `fab_advertising/reports/2026-12-02_bc_restructure_read_card.md`); outcome → OUTBOX one line (date ask or change list).
 5. **"W1 W2 done" seen:** 6-step runbook at the top of `w1w2_lift_template.md`.
 6. **12/09 outcome line:** re-pull Fab Real 12/02–12/08 CPL, then paste the §4b payback line (`lead_value_payback_template.md`) with it.
-7. **M-003 yes:** `fab_advertising/reports/lead_value_payback_template.md` → send §5/§6 to the Fab team via Alvian.
+7. **M-003 yes:** hand Alvian the §6b WA message (`lead_value_payback_template.md`); option B answers → read §4b as a range.
 
 ## Groundwork backlog (for quiet runs; must be useful even if no ask is ever applied)
 1. **Weekly #6 skeleton (12/14):** only after 12/09; prior columns from 12/07; pixel rows via hourly WIB epochs (lesson 12/07).
 2. **Dec price/competitor scan refresh:** only if a copy claim needs it (11/28 scan stands).
-3. **WA tagging guide → paste-ready WA message (ID)** from §6 of the payback template, so ask #2 can start the day it is answered.
+3. **Retro #8 prep (≈ 12/12):** score M-001/M-002 against criteria from journal 12/06–12/11; no new staging.
 
 ## Standing facts
 - Re-scope or revised number → `fuku/bin/sweep.sh "<old>"` same run. Pre-written text: re-pull every dated claim before pasting.

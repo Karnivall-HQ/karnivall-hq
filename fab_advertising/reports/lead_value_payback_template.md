@@ -70,6 +70,27 @@ Minimum for a verdict: ≥ 50 leads (M-003 draft). Below that, report rented cou
 4. Tanggal mulai sewa + ukuran unit + harga yang dibayar
 5. Tanggal selesai sewa (diisi saat keluar)
 
+### 6b. Paste-ready WA message for Alvian → Fab team (ID; added 2026-12-07 09:01 WIB; DRAFT, nothing sent)
+Use the day ask #2 is answered "yes". Option A is the full export (§5); option B is the 5-minute fallback if they have no sheet.
+
+> Halo tim Fab 🙏 Mau minta bantuan data kecil untuk hitung berapa biaya iklan per lead yang masih untung.
+>
+> **A. Kalau ada catatan/sheet chat WA 60 hari terakhir:** tolong kirim per lead: tanggal chat, sumber (iklan IG/FB · Google · teman · lainnya), sudah survei (Y/N), jadi sewa (Y/N), tanggal mulai + selesai sewa (kosong kalau masih sewa), ukuran unit, harga dibayar, kode promo. Nama dan nomor HP **tidak perlu**, hapus saja.
+>
+> **B. Kalau tidak ada catatan, cukup 4 angka ini (perkiraan boleh):**
+> 1. Berapa chat WA masuk dari iklan dalam 60 hari terakhir (sejak ±8 Oktober)?
+> 2. Dari situ, berapa yang jadi sewa?
+> 3. Rata-rata penyewa sewa berapa bulan?
+> 4. Harga yang benar-benar dibayar: 750rb (FAB750) atau 800rb?
+>
+> **Mulai hari ini**, untuk tiap chat baru, tolong balas/catat 1 baris ini di sheet atau grup:
+> `tgl | sumber | survei Y/N | sewa Y/N (alasan kalau tidak) | mulai, ukuran, harga | selesai`
+> Contoh: `07/12 | IG iklan | Y 09/12 | Y | 10/12, kecil, 750rb | -`
+>
+> Terima kasih! 🙌
+
+How each option is read: A → §5 rules (≥ 50 leads for a rate). B → Q2 ÷ Q1 is a close-rate *estimate*; report it as "≈ X of Y" + range, never as a rate (small-count rule), then read §4b with it. Q4 also closes the 750 vs 800 question in Parked.
+
 ## 7. How it is used
 - With real inputs: read the 2-month column of §3 (or recompute §1) → that is the new M-001 CPL target; replace "95k" everywhere with `fuku/bin/sweep.sh "95k"`.
 - Criterion 2 question: Rp 1M/day is worth buying if the marginal CPL of the extra spend stays under the §1 max CPL, not under a guessed 95k (INFERRED).
