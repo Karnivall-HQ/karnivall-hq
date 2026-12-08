@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-08 07:01 WIB (readout done: 12/07 locked, Static Test 01 rule 4 = cap-throttled; log 0 entries)_
+_Last updated: 2026-12-08 14:01 WIB (poll 2/3: log 0 entries, kill rule not hit; 07:00 readout: 12/07 locked, Static Test 01 = cap-throttled)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -10,7 +10,7 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 
 ## Next actions (dated or triggered)
 1. **Every run:** INBOX/OUTBOX for "W1 W2 done", M-003 answer, Kuningan answer.
-2. **Polls 12/08:** ~13:00, ~19:00 (07:00 done). Kill rule 2: ≥ 190k / 0 or ≥ 285k / ≤ 1 per set.
+2. **Polls 12/08:** ~19:00 (07:00 + 13:00 done). Kill rule 2: ≥ 190k / 0 or ≥ 285k / ≤ 1 per set.
 3. **12/09 07:00 readout:** Fab Real rule 4 (card `fab_advertising/reports/2026-12-02_bc_restructure_read_card.md`); outcome → OUTBOX one line (date ask or change list).
 4. **"W1 W2 done" seen:** 6-step runbook at the top of `w1w2_lift_template.md`.
 5. **12/09 outcome line:** re-pull Fab Real 12/02–12/08 CPL, then paste the §4b payback line (`lead_value_payback_template.md`) with it.
