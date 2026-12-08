@@ -12,6 +12,7 @@
   - ⚠️ Waiting alone won't get there: BC's proven sets top out ≈ Rp 100–160k/day at ≤ 95k, and last Dec–Jan was flat (85.3k / 87.5k) *(INFERRED, account data)*. No honest criterion-2 date while no volume lever is live (from a 12/08 W1 start: mid 02/23 *(calc, INFERRED hit rates)*).
   - 👉 The one ❓ today = Needs you #1 (site W1+W2). No date ask.
   - 📊 **12/06 07:01 (no new ask):** Fab Real 12/05 locked at Rp 220,603 / 2; 12/02–12/05 = Rp 345,729 / 3 = **115.2k**, above 95k but only 3 leads *(calc, small count)*. 70% of it is one set (Adset013). BC 7d 11/29–12/05 ≈ 68.9k at 22% of Rp 1M *(calc)*. Read stays 12/09.
+  - 📊 **12/08 07:01 (no new ask):** Static Test 01 read (7 full days): Rp 43,425 / 0 = 0.21% of its Rp 3M → **cap-throttled, not a volume lever at 113k** *(calc)*. Fab Real 12/07 242,489 / 4 → 12/02–12/07 **96.3k** on 9 leads (was 124.8k), still ≈ 2× the rest of BC (50.5k) *(calc, projected; read 12/09)*. 7d account 61.6k at 28% of Rp 1M.
 
 ### Needs you (max 3, ranked)
 1. ❓ **[DECISION] 2026-11-13 → re-asked 11/23 · Site W1+W2 (10 min): "Jakarta Pusat" → "Jakarta Selatan" ×9 + FAQ "Rp 800.000" → 750?** Still unchanged (curl 12/03 07:0x). Paste-ready: §F of `fab_advertising/reports/2026-11-11_w1w2_paste_ready.md`. My recommendation: **yes**. Reply "W1 W2 done" + who edits.

@@ -38,3 +38,9 @@ Base: 2 days locked Rp 295,894 / 3; 11/30–12/04 BC at Rp 157,291/day and 73.4k
 
 ## Criterion 2 (Rp 1M/day)
 This is the first lever since 11/15 that could move volume: a Rp 3M CBO on a 113k cap, +7.6% over PEIKIRA's 105k *(calc)*. If it spends ≥ Rp 500k/day at ≤ 95k, criterion 2's re-date in the 12/05 message changes. Check the 12/05 branch texts for this at the 12/05 readout, not before.
+
+## Rule 4 verdict (2026-12-08 07:01 WIB readout, 7 full days 12/01–12/07, account data)
+- Daily spend: 4,391 · 4,837 · 5,343 · 8,041 · 11,167 · 3,469 · 6,177 = **Rp 43,425 / 0 leads**, Rp 6,204/day = **0.21% of the Rp 3M CBO** *(calc)*. Rule 1 (< 5%) held every day → **cap-throttled: volume read only, no CPL read.**
+- Neither rule-4 branch fires: no leads, so no "scale candidate"; spend ≪ Rp 600k, so no "fail at this cap" either. BC same days: Rp 1,927,622 / 32 = 60.2k *(calc)*.
+- **Verdict: not a criterion-2 lever at a 113k cap.** Meta will not buy volume for these 20 ad sets at 113k (same pattern as PEIKIRA at 105k). Cost of leaving it on ≈ Rp 6k/day: no pause ask (rule 2 can't fire at this pace). Per-angle reads (rule 5) are unreachable at this pace (Rp 285k/set ≈ years).
+- Activity log 12/07 19:00 → 12/08 07:00: 0 entries (no re-base).
