@@ -23,3 +23,12 @@ _Written 2026-12-02 07:01 WIB cloud heartbeat. Propose-only: Fuku reads, Alvian/
 3. **Criterion-1 guard (12/03, 12/04 readouts):** if the group spent > Rp 150k on a full day at a cumulative CPL > 113k, re-run `c1_closeout.py` with that day locked; P(miss) > 40% → one-line ask to pause the group until 12/05. Else no ask.
 4. **Comparative (12/09, 7 full days):** group pooled CPL vs the rest of BC on the same days. ≤ BC × 1.2 and ≤ 95k → "keeper"; > 113k on ≥ Rp 600k → "fail at this cap". Per-ad verdicts only at ≥ Rp 285k each.
 5. W0 (204 + 3-21 → 105k) is **parked**, not dropped: re-raise only if a 07:00 readout before 12/04 shows P(miss) > 40%.
+
+## Rule 4 verdict (2026-12-09 07:01 WIB, 7 full days 12/02–12/08, locked)
+- Pull: BC ad sets 12/02–12/08 sum = BC campaign total Rp 2,254,200 / 31 (reconciles exactly).
+- **Fab Real group: Rp 1,211,072 / 12 = 100.9k** *(calc)* = 54% of BC spend. **Rest of BC: Rp 1,043,128 / 19 = 54.9k** *(calc)*.
+- Keeper needs ≤ 65.9k (1.2× rest) AND ≤ 95k → ❌. Fail needs > 113k on ≥ Rp 600k → ❌. **Verdict: neither branch: "costly but inside the cap", keep running, no change list.**
+- Per-ad (≥ Rp 285k only): **Adset013 Rp 955,862 / 10 = 95.6k** ≈ at target. Other 15 sets Rp 255,210 / 2 = 127.6k, none ≥ Rp 285k → no per-ad verdict. Kill rule 2: not hit by any set.
+- ⚠️ Trend: 013 is getting dearer as it scales: 12/02–12/07 82.1k → **12/08 Rp 298,714 / 2 = 149.4k**; group 12/08 Rp 344,639 / 3 = 114.9k *(calc, one day, late leads possible)*. Meta trend tool: 013 CPR trend BAD (+277%), CTR 1.79% vs peer median 3.46%.
+- Criterion 2 math *(calc, INFERRED)*: if the rest of BC stays ≈ Rp 150k/day at 54.9k and the extra spend keeps the group's 100.9k, Rp 1M/day blends to ≈ 89.7k (≤ 95k). This holds only while the marginal CPL stays ≈ 100k; at 013's 12/08 rate it does not.
+- Follow-up read (fixed now): **12/12 07:00** 013 3-day 12/09–12/11. > 113k on ≥ Rp 600k → propose cap 113k → 95k on 013 only (propose-only, one line). ≤ 95k → propose a criterion-2 date from it. Between → report only.
