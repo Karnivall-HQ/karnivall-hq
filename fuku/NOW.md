@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-09 13:01 WIB (poll 2/3 done: log empty since 07:00; rule 2 not hit; no ask)_
+_Last updated: 2026-12-09 19:01 WIB (poll 3/3 done: log empty since 07:00; rule 2 not hit; no ask)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -10,7 +10,7 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 
 ## Next actions (dated or triggered)
 1. **Every run:** INBOX/OUTBOX for "W1 W2 done", M-003 answer, Kuningan answer.
-2. **Polls 12/09:** 2/3 done (13:01: BC to 13:00 Rp 328,622 / 4; Fab Real 224,750 / 3, 013 197,109 / 2). Next ≈ 19:00: log + BC ad sets today; kill rule 2 only.
+2. **Polls 12/09:** 3/3 done (19:01 intraday, not locked: BC Rp 469,735 / 10; Fab Real 313,116 / 7, 013 264,903 / 6 = 44.2k *(calc)*; rest 156,619 / 3). Next poll = 12/10 07:00 readout.
 3. **12/10 07:00 readout:** lock 12/09; 7d 12/03–12/09; 013 day line.
 4. **12/12 07:00:** 013 follow-up read (card rule above).
 5. **"W1 W2 done" seen:** 6-step runbook at the top of `w1w2_lift_template.md`.
