@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-10 13:01 WIB (poll 2/3: log empty, 013 intraday 148,749 / 1, kill rule 2 not hit; no ask)_
+_Last updated: 2026-12-10 19:01 WIB (poll 3/3: log empty, 013 intraday 224,487 / 2, kill rule 2 not hit; no ask)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -10,7 +10,7 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 
 ## Next actions (dated or triggered)
 1. **Every run:** INBOX/OUTBOX for "W1 W2 done", M-003 answer, Kuningan answer.
-2. **Polls 12/10:** 2/3 done (07:01, 13:01). Next ≈ 19:00 (log + intraday 013; kill rule 2: ≥ 190k & 0 leads or ≥ 285k & ≤ 1 lead).
+2. **Polls 12/10:** 3/3 done (07:01, 13:01, 19:01). Next poll = 12/11 07:00 readout; none until then.
 3. **12/11 07:00 readout:** lock 12/10; 7d 12/04–12/10; 013 day 2 line.
 4. **12/12 07:00:** 013 follow-up read (card rule above).
 5. **"W1 W2 done" seen:** 6-step runbook at the top of `w1w2_lift_template.md`.
@@ -31,5 +31,5 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 
 ## Open loops (current state, one line each)
 - Site (12/08 snapshot): Jakarta Pusat ×9, 800 ×1 (+ WA form ×1) → NOT MET. Ask #1 open since 11/13. WA script NOT sent.
-- Log: last human edit 12/04 11:07 (PEIKIRA ads inactive); since then Meta/billing only (to 12/10 13:01).
+- Log: last human edit 12/04 11:07 (PEIKIRA ads inactive); since then Meta/billing only (to 12/10 19:01).
 - Retro #7 done 12/05; next retro ≈ 12/12.
