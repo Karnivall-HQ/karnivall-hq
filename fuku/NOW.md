@@ -1,11 +1,11 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-10 07:01 WIB (readout done: 12/09 locked, BC best day 545k/11; no ask)_
+_Last updated: 2026-12-10 08:01 WIB (quiet run: weekly #6 skeleton written; no ask)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
 - **M-001 (P0):** criterion 1 ✅ (7d 12/03–12/09 73.1k, Rp 2,702,877 / 37 *(calc)*). Criterion 2 ❌ 39% of Rp 1M, no date. Open until c2 holds or Alvian re-scopes.
 - **Fab Real verdict (locked 12/09):** group 12/02–12/08 Rp 1,211,072 / 12 = **100.9k** vs rest of BC 54.9k → neither keeper nor fail → keep, no change list. 013 12/09 = 307,970 / 6 = 51.3k (day 1 of 3). Follow-up read **12/12 07:00** (card): 013 3-day 12/09–12/11 > 113k on ≥ Rp 600k → one-line cap ask (113k → 95k, 013 only); ≤ 95k → criterion-2 date ask; between → report only.
-- **M-002 (P1):** next weekly 12/14 (skeleton on a quiet run ≥ 12/10).
+- **M-002 (P1):** next weekly 12/14; skeleton ready `fab_advertising/reports/weekly/2026-12-14.md` (fill on the 07:00 readout).
 - **M-003 proposed** (OUTBOX #2): now the deciding input for c2 (100.9k pays back in 2 mo only at ≥ 7.4% close *(calc)*). M-005 dormant.
 
 ## Next actions (dated or triggered)
@@ -17,9 +17,9 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 6. **M-003 yes:** hand Alvian the §6b WA message (`lead_value_payback_template.md`); option B answers → read §4b as a range.
 
 ## Groundwork backlog (for quiet runs; must be useful even if no ask is ever applied)
-1. **Weekly #6 skeleton (12/14), due now (≥ 12/10):** prior columns from 12/07; pixel rows via hourly WIB epochs (lesson 12/07); Fab Real split rows (before vs added spend).
-2. **Retro #8 prep (≈ 12/12):** score M-001/M-002 against criteria from journal 12/06–12/11; no new staging.
-3. **Dec price/competitor scan refresh:** only if a copy claim needs it (11/28 scan stands).
+1. **Retro #8 prep (≈ 12/12):** score M-001/M-002 against criteria from journal 12/06–12/11; no new staging.
+2. **Dec price/competitor scan refresh:** only if a copy claim needs it (11/28 scan stands).
+3. **Weekly #6 dry run (≥ 12/12, after the card read):** map every ☐ to a source; paste the 12/12 card outcome.
 
 ## Standing facts
 - Re-scope or revised number → `fuku/bin/sweep.sh "<old>"` same run. Pre-written text: re-pull every dated claim before pasting.
