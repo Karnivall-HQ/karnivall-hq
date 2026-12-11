@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-11 07:01 WIB (readout/poll 1 of 3: 12/10 locked, log empty; no ask)_
+_Last updated: 2026-12-11 08:01 WIB (groundwork: retro #8 prep drafted; polls 1 of 3 done)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -16,7 +16,7 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 5. **M-003 yes:** hand Alvian the §6b WA message (`lead_value_payback_template.md`); option B answers → read §4b as a range.
 
 ## Groundwork backlog (for quiet runs; must be useful even if no ask is ever applied)
-1. **Retro #8 prep (≈ 12/12):** score M-001/M-002 against criteria from journal 12/06–12/11; no new staging.
+1. **Retro #8 (12/12, after the card read):** run from `fuku/retro_prep/2026-12-12_retro8_prep.md` (scores, 3 lessons → playbooks, ☐ cells to fill).
 2. **Dec price/competitor scan refresh:** only if a copy claim needs it (11/28 scan stands).
 3. **Weekly #6 dry run (≥ 12/12, after the card read):** map every ☐ to a source; paste the 12/12 card outcome.
 
@@ -31,4 +31,4 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 ## Open loops (current state, one line each)
 - Site (12/08 snapshot): Jakarta Pusat ×9, 800 ×1 (+ WA form ×1) → NOT MET. Ask #1 open since 11/13. WA script NOT sent.
 - Log: last human edit 12/04 11:07 (PEIKIRA ads inactive); since then Meta/billing only (to 12/11 07:01).
-- Retro #7 done 12/05; next retro ≈ 12/12.
+- Retro #7 done 12/05; retro #8 prep drafted 12/11 08:01, run 12/12.
