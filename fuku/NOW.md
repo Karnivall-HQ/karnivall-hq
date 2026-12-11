@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-11 13:01 WIB (poll 2 of 3: no log edits; 013 intraday watch)_
+_Last updated: 2026-12-11 19:01 WIB (poll 3 of 3: no log edits; 013 254k/1 intraday)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -10,7 +10,7 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 
 ## Next actions (dated or triggered)
 1. **Every run:** INBOX/OUTBOX for "W1 W2 done", M-003 answer, Kuningan answer.
-2. **Polls 12/11:** 2/3 done (07:01, 13:01). Next ≈ 19:00 (log + intraday 013). ⚠️ 013 at 13:01 = Rp 193,793 / 0 leads (account 0 attributed leads; pixel 2 Lead events 09–10 WIB, so tracking alive). Cap-ask branch needs 12/11 ≥ 424k / 0 *(calc)*; 12/10's 13:00→close ×1.91 gives ≈ 370k *(calc, INFERRED)* → still unlikely; intraday is not a verdict.
+2. **Polls 12/11:** 3/3 done (07:01, 13:01, 19:01). Next poll = 12/12 07:00 readout. 013 at 19:01 = Rp 253,526 / 1 lead (intraday). With 1 lead, 3-day stays ≤ 95k if 12/11 closes ≤ Rp 357k *(calc)*; > 113k needs > 537k *(calc)* → **≤ 95k branch (criterion-2 date ask) now most likely** *(projected; lock at 07:00 before any ask)*.
 3. **12/12 07:00:** 013 follow-up read (card rule above).
 4. **"W1 W2 done" seen:** 6-step runbook at the top of `w1w2_lift_template.md`.
 5. **M-003 yes:** hand Alvian the §6b WA message (`lead_value_payback_template.md`); option B answers → read §4b as a range.
@@ -30,5 +30,5 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 
 ## Open loops (current state, one line each)
 - Site (12/08 snapshot): Jakarta Pusat ×9, 800 ×1 (+ WA form ×1) → NOT MET. Ask #1 open since 11/13. WA script NOT sent.
-- Log: last human edit 12/04 11:07 (PEIKIRA ads inactive); since then Meta/billing only (to 12/11 13:01).
+- Log: last human edit 12/04 11:07 (PEIKIRA ads inactive); since then Meta/billing only (to 12/11 19:01).
 - Retro #7 done 12/05; retro #8 prep drafted 12/11 08:01, run 12/12.
