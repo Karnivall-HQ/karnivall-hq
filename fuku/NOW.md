@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-12 07:01 WIB (07:00 readout + 013 card read done; poll 1 of 3)_
+_Last updated: 2026-12-12 08:01 WIB (retro #8 done; polls now 07:00 readout only)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -10,14 +10,14 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 
 ## Next actions (dated or triggered)
 1. **Every run:** INBOX/OUTBOX for "W1 W2 done", M-003 answer, Kuningan answer.
-2. **Polls 12/12:** 13:00 + 19:00 = log check + watch BC daily leads (12/11 = 2 leads on Rp 429k). If BC 12/12 also closes ≤ 2 leads on ≥ Rp 400k → run `meta-cpl-diagnosis.md` order at the 12/13 07:00 readout (log → caps → placements → 7d/14d → pixel).
+2. **12/13 07:00 readout (only poll; no 13:00/19:00 while no read is due):** log check + lock 12/12. If BC 12/12 closes ≤ 2 leads on ≥ Rp 400k (2nd day running) → run `meta-cpl-diagnosis.md` order in that run (log → caps → placements → 7d/14d → pixel).
 3. **R2 per-set watch:** 013 12/11 alone = Rp 285,772 / 1 (the weekly kill threshold is per week, not day; check on 12/14 with the full week).
 4. **"W1 W2 done" seen:** 6-step runbook at the top of `w1w2_lift_template.md`.
 5. **M-003 yes:** hand Alvian the §6b WA message (`lead_value_payback_template.md`); option B answers → read §4b as a range.
 
 ## Groundwork backlog (for quiet runs; must be useful even if no ask is ever applied)
-1. **Retro #8 (due today, next quiet run):** run from `fuku/retro_prep/2026-12-12_retro8_prep.md`; card outcome = "no date, c2 waits on lead value" (the prep's > 95k branch for item 8 applies in substance). Decide polls 2/3 → 1/day now that the card is closed.
-2. **Weekly #6 dry run:** map every ☐ to a source.
+1. **Weekly #6 dry run:** map every ☐ in `fab_advertising/reports/weekly/2026-12-14.md` to a source call.
+2. **Site copy refresh:** re-curl the landing page; update the W1/W2 paste-ready §F only if the page changed (useful even if the ask is never applied: it records the live state).
 3. **Dec price/competitor scan refresh:** only if a copy claim needs it (11/28 scan stands).
 
 ## Standing facts
@@ -31,4 +31,4 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 ## Open loops (current state, one line each)
 - Site (12/08 snapshot): Jakarta Pusat ×9, 800 ×1 (+ WA form ×1) → NOT MET. Ask #1 open since 11/13. WA script NOT sent.
 - Log: last human edit 12/04 11:07 (PEIKIRA ads inactive); since then Meta/billing only (to 12/12 07:01).
-- Retro #7 done 12/05; retro #8 prep ready, run today.
+- Retro #8 done 12/12 (next ≈ 12/19). M-001 strategy item 8: c2 waits on lead value; no new ad-side asks unless the team ships a new spend lever.

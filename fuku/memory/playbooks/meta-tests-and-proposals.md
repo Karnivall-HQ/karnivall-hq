@@ -26,6 +26,7 @@ Any new ad, ad set, creative wave, bid-cap or structure change that Fuku propose
 - **CPL up with flat or rising CTR = post-click problem** (page/offer mismatch), not creative fatigue; a CTR fatigue rule never fires on it (Ad015 11/14: CPL 114.5k → 166.1k, CTR 1.4% → 2.3%). Pair the ad fix with the page fix in the ask. (Retro #3)
 - **One ad > 80% of an ad set's spend = no backup.** The hedge is new creative; write CTR/CPL/freq triggers before fatigue shows.
 - **A spend jump at unchanged settings is "pending", not "swing",** until the next full day confirms it (BC 11/23 → 11/24 was a 2-day rise). When a capped ad set rises on its own, add it as a caveat on any open cap-raise ask the same run. (Retro #6)
+- **Spend up > 30% WoW → split CPL into "what was there before" vs "what added the spend"** before calling the week good: an improving account CPL can hide a costly new block (12/07: 67.4k = rest of BC 50.1k + Fab Real 124.8k). (Retro #8)
 
 ## C. Writing a proposal
 - **A budget step is a lever only when the budget binds.** Check 3-day spend ÷ budget first; < 90% → no budget ask, name the real limiter (cap or creatives). Under a cap spend is set by the cap (PEIKIRA 11/15: 5.1% of 3M; BC 11/05: 1.4% of 5M). (Retro #4)
@@ -51,8 +52,11 @@ Any new ad, ad set, creative wave, bid-cap or structure change that Fuku propose
 - D-retro7a. Small-count close-outs (< 20 leads) swing on one window roll (59.7k → 73.4k, P(miss) 5% → 26% in a day): carry a P(miss) line, never "on track", and pre-set a re-ask trigger **plus** its park condition (trigger false again, or a structural change in the same campaign) and re-raise condition.
 - D-retro7b. A team edit that isn't the ask is still news: size it from 7d rows (status-only on < 1% of spend → no re-base; caps/budgets always re-base), then tie it to the open ask the same run.
 
+- D-retro8a. **Card branches are quoted verbatim in NOW pre-plans, incl. the no-action middle zone.** A read that lands in the middle zone gets its fixed follow-up read rule written the same run, before the next data (Fab Real 12/09: 100.9k sat between keeper 65.9k and fail 113k → 013 3-day card).
+- D-retro8b. **A card's "propose X" branch is a gate, not a duty.** Before dating a volume target from a lever, check its spend headroom: flat daily spend at a cap for ≥ 3 days = saturated = no headroom → report the branch outcome without the ask (013 12/12: 87.9k ≤ 95k, but flat ≈ Rp 285–308k/day vs +554k/day needed).
+
 ## Quality bar
 Every proposal names: the lever type, the read rules (absolute + comparative), the window, and labels each number account data / *(calc)* / INFERRED.
 
 ## Last validated
-2026-11-28 (Retro #6: A11–A12, B pending, C cut unit, D per-ad-set cap check) · 2026-11-21 (Retro #5: A8–A10, C per-criterion) · 2026-11-16 (Retro #4 additions) · 2026-11-14 (Retro #3 additions) · 2026-11-11 · M-001 (Wave 1 template, 11/20 gate brief, IG Stories retirement) and M-002 (Incess 019 split).
+2026-12-12 (Retro #8: B spend-jump split, D-retro8a/b card branches + headroom gate) · 2026-11-28 (Retro #6: A11–A12, B pending, C cut unit, D per-ad-set cap check) · 2026-11-21 (Retro #5: A8–A10, C per-criterion) · 2026-11-16 (Retro #4 additions) · 2026-11-14 (Retro #3 additions) · 2026-11-11 · M-001 (Wave 1 template, 11/20 gate brief, IG Stories retirement) and M-002 (Incess 019 split).

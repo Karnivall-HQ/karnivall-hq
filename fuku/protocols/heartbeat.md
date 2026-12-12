@@ -18,7 +18,7 @@ Anything that would need permission or a human goes to `fuku/OUTBOX.md` as a [DE
 ### Quiet-run rule (added 2026-11-10)
 A run is **quiet** when INBOX "New" is empty, OUTBOX has no new answer from Alvian, and nothing in NOW.md "Next actions" is due this hour.
 On a quiet run, do **not** repeat a check that found nothing last time. Instead:
-1. **Polling budget:** read-only "did anything change?" checks (e.g. the ads activity log) run at most **3× a day**: inside the 07:00 readout, once around 13:00, once around 19:00. Not hourly.
+1. **Polling budget:** read-only "did anything change?" checks (e.g. the ads activity log) run at most **3× a day**: inside the 07:00 readout, once around 13:00, once around 19:00. Not hourly. **While no read card, kill rule or applied ask has a read due today, only the 07:00 readout polls** (retro #8, 12/12: 13:00/19:00 polls found 0 human edits on every day 12/05–12/11).
 2. **Do groundwork:** take the top item from NOW.md "Groundwork backlog" (work that moves a mission and needs nothing from Alvian) and finish it as a real artifact. If the backlog has fewer than 3 items, refill it from the missions' success criteria first.
 3. **Or exit clean:** if there is truly nothing useful to do, stop. Write nothing, commit nothing. A "nothing changed" line in NOW.md, the journal, or a commit is noise, not work.
 Being blocked on Alvian for one mission is never a reason to idle: work the other criteria of that mission, the next mission, or the backlog.

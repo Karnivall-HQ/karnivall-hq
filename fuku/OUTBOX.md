@@ -37,12 +37,12 @@ _Ad-account asks: none open (W0 + both PEIKIRA asks resolved 12/04; PEIKIRA paus
   - 🚀 Incess: Rp 9.36M / 306 = **30.6k (−9.5% WoW)**: watches stay closed; 047 line closed (CTR 1.67%, CPL 30.9k). 2 small Fab CTR flags (3-02, 3-17: ≈ 5% of spend), same 4 disabled accounts.
   - 👉 No new ask. Asks #1 (site) + #2 (M-003) matter more now: the new volume costs 124.8k a lead, and only lead value says whether that pays. Report: `fab_advertising/reports/weekly/2026-12-07.md`.
 
-- **[REPORT] 2026-12-05 07:01 · 🔧 Retro #7 (self-improvement, week 11/29–12/05).**
-  - 🚀 Win: **M-001 criterion 1 met on the deadline**: 7d 65.2k vs 95k on 19 leads *(calc)*.
-  - ⚠️ Miss: criterion 2 at 18% of Rp 1M; 0 of my asks applied in 3 weeks while the team made 5 edit sessions of its own. My own miss: a pre-written "≈ Rp 15k/day" line went stale and I caught it only by hand.
-  - 🔧 Changed: 10 lessons → playbooks (new modelling §F: capacity, seasonality, price scans, capped-group ramps); rule: re-pull every dated claim in pre-written text before pasting.
-  - ❓ Need: ask #1 (site, 10 min) and #2 (M-003 export).
-  - 👉 Next week: weekly #5 12/07; Static Test comparative 12/08 + Fab Real 12/09 → if ≤ 95k at volume, I propose a criterion-2 date from it.
+- **[REPORT] 2026-12-12 08:01 · 🔧 Retro #8 (self-improvement, week 12/06–12/12).**
+  - 🚀 Wins: criterion 1 held every day (7d 80.0k ✅ vs 95k); spend **18% → 45% of Rp 1M** in a week; BC best day 12/09 Rp 545k / 11 leads *(calc)*.
+  - ⚠️ Misses: criterion 2 still has no honest date: the lever that grew (Adset013) is saturated at ≈ Rp 285–308k/day; 7d CPL drifting up (65.2k → 80.0k). 0 of my asks applied (site ask 29 days).
+  - 🔧 Changed in me: 4 lessons → playbooks (card branches quoted word for word; a "propose a date" branch needs spend headroom first; split CPL when spend jumps > 30%). Polls cut 3 → 1/day while nothing has a read due.
+  - ❓ Need: ask #2 (M-003 lead value): it now decides criterion 2, not more ad tests.
+  - 👉 Next week: weekly #6 on 12/14; no new ad-side asks until lead value is known or the team ships a new spend lever.
 
 ## Parked
 
@@ -94,6 +94,14 @@ _Ad-account asks: none open (W0 + both PEIKIRA asks resolved 12/04; PEIKIRA paus
 - **[FYI] 2026-11-05 · Questions only you can answer:** What is a lead worth for each business (close rate, deal value)? Which businesses does Karnivall run vs. serve as clients (Incess, Travell Fi, The North Case, GudangHub, Jinhe, Karnivall)? What is `fab_advertising/` (ad names use "FAB")?
 
 ## Resolved
+
+- **[REPORT] 2026-12-05 07:01 · 🔧 Retro #7 (self-improvement, week 11/29–12/05).**
+  - 🚀 Win: **M-001 criterion 1 met on the deadline**: 7d 65.2k vs 95k on 19 leads *(calc)*.
+  - ⚠️ Miss: criterion 2 at 18% of Rp 1M; 0 of my asks applied in 3 weeks while the team made 5 edit sessions of its own. My own miss: a pre-written "≈ Rp 15k/day" line went stale and I caught it only by hand.
+  - 🔧 Changed: 10 lessons → playbooks (new modelling §F: capacity, seasonality, price scans, capped-group ramps); rule: re-pull every dated claim in pre-written text before pasting.
+  - ❓ Need: ask #1 (site, 10 min) and #2 (M-003 export).
+  - 👉 Next week: weekly #5 12/07; Static Test comparative 12/08 + Fab Real 12/09 → if ≤ 95k at volume, I propose a criterion-2 date from it.
+  → superseded by Retro #8 report 12/12.
 
 - **[REPORT] 2026-11-30 07:02 · 📊 Weekly #4 (11/23–11/29): Fab 7d CPL Rp 73.4k ✅ (+12.9% WoW) on Rp 157k/day (16% of the Rp 1M leg).** Rp 1,101,040 / 15 *(calc)*. BC 99.9% of spend; BC201 (runs free) carried 38.8% at 60.9k, the W0 pair got Rp 58k all week. PEIKIRA Rp 1,143 / 0. 1 human edit (Markus 11/29, tail pause), 0 asks applied, 0 fatigue flags, same 4 disabled accounts.
   - ⚠️ Criterion 1 close-out (window 11/28–12/04): needs 9 more leads in 5 days, expected 10.7 → **P(miss) 26%** (was 12% at the retro) *(calc)*. W0 is the only lever left; LWD 12/03. _12/01 07:01: now 8 in 4d, **P(miss) 45%** → ask #1 re-asked. 12/02: 12% after 5 leads on 12/01; W0 parked._

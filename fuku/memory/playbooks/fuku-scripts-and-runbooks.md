@@ -15,6 +15,7 @@ Any time Fuku writes or changes a script in `fuku/bin/`, a runbook step in NOW.m
 
 - Step (retro #7): before pasting pre-written text, grep it for "since", "no ", "0 ", "unapplied", "≈ Rp" and re-pull each dated claim or number for the current window (12/03: "no edit since 11/15" was false; 12/05: "113k sets ≈ Rp 15k/day" had become 101.7k). sweep.sh only finds numbers you already know are old.
 - Step (retro #7): when a backlog date and a playbook timing disagree, the playbook wins.
+- Step (retro #8): a runbook or NOW pre-plan that follows a read card copies the card's branches word for word (every branch, incl. "no action"), never a paraphrase like "> 95k → change list". See `meta-tests-and-proposals.md` D-retro8a.
 
 ## Quality bar
 A run 5 days from now can paste the runbook command as written and get today-correct output, or a loud error.
@@ -23,4 +24,4 @@ A run 5 days from now can paste the runbook command as written and get today-cor
 - Building a new script for an ask that is still unapplied (see Evolving rule "stage less, unblock more"): only build when the next readout needs it.
 
 ## Last validated
-2026-11-28 (Retro #6, from 6 lessons 11/23–11/28) · M-001 (`c1_closeout.py`, `bc_ladder_read.py`, `w1w2_read.py`, 11/30 weekly run sheet).
+2026-12-12 (Retro #8: card branches verbatim) · 2026-11-28 (Retro #6, from 6 lessons 11/23–11/28) · M-001 (`c1_closeout.py`, `bc_ladder_read.py`, `w1w2_read.py`, 11/30 weekly run sheet).
