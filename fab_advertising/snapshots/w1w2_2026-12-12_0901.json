@@ -1,0 +1,49 @@
+{
+ "taken_wib": "2026-12-12 09:01",
+ "pages": {
+  "landing": {
+   "url": "https://fabwarehouses.com/sewa-gudang-self-storage-jakarta/",
+   "http": "200",
+   "bytes": 278387,
+   "visible_lines": 272,
+   "visible": {
+    "Jakarta Pusat": 9,
+    "Jakarta Selatan": 2,
+    "800.000": 1,
+    "750": 9,
+    "Kelapa Gading": 2,
+    "akan launching": 1
+   },
+   "raw": {
+    "Jakarta Pusat": 9,
+    "Jakarta Selatan": 4,
+    "800.000": 3,
+    "750": 15,
+    "Kelapa Gading": 2,
+    "akan launching": 3
+   }
+  },
+  "wa_form": {
+   "url": "https://fabwarehouses.com/form-chat-fab-storage-via-whatsapp/",
+   "http": "200",
+   "bytes": 150627,
+   "visible_lines": 92,
+   "visible": {
+    "Jakarta Pusat": 0,
+    "Jakarta Selatan": 0,
+    "800.000": 1,
+    "750": 2,
+    "Kelapa Gading": 2,
+    "akan launching": 0
+   },
+   "raw": {
+    "Jakarta Pusat": 0,
+    "Jakarta Selatan": 0,
+    "800.000": 1,
+    "750": 17,
+    "Kelapa Gading": 4,
+    "akan launching": 0
+   }
+  }
+ }
+}

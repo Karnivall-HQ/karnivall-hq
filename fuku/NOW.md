@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-12 08:01 WIB (retro #8 done; polls now 07:00 readout only)_
+_Last updated: 2026-12-12 09:01 WIB (quiet run: site snapshot refreshed, unchanged)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -17,8 +17,8 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 
 ## Groundwork backlog (for quiet runs; must be useful even if no ask is ever applied)
 1. **Weekly #6 dry run:** map every ☐ in `fab_advertising/reports/weekly/2026-12-14.md` to a source call.
-2. **Site copy refresh:** re-curl the landing page; update the W1/W2 paste-ready §F only if the page changed (useful even if the ask is never applied: it records the live state).
-3. **Dec price/competitor scan refresh:** only if a copy claim needs it (11/28 scan stands).
+2. **Dec price/competitor scan refresh:** only if a copy claim needs it (11/28 scan stands).
+3. **Retro #9 prep** (due ≈ 12/19): draft `retro_prep/2026-12-18_retro9_prep.md` on 12/18 (prep-the-day-before worked for #8).
 
 ## Standing facts
 - Re-scope or revised number → `fuku/bin/sweep.sh "<old>"` same run. Pre-written text: re-pull every dated claim before pasting.
@@ -29,6 +29,6 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 - Locks BC: 12/05 379389/5 · 12/06 415190/5 · 12/07 349280/6 · 12/08 478865/4 · 12/09 545417/11 · 12/10 461540/5 (re-pull; locked 461241) · 12/11 429293/2. Static 12/05–12/11 62,317 / 1. Fab Real 12/11 327104/2 (013 285772/1). 013 re-pull 12/09 308125/6 · 12/10 284898/3.
 
 ## Open loops (current state, one line each)
-- Site (12/08 snapshot): Jakarta Pusat ×9, 800 ×1 (+ WA form ×1) → NOT MET. Ask #1 open since 11/13. WA script NOT sent.
+- Site (12/12 09:01 snapshot): Jakarta Pusat ×9, 800 ×1 (+ WA form ×1), "akan launching" ×1 → NOT MET, visible text unchanged since 11/27; §F paste-ready still valid. Ask #1 open since 11/13. WA script NOT sent.
 - Log: last human edit 12/04 11:07 (PEIKIRA ads inactive); since then Meta/billing only (to 12/12 07:01).
 - Retro #8 done 12/12 (next ≈ 12/19). M-001 strategy item 8: c2 waits on lead value; no new ad-side asks unless the team ships a new spend lever.
