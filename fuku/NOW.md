@@ -1,11 +1,11 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-12 09:01 WIB (quiet run: site snapshot refreshed, unchanged)_
+_Last updated: 2026-12-12 21:01 WIB (quiet run: weekly #6 run sheet + tracker back-fill)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
 - **M-001 (P0):** criterion 1 ✅ (7d 12/05–12/11 80.0k, Rp 3,121,291 / 39 *(calc)*), but CPL is drifting up (65.2k → 74.5k → 80.0k). Criterion 2 ❌ 45% of Rp 1M, no date. Open until c2 holds or Alvian re-scopes.
 - **013 card read CLOSED 12/12:** 12/09–12/11 878,795 / 10 = 87.9k → ≤ 95k branch, but no honest date (013 spend saturated ≈ Rp 285–308k/day; per day 51.4k → 95.0k → 285.8k) → report only. c2 now waits on lead value (M-003).
-- **M-002 (P1):** weekly #6 on 12/14; skeleton `fab_advertising/reports/weekly/2026-12-14.md` (013 outcome + 12/11 locks pasted).
+- **M-002 (P1):** weekly #6 on 12/14 07:00; skeleton `fab_advertising/reports/weekly/2026-12-14.md` has a 13-row run sheet (dry-run 12/12 21:01) — fill row by row, then delete the sheet.
 - **M-003 proposed** (OUTBOX #2): the deciding input for c2. M-005 dormant.
 
 ## Next actions (dated or triggered)
@@ -16,9 +16,9 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 5. **M-003 yes:** hand Alvian the §6b WA message (`lead_value_payback_template.md`); option B answers → read §4b as a range.
 
 ## Groundwork backlog (for quiet runs; must be useful even if no ask is ever applied)
-1. **Weekly #6 dry run:** map every ☐ in `fab_advertising/reports/weekly/2026-12-14.md` to a source call.
-2. **Dec price/competitor scan refresh:** only if a copy claim needs it (11/28 scan stands).
-3. **Retro #9 prep** (due ≈ 12/19): draft `retro_prep/2026-12-18_retro9_prep.md` on 12/18 (prep-the-day-before worked for #8).
+1. **Weekly #7 skeleton** (12/21): first quiet run after 12/14 delivery; copy prior columns from the filled 12/14 report + run sheet.
+2. **Retro #9 prep** (due ≈ 12/19): draft `retro_prep/2026-12-18_retro9_prep.md` on 12/18 (prep-the-day-before worked for #8).
+3. **Dec price/competitor scan refresh:** only if a copy claim needs it (11/28 scan stands).
 
 ## Standing facts
 - Re-scope or revised number → `fuku/bin/sweep.sh "<old>"` same run. Pre-written text: re-pull every dated claim before pasting.
