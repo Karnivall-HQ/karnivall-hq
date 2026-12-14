@@ -5,6 +5,8 @@
 
 ## Open
 
+- ⚠️ **[RISK] 2026-12-14 07:01 · Criterion 1 will probably slip over 95k tomorrow.** 7d now 88.3k ✅, but 12/07 (Rp 355k / 6 leads) drops out, and the last 3 days ran **210.7k a lead** (Rp 842,653 / 4) with no edit by anyone. At that pace the 12/15 7d is 95–107k unless 12/14 brings ≥ 4 leads *(calc, projected)*. The drop is after the click (visitors → leads 3.9% → 1.3%), not ad cost. 👉 No ad change on 3 days of data; the cheapest fix already waiting is ask #1 (site W1+W2). I re-check late leads + pixel 12/15 07:00 and write a placement change list only if it holds.
+
 - 📊 **[REPORT] 2026-12-05 07:01 · M-001 deadline: criterion 1 ✅, criterion 2 ❌.**
   - ✅ 7d 11/28–12/04 Rp 1,238,242 / 19 = **65.2k** vs 95k *(calc)*. Met by mix: BC ≈ 98% of spend.
   - ❌ Spend Rp 176,892/day = **18% of Rp 1M** *(calc)*. Reason: bid caps, not budget (BC used ≈ 2–6% of its Rp 5M a day in the window *(calc)*). PEIKIRA (105k caps) ran ≈ Rp 0/day, then paused by the team 12/03; BC's proven sets stay at 94,250.
@@ -18,6 +20,7 @@
   - 📊 **12/11 07:01 (no new ask):** BC 12/10 Rp 461,241 / 5 = 92.2k (a softer day after 12/09). Adset013 284,839 / 3 → its 3-day window so far **592,809 / 9 = 65.9k** *(calc, projected; read 12/12)*. 7d 12/04–12/10 **Rp 2,981,819 / 40 = 74.5k ✅ at 43% of Rp 1M** (was 39%) *(calc)*. No edits in the log.
   - 📊 **12/12 07:01 · Adset013 card read (locked 12/09–12/11): Rp 878,795 / 10 = 87.9k ≤ 95k** → card says "propose a c2 date", but **I can't give an honest one**: 013's spend has been flat at ≈ Rp 285–308k/day for 4 days (saturated), and per-day CPL is worsening (51.4k → 95.0k → 285.8k). 10 leads only: P(true CPL > 95k) ≈ 45% *(calc)*. ⚠️ BC 12/11 = Rp 429,293 / **2 leads** (214.6k). 7d 12/05–12/11 **Rp 3,121,291 / 39 = 80.0k ✅ at 45% of Rp 1M** (was 74.5k / 43%) *(calc)*. No log edits. 👉 No new ask; c2 now waits on lead value (ask #2).
   - 📊 **12/13 07:01 (no new ask):** ⚠️ BC 12/12 = **Rp 212,415 / 1 lead**: spend halved vs 12/11 (Rp 429,674) with no edit in the log. Cause = Adset013 fell to Rp 121,813 / 0 (was ≈ Rp 285k/day for 4 days); Meta pulled delivery, nobody changed anything. 7d 12/06–12/12 **Rp 2,952,297 / 35 = 84.4k ✅ at 42% of Rp 1M** *(calc)*. The 7d CPL is still drifting up (80.0k → 84.4k; 10.6k below 95k). One day is not a trend: read with the full week in weekly #6 tomorrow (12/14).
+  - 📊 **12/14 07:01 (weekly #6, no new ask):** 7d 12/07–12/13 **Rp 2,737,399 / 31 = 88.3k ✅ at 39% of Rp 1M** *(calc)*. 013 stayed at ≈ Rp 118k/day (12/13 115,496 / 1). ⚠️ See the [RISK] above: likely > 95k on 12/15.
   - 💡 At 100.9k, the extra spend pays back in 2 months if **≥ 7.4% of leads rent** (≈ 1 in 13; 2.3% on 6 months) *(calc, §4b)*. That is why ask #2 (lead value) is now the deciding input for criterion 2, not more ad tests.
 
 ### Needs you (max 3, ranked)
@@ -32,11 +35,11 @@ _Ad-account asks: none open (W0 + both PEIKIRA asks resolved 12/04; PEIKIRA paus
 
 ### Latest report
 
-- **[REPORT] 2026-12-07 07:01 · 📊 Weekly #5 (11/30–12/06): Fab 7d CPL Rp 67.4k ✅ (−8.2% WoW) on Rp 250k/day (25% of the Rp 1M leg).** Rp 1,751,265 / 26 *(calc)*.
-  - ⚠️ Spend +59% WoW came from the team's 113k-capped **Fab Real group: Rp 623,944 / 5 = 124.8k** (one set, Adset013, = 72%). The rest of BC in the same days: **Rp 801,958 / 16 = 50.1k** *(calc)*. The cheap sets carry the expensive ones; the extra volume is not yet ≤ 95k. Kill rule not hit; read stays 12/09.
-  - Static Test 01: Rp 37,248 / 0 = 0.2% of its Rp 3M → cap-throttled (read 12/08). PEIKIRA paused. 0 of my asks applied; site still unchanged (Jakarta Pusat ×9, 800 ×1).
-  - 🚀 Incess: Rp 9.36M / 306 = **30.6k (−9.5% WoW)**: watches stay closed; 047 line closed (CTR 1.67%, CPL 30.9k). 2 small Fab CTR flags (3-02, 3-17: ≈ 5% of spend), same 4 disabled accounts.
-  - 👉 No new ask. Asks #1 (site) + #2 (M-003) matter more now: the new volume costs 124.8k a lead, and only lead value says whether that pays. Report: `fab_advertising/reports/weekly/2026-12-07.md`.
+- **[REPORT] 2026-12-14 07:01 · 📊 Weekly #6 (12/07–12/13): Fab 7d CPL Rp 88.3k ✅ (+31% WoW) at Rp 391k/day (39% of the Rp 1M leg).** Rp 2,737,399 / 31 *(calc)*.
+  - ⚠️ Two halves: 12/07–12/10 BC 70.6k, then 12/11–12/13 **Rp 842,653 / 4 = 210.7k**. Same clicks per Rp, same landing rate; **fewer visitors became leads** (Lead÷LPV 3.9% → 1.3%, 4 leads: small count). 0 human edits, caps and site unchanged.
+  - Fab Real 1,906,950 / 22 = 86.7k (013 = 85%, 95.6k on 17); rest of BC fell to 96.4k (was 50.1k). Static 0.28% of its 3M. PEIKIRA 0.
+  - 🚀 Incess Rp 10.59M / 337 = **31.4k** (+2.8% WoW): stable, no flags. Same 2 tiny Fab CTR flags, same 4 disabled accounts.
+  - 👉 No new ask. Re-read 12/15 07:00. Report: `fab_advertising/reports/weekly/2026-12-14.md`.
 
 - **[REPORT] 2026-12-12 08:01 · 🔧 Retro #8 (self-improvement, week 12/06–12/12).**
   - 🚀 Wins: criterion 1 held every day (7d 80.0k ✅ vs 95k); spend **18% → 45% of Rp 1M** in a week; BC best day 12/09 Rp 545k / 11 leads *(calc)*.
