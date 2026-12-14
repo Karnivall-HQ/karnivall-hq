@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-14 07:01 WIB (weekly #6 shipped; c1 at risk tomorrow)_
+_Last updated: 2026-12-14 08:01 WIB (placement 2-wk pre-pull done; c1 at risk tomorrow)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -9,7 +9,7 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 
 ## Next actions (dated or triggered)
 1. **Every run:** INBOX/OUTBOX for "W1 W2 done", M-003 answer, Kuningan answer.
-2. **12/15 07:00 readout (only poll):** lock 12/14; 7d 12/08–12/14 vs 95k → if ❌, report it plainly (a met c1 that slips is reported, not re-opened). Also: (a) re-pull BC 12/11–12/14 leads (late attribution); (b) pixel Form/Lead 12/13–12/14 in ≤ 2-day hourly chunks: Form = 0 for > 24 h on ≥ 100 VC → "test WA form by hand" (needs local session / Alvian); (c) BC Lead÷LPV since 12/11 still < 2% on ≥ 500 LPV → write placement change list (IG stories 527,768 / 2 + WA Status 110,561 / 0 = 23.8% of BC 7d *(calc)*) with prior-week placement split for the counterfactual.
+2. **12/15 07:00 readout (only poll):** lock 12/14; 7d 12/08–12/14 vs 95k → if ❌, report it plainly (a met c1 that slips is reported, not re-opened). Also: (a) re-pull BC 12/11–12/14 leads (late attribution); (b) pixel Form/Lead 12/13–12/14 in ≤ 2-day hourly chunks: Form = 0 for > 24 h on ≥ 100 VC → "test WA form by hand" (needs local session / Alvian); (c) BC Lead÷LPV since 12/11 still < 2% on ≥ 500 LPV → write placement change list (IG stories 527,768 / 2 + WA Status 110,561 / 0 = 23.8% of BC 7d *(calc)*) with the prior-week split already pulled: `reports/2026-12-14_bc_placement_2wk.md` (2 wk stories+WA 221.3k vs rest 64.4k, P ≈ 0.06%; costs ≈ 10 pts of c2 if spend isn't reallocated *(calc)*).
 3. **"W1 W2 done" seen:** 6-step runbook at the top of `w1w2_lift_template.md`.
 4. **M-003 yes:** hand Alvian the §6b WA message (`lead_value_payback_template.md`); option B answers → read §4b as a range.
 
