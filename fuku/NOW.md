@@ -1,11 +1,11 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-15 07:01 WIB (12/15 readout done: c1 held 89.3k; spend shrinking)_
+_Last updated: 2026-12-15 08:01 WIB (weekly #7 skeleton written; 12/15 readout done: c1 held 89.3k; spend shrinking)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
 - **M-001 (P0):** criterion 1 ✅ 7d 12/08–12/14 89.3k (Rp 2,500,206 / 28 *(calc)*); the 12/14 [RISK] did not happen (resolved). Criterion 2 ❌ **36%** of Rp 1M and falling: BC 545k (12/09) → 116k (12/14), 013 285k → 73.6k, 0 human edits.
 - **Projection 12/16 7d** (drops 12/08 BC 478,865 / 4 + Static 12,544 / 1): base 2,008,797 / 23 → at Rp 116k spend: 0 leads 92.4k, 1 lead 88.5k ✅ *(calc)*. c1 safe unless spend jumps with 0 leads.
-- **M-002 (P1):** weekly #7 on 12/21. **M-003 proposed** (OUTBOX #2). M-005 dormant.
+- **M-002 (P1):** weekly #7 on 12/21 (skeleton ✅ 12/15). **M-003 proposed** (OUTBOX #2). M-005 dormant.
 
 ## Next actions (dated or triggered)
 1. **Every run:** INBOX/OUTBOX for "W1 W2 done", M-003 answer, Kuningan answer.
@@ -14,7 +14,7 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 4. **M-003 yes:** hand Alvian the §6b WA message (`lead_value_payback_template.md`); option B answers → read §4b as a range.
 
 ## Groundwork backlog (for quiet runs; must be useful even if no ask is ever applied)
-1. **Weekly #7 skeleton** (12/21): copy prior columns from `weekly/2026-12-14.md`; run sheet row 10 = hourly pixel in ≤ 2-day chunks; add row "project tomorrow's 7d as a spend × leads table" (lesson 12/15).
+1. **Weekly #7 dry run ≈ 12/18** (`weekly/2026-12-21.md`, 37 ☐, 13-row run sheet): walk every ☐ → row; pre-fill locked days 12/15–12/17 from readouts.
 2. **Retro #9 prep** (due ≈ 12/19): draft `retro_prep/2026-12-18_retro9_prep.md` on 12/18.
 3. **Dec price/competitor scan refresh:** only if a copy claim needs it (11/28 scan stands).
 
