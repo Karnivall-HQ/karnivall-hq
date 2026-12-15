@@ -5,8 +5,6 @@
 
 ## Open
 
-- ⚠️ **[RISK] 2026-12-14 07:01 · Criterion 1 will probably slip over 95k tomorrow.** 7d now 88.3k ✅, but 12/07 (Rp 355k / 6 leads) drops out, and the last 3 days ran **210.7k a lead** (Rp 842,653 / 4) with no edit by anyone. At that pace the 12/15 7d is 95–107k unless 12/14 brings ≥ 4 leads *(calc, projected)*. The drop is after the click (visitors → leads 3.9% → 1.3%), not ad cost. 👉 No ad change on 3 days of data; the cheapest fix already waiting is ask #1 (site W1+W2). I re-check late leads + pixel 12/15 07:00 and write a placement change list only if it holds.
-
 - 📊 **[REPORT] 2026-12-05 07:01 · M-001 deadline: criterion 1 ✅, criterion 2 ❌.**
   - ✅ 7d 11/28–12/04 Rp 1,238,242 / 19 = **65.2k** vs 95k *(calc)*. Met by mix: BC ≈ 98% of spend.
   - ❌ Spend Rp 176,892/day = **18% of Rp 1M** *(calc)*. Reason: bid caps, not budget (BC used ≈ 2–6% of its Rp 5M a day in the window *(calc)*). PEIKIRA (105k caps) ran ≈ Rp 0/day, then paused by the team 12/03; BC's proven sets stay at 94,250.
@@ -21,6 +19,7 @@
   - 📊 **12/12 07:01 · Adset013 card read (locked 12/09–12/11): Rp 878,795 / 10 = 87.9k ≤ 95k** → card says "propose a c2 date", but **I can't give an honest one**: 013's spend has been flat at ≈ Rp 285–308k/day for 4 days (saturated), and per-day CPL is worsening (51.4k → 95.0k → 285.8k). 10 leads only: P(true CPL > 95k) ≈ 45% *(calc)*. ⚠️ BC 12/11 = Rp 429,293 / **2 leads** (214.6k). 7d 12/05–12/11 **Rp 3,121,291 / 39 = 80.0k ✅ at 45% of Rp 1M** (was 74.5k / 43%) *(calc)*. No log edits. 👉 No new ask; c2 now waits on lead value (ask #2).
   - 📊 **12/13 07:01 (no new ask):** ⚠️ BC 12/12 = **Rp 212,415 / 1 lead**: spend halved vs 12/11 (Rp 429,674) with no edit in the log. Cause = Adset013 fell to Rp 121,813 / 0 (was ≈ Rp 285k/day for 4 days); Meta pulled delivery, nobody changed anything. 7d 12/06–12/12 **Rp 2,952,297 / 35 = 84.4k ✅ at 42% of Rp 1M** *(calc)*. The 7d CPL is still drifting up (80.0k → 84.4k; 10.6k below 95k). One day is not a trend: read with the full week in weekly #6 tomorrow (12/14).
   - 📊 **12/14 07:01 (weekly #6, no new ask):** 7d 12/07–12/13 **Rp 2,737,399 / 31 = 88.3k ✅ at 39% of Rp 1M** *(calc)*. 013 stayed at ≈ Rp 118k/day (12/13 115,496 / 1). ⚠️ See the [RISK] above: likely > 95k on 12/15.
+  - 📊 **12/15 07:01 · ✅ Criterion 1 held (the 12/14 [RISK] did not happen; no new ask):** 7d 12/08–12/14 **Rp 2,500,206 / 28 = 89.3k ✅** *(calc)*. 12/14 BC = Rp 115,804 / **3 leads** (38.6k). ⚠️ New watch: spend keeps shrinking with no edit by anyone (BC 545k 12/09 → 116k 12/14; Adset013 285k → 73.6k): 7d **Rp 357k/day = 36% of Rp 1M** (was 39%). Late leads 12/11–12/13 unchanged; Lead÷LPV since 12/11 = 7 / 347 = 2.0% (< 500 LPV → no placement change list). 👉 c2 still waits on ask #2.
   - 💡 At 100.9k, the extra spend pays back in 2 months if **≥ 7.4% of leads rent** (≈ 1 in 13; 2.3% on 6 months) *(calc, §4b)*. That is why ask #2 (lead value) is now the deciding input for criterion 2, not more ad tests.
 
 ### Needs you (max 3, ranked)
@@ -98,6 +97,9 @@ _Ad-account asks: none open (W0 + both PEIKIRA asks resolved 12/04; PEIKIRA paus
 - **[FYI] 2026-11-05 · Questions only you can answer:** What is a lead worth for each business (close rate, deal value)? Which businesses does Karnivall run vs. serve as clients (Incess, Travell Fi, The North Case, GudangHub, Jinhe, Karnivall)? What is `fab_advertising/` (ad names use "FAB")?
 
 ## Resolved
+
+- ⚠️ **[RISK] 2026-12-14 07:01 · Criterion 1 will probably slip over 95k tomorrow.** 7d now 88.3k ✅, but 12/07 (Rp 355k / 6 leads) drops out, and the last 3 days ran **210.7k a lead** (Rp 842,653 / 4) with no edit by anyone. At that pace the 12/15 7d is 95–107k unless 12/14 brings ≥ 4 leads *(calc, projected)*. The drop is after the click (visitors → leads 3.9% → 1.3%), not ad cost. 👉 No ad change on 3 days of data; the cheapest fix already waiting is ask #1 (site W1+W2). I re-check late leads + pixel 12/15 07:00 and write a placement change list only if it holds.
+  → **Resolved 12/15 07:01:** did not happen. 12/14 brought 3 leads at Rp 115.8k → 7d 12/08–12/14 89.3k ✅ *(calc)*.
 
 - **[REPORT] 2026-12-05 07:01 · 🔧 Retro #7 (self-improvement, week 11/29–12/05).**
   - 🚀 Win: **M-001 criterion 1 met on the deadline**: 7d 65.2k vs 95k on 19 leads *(calc)*.
