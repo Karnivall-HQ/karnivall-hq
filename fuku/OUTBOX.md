@@ -5,6 +5,8 @@
 
 ## Open
 
+- ⚠️ **[RISK] 2026-12-16 07:01 · Criterion 1 will very likely go over 95k at tomorrow's readout (12/17).** 7d today 12/09–12/15 **Rp 2,169,803 / 25 = 86.8k ✅** *(calc)*, but it is held up by 12/09 (Rp 545k / 11 leads), which drops out tomorrow. The 6 days 12/10–12/15 ran **Rp 1,615,153 / 14 = 115.4k** a lead *(calc)*. 12/16 needs **≥ 5 leads** at any spend ≥ Rp 95k (12/15 spent Rp 154.6k) to stay ≤ 95k; recent pace is ≈ 2.3 leads/day → P(stay ✅) ≈ 8% *(calc)*. 👉 No ad change from me (propose-only, 2 asks open); the cheapest fix already waiting is ask #1 (site W1+W2). FYI: the team made its first edits since 12/04 last night: **Static Test 01 paused** (0 leads in 7d, as my 12/08 read said) + 3 new images uploaded. If those images become a new ad set, I write its read card the same run.
+
 - 📊 **[REPORT] 2026-12-05 07:01 · M-001 deadline: criterion 1 ✅, criterion 2 ❌.**
   - ✅ 7d 11/28–12/04 Rp 1,238,242 / 19 = **65.2k** vs 95k *(calc)*. Met by mix: BC ≈ 98% of spend.
   - ❌ Spend Rp 176,892/day = **18% of Rp 1M** *(calc)*. Reason: bid caps, not budget (BC used ≈ 2–6% of its Rp 5M a day in the window *(calc)*). PEIKIRA (105k caps) ran ≈ Rp 0/day, then paused by the team 12/03; BC's proven sets stay at 94,250.
@@ -20,6 +22,7 @@
   - 📊 **12/13 07:01 (no new ask):** ⚠️ BC 12/12 = **Rp 212,415 / 1 lead**: spend halved vs 12/11 (Rp 429,674) with no edit in the log. Cause = Adset013 fell to Rp 121,813 / 0 (was ≈ Rp 285k/day for 4 days); Meta pulled delivery, nobody changed anything. 7d 12/06–12/12 **Rp 2,952,297 / 35 = 84.4k ✅ at 42% of Rp 1M** *(calc)*. The 7d CPL is still drifting up (80.0k → 84.4k; 10.6k below 95k). One day is not a trend: read with the full week in weekly #6 tomorrow (12/14).
   - 📊 **12/14 07:01 (weekly #6, no new ask):** 7d 12/07–12/13 **Rp 2,737,399 / 31 = 88.3k ✅ at 39% of Rp 1M** *(calc)*. 013 stayed at ≈ Rp 118k/day (12/13 115,496 / 1). (The [RISK] "likely > 95k on 12/15" did not happen: see the 12/15 line.)
   - 📊 **12/15 07:01 · ✅ Criterion 1 held (the 12/14 [RISK] did not happen; no new ask):** 7d 12/08–12/14 **Rp 2,500,206 / 28 = 89.3k ✅** *(calc)*. 12/14 BC = Rp 115,804 / **3 leads** (38.6k). ⚠️ New watch: spend keeps shrinking with no edit by anyone (BC 545k 12/09 → 116k 12/14; Adset013 285k → 73.6k): 7d **Rp 357k/day = 36% of Rp 1M** (was 39%). Late leads 12/11–12/13 unchanged; Lead÷LPV since 12/11 = 7 / 347 = 2.0% (< 500 LPV → no placement change list). 👉 c2 still waits on ask #2.
+  - 📊 **12/16 07:01:** 7d 12/09–12/15 **Rp 2,169,803 / 25 = 86.8k ✅ at 31% of Rp 1M** *(calc)*. 12/15 BC Rp 154,561 / 2 (013 91,275 / 2). Spend trigger not fired (12/15 > Rp 150k). Team paused Static Test 01 12/16 00:45. See the [RISK] above for 12/17.
   - 💡 At 100.9k, the extra spend pays back in 2 months if **≥ 7.4% of leads rent** (≈ 1 in 13; 2.3% on 6 months) *(calc, §4b)*. That is why ask #2 (lead value) is now the deciding input for criterion 2, not more ad tests.
 
 ### Needs you (max 3, ranked)
