@@ -1,22 +1,22 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-17 08:01 WIB (all 16 W1 ad texts read: 4 broken → ask #1; sets still paused)_
+_Last updated: 2026-12-17 10:01 WIB (weekly #7 dry run done; W1 sets paused as of 08:01)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
 - **M-001 (P0):** criterion 1 ❌ since 12/17: 7d 12/10–12/16 Rp 1,975,767 / 15 = **131.7k** *(calc)* (met 12/05, reported as a slip). 12/18 ❌ too (base 12/11–12/16 1,502,852 / 10 = 150.3k; needs ≥ 7 leads on 12/17). Criterion 2 ❌ **28%** of Rp 1M.
 - **Team "W1_AS1–AS7"** (NOT site W1+W2): 7 ad sets / 16 ads in BC, PAUSED, cap 113k, starts 12/16–12/18, 0 spend. Read card: `fab_advertising/reports/2026-12-17_team_w1_adsets_read_card.md`. OUTBOX ask #1 = fix 4 broken texts (W1-08/12/14/15) before activation; all 16 bodies read 12/17 08:01, other 12 clean.
-- **M-002 (P1):** weekly #7 on 12/21 (skeleton ✅). **M-003 proposed** (ask #3). M-005 dormant.
+- **M-002 (P1):** weekly #7 on 12/21 (skeleton + dry run ✅ 12/17). **M-003 proposed** (ask #3). M-005 dormant.
 
 ## Next actions (dated or triggered)
 1. **Every run:** INBOX/OUTBOX for answers (asks #1–#3, Kuningan).
-2. **12/18 07:00 readout (only poll unless W1 goes live):** lock 12/17; 7d 12/11–12/17. Log: W1 ad sets activated? If yes → stage 0 same run (who/when, were W1-08/12/14/15 fixed) and add 13:00/19:00 polls for delivery days 1–3.
+2. **12/18 07:00 readout (only poll unless W1 goes live):** lock 12/17; 7d 12/11–12/17; BC adset split for 12/16 (≈ Rp 261k outside 013, W1 = 0: which sets?). Log: W1 ad sets activated? If yes → stage 0 same run (who/when, were W1-08/12/14/15 fixed) and add 13:00/19:00 polls for delivery days 1–3.
 3. W1 rules (card): delivery share by day 3 (< 5% = throttled); kill ≥ 190k/0 or ≥ 285k/≤1; pooled 7-day read vs rest of BC (keeper ≤ 95k AND ≤ rest × 1.2; fail > 113k on ≥ 600k; else 14-day re-read). Split CPL at activation day if BC spend jumps > 30%.
 4. Spend trigger: BC < Rp 150k/day for 2 days → read 013 delivery + campaign row (12/16 360.6k reset it).
 5. **"W1 W2 done" (site) seen:** runbook at the top of `w1w2_lift_template.md`. **M-003 yes:** hand Alvian §6b WA message.
 
 ## Groundwork backlog (for quiet runs; must be useful even if no ask is ever applied)
-1. **Weekly #7 dry run ≈ 12/18** (`weekly/2026-12-21.md`): walk every ☐; pre-fill locked days 12/15–12/17; add a W1 ad-set row.
-2. **Retro #9 prep** (due ≈ 12/19): draft `retro_prep/2026-12-18_retro9_prep.md` on 12/18 (topic: 2 [RISK] calls 12/14 ✗ / 12/16 ✓; ask stacking vs team-lever asks).
+1. **Retro #9 prep** (due ≈ 12/19): draft `retro_prep/2026-12-18_retro9_prep.md` on 12/18 (topic: 2 [RISK] calls 12/14 ✗ / 12/16 ✓; ask stacking vs team-lever asks; c1 slip 12/17).
+2. **Weekly template:** fold the "new team lever" row (R2b: status, delivery share, kill) into `playbooks` weekly section so it isn't re-invented per lever.
 3. **Dec price/competitor scan refresh:** only if a copy claim needs it (11/28 scan stands).
 
 ## Standing facts
