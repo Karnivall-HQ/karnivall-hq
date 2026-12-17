@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-17 13:01 WIB (12/16 BC adset split read; W1 sets paused as of 08:01)_
+_Last updated: 2026-12-17 16:01 WIB (retro #9 prep drafted; W1 sets paused as of 08:01)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -15,7 +15,7 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 5. **"W1 W2 done" (site) seen:** runbook at the top of `w1w2_lift_template.md`. **M-003 yes:** hand Alvian §6b WA message.
 
 ## Groundwork backlog (for quiet runs; must be useful even if no ask is ever applied)
-1. **Retro #9 prep** (due ≈ 12/19): draft `retro_prep/2026-12-18_retro9_prep.md` on 12/18 (topic: 2 [RISK] calls 12/14 ✗ / 12/16 ✓; ask stacking vs team-lever asks; c1 slip 12/17).
+1. **Retro #9** (≈ 12/19): prep drafted ✅ `retro_prep/2026-12-18_retro9_prep.md`; fill its ☐ cells after the 12/18 + 12/19 locks, then run `protocols/retro.md`.
 2. **Dec price/competitor scan refresh:** only if a copy claim needs it (11/28 scan stands).
 3. **M-002 weekly #8 skeleton (12/28):** first quiet run after the 12/21 report, per playbook A1 + A7.
 
