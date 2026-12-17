@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-17 11:01 WIB (weekly playbook A7 new-team-lever block added; W1 sets paused as of 08:01)_
+_Last updated: 2026-12-17 13:01 WIB (12/16 BC adset split read; W1 sets paused as of 08:01)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -9,7 +9,7 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 
 ## Next actions (dated or triggered)
 1. **Every run:** INBOX/OUTBOX for answers (asks #1–#3, Kuningan).
-2. **12/18 07:00 readout (only poll unless W1 goes live):** lock 12/17; 7d 12/11–12/17; BC adset split for 12/16 (≈ Rp 261k outside 013, W1 = 0: which sets?). Log: W1 ad sets activated? If yes → stage 0 same run (who/when, were W1-08/12/14/15 fixed) and add 13:00/19:00 polls for delivery days 1–3.
+2. **12/18 07:00 readout (only poll unless W1 goes live):** lock 12/17; 7d 12/11–12/17; Log: W1 ad sets activated? If yes → stage 0 same run (who/when, were W1-08/12/14/15 fixed) and add 13:00/19:00 polls for delivery days 1–3.
 3. W1 rules (card): delivery share by day 3 (< 5% = throttled); kill ≥ 190k/0 or ≥ 285k/≤1; pooled 7-day read vs rest of BC (keeper ≤ 95k AND ≤ rest × 1.2; fail > 113k on ≥ 600k; else 14-day re-read). Split CPL at activation day if BC spend jumps > 30%.
 4. Spend trigger: BC < Rp 150k/day for 2 days → read 013 delivery + campaign row (12/16 360.6k reset it).
 5. **"W1 W2 done" (site) seen:** runbook at the top of `w1w2_lift_template.md`. **M-003 yes:** hand Alvian §6b WA message.
@@ -30,4 +30,5 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 ## Open loops (current state, one line each)
 - Site (12/17 07:0x curl): Jakarta Pusat ×9, Rp 800.000 in FAQ, "akan launching di ITC Kuningan" → NOT MET, unchanged since 11/27. Site ask open since 11/13. WA script NOT sent.
 - Log: last human edits 12/16 13:53–22:16 (W1 build, all paused). Live ad sets untouched since 12/04 except Static pause 12/16.
+- 12/16 split (read 13:01): 013 99,630 / 0 (38 LPV); other Fab Real 108,333 / 0 (004 30.4k, 016 29.3k, 012 18.1k); older BC sets 152,784 / 1 (BC4-08) → 86 LPV / 1 lead = 1.2% *(calc)*: spread wide, a conversion miss, not one set blowing up.
 - Retro #8 done 12/12 (next ≈ 12/19). c2 waits on lead value or the W1 lever's 7-day read.
