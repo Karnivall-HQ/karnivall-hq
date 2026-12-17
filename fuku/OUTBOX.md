@@ -7,7 +7,7 @@
 
 - ⚠️ **[RISK] 2026-12-17 07:01 · Criterion 1 slipped: 7d CPL 12/10–12/16 = Rp 131.7k vs 95k ❌** (Rp 1,975,767 / 15 leads, 28% of Rp 1M) *(calc)*. As flagged yesterday: 12/09 (Rp 545k / 11) dropped out, and 12/16 spent **Rp 360,581 for 1 lead**. c1 was met on 12/05 and stays met as reported; this is a slip, not a re-open. 12/18 is ❌ too (would need ≥ 7 leads today) *(calc)*. 0 changes to live ad sets by anyone, so it is delivery/conversion, not an edit.
   - 🆕 The team built **7 new ad sets ("W1_AS1–AS7", 16 ads) inside BC on 12/16, all PAUSED**, cap 113k, starts 12/16–12/18. This is the first new spend lever since Static Test 01. Read card + rules written: `fab_advertising/reports/2026-12-17_team_w1_adsets_read_card.md`.
-  - ⚠️ 3 of them have broken copy (blank place name before "— Parkir Mobil Atas P6" in W1-12 + W1-15; W1-08 lost "Mall ITC Kuningan"). See ask #1 below.
+  - ⚠️ 4 of them have broken copy (blank place name in W1-12, W1-14 + W1-15; W1-08 lost "Mall ITC Kuningan"). See ask #1 below.
 
 - 📊 **[REPORT] 2026-12-05 07:01 · M-001 deadline: criterion 1 ✅, criterion 2 ❌.**
   - ✅ 7d 11/28–12/04 Rp 1,238,242 / 19 = **65.2k** vs 95k *(calc)*. Met by mix: BC ≈ 98% of spend.
@@ -29,7 +29,7 @@
   - 💡 At 100.9k, the extra spend pays back in 2 months if **≥ 7.4% of leads rent** (≈ 1 in 13; 2.3% on 6 months) *(calc, §4b)*. That is why ask #2 (lead value) is now the deciding input for criterion 2, not more ad tests.
 
 ### Needs you (max 3, ranked)
-1. ❓ **[DECISION] 2026-12-17 · Before the team's new W1 ad sets go live, fix 3 ad texts?** W1-12 + W1-15: fill the blank before "— Parkir Mobil Atas P6" (→ "Mall ITC Kuningan"); W1-08: "Gudang Self-storage Fab & Landmark Tower Sudirman" → "Gudang Self-storage Fab di Mall ITC Kuningan & Landmark Tower Sudirman". 5 minutes for Markus, before activation (editing later restarts learning). My recommendation: **yes**. Details: `fab_advertising/reports/2026-12-17_team_w1_adsets_read_card.md`.
+1. ❓ **[DECISION] 2026-12-17 · Before the team's new W1 ad sets go live, fix 4 ad texts?** W1-12 + W1-15: fill the blank before "— Parkir Mobil Atas P6" (→ "Mall ITC Kuningan"); W1-14: "di lokasi ke-2:!" → "di lokasi ke-2: Mall ITC Kuningan (Parkir Mobil Atas P6)!"; W1-08: "Gudang Self-storage Fab & Landmark Tower Sudirman" → "Gudang Self-storage Fab di Mall ITC Kuningan & Landmark Tower Sudirman". 5 minutes for Markus, before activation (editing later restarts learning). (08:01: I've now read all 16; the other 12 are clean; still all paused.) My recommendation: **yes**. Details: `fab_advertising/reports/2026-12-17_team_w1_adsets_read_card.md`.
 
 2. ❓ **[DECISION] 2026-11-13 → re-asked 11/23 · Site W1+W2 (10 min): "Jakarta Pusat" → "Jakarta Selatan" ×9 + FAQ "Rp 800.000" → 750?** Still unchanged (curl 12/03 07:0x). Paste-ready: §F of `fab_advertising/reports/2026-11-11_w1w2_paste_ready.md`. My recommendation: **yes**. Reply "W1 W2 done" + who edits.
    → **12/05 07:01:** still unchanged (curl: Pusat ×9, 800 ×1 + WA form ×1). Criterion 1 is met without it; it is now the cheapest lever for criterion 2 (more leads per click on the extra spend the 113k sets just started taking).

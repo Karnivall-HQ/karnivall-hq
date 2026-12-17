@@ -18,18 +18,20 @@ _Naming: the team's "W1" = their wave 1 of ad sets. It is **not** Fuku's "W1+W2"
 | AS6 RealP6 PickupMuat | 120255050887350572 | W1-12, 13, 14 |
 | AS7 RealP6 LokasiWeekend | 120255050895150572 | W1-15, 16 |
 
-## Copy + page check (6 of 16 creatives read; page curl 12/17 07:0x, HTTP 200)
+## Copy + page check (all 16 creatives read: 6 at 07:01, 10 at 08:01 on 12/17; page curl 12/17 07:0x, HTTP 200)
 Fix **before activating** (cheap now, a re-learn later):
 1. ⚠️ **W1-12** (gratis_pickup): "Lokasi Baru: **— Parkir Mobil Atas P6**": the place name is missing before the dash.
 2. ⚠️ **W1-15** (lokasi_strategis): "ada langsung di dalam **— Parkir Mobil Atas P6**": same blank.
 3. ⚠️ **W1-08** (kantor_sudirman_arsip): "ke Gudang Self-storage Fab **& Landmark Tower Sudirman**": "Mall ITC Kuningan" seems dropped.
+3b. ⚠️ **W1-14** (unit_pribadi_aman), found 08:01: "kondisi asli Gudang Self-storage Fab di **lokasi ke-2:!** ✨": the place name is missing after "lokasi ke-2:" → "di lokasi ke-2: Mall ITC Kuningan (Parkir Mobil Atas P6)! ✨".
    (W1-03 has the full line "Mall ITC Kuningan Parkir Mobil Atas P6", so 1–3 look like a find/replace slip. INFERRED.)
 4. Ad ↔ page mismatches (all 16 send clicks to this page): ads say Jakarta Selatan & Sudirman, Rp750rb, "Lokasi ke-2 / BUKA Sabtu & Minggu"; the page still says **"Jakarta Pusat" ×9**, **"Rp 800.000"** in the FAQ, and FAQ **"akan launching di ITC Kuningan"**. This is ask #1 (W1+W2) plus the parked Kuningan line, now on 16 more ads.
-- 10 creatives not read yet (W1-01/02/04/06/07/09/10/11/13/14): read at stage 0 on launch day.
+- 08:01 read of the other 10 (W1-01/02/04/06/07/09/10/11/13/14): only W1-14 is broken (3b). The other 9 are clean: 750rb, Jakarta Selatan & Sudirman, Gratis Pick-up 1x, 2 m units, Sabtu & Minggu buka. Nits, no fix needed: W1-01/02 say "Gratis Pick-up" twice; W1-09 says "Parkir Mobil Atas P6" without the mall name. W1-10's image mapping checked: 9x16 = 1080×1920 on Stories/Reels, 4x5 = 1080×1350 on Feed ✓.
+- Status 12/17 08:01: all 7 ad sets still PAUSED, no ad edited since 12/16 22:20 WIB → fixes 1–3b are still cheap.
 
 ## Read rules (fixed before launch; applied at 07:00 readouts on full days)
 Day 1 = first full PST day with W1 spend > 0 (activity log gives the activation time; split that day if it starts mid-day).
-1. **Stage 0 (launch day):** activity log for who activated what; read the other 10 bodies; note whether fixes 1–3 were made.
+1. **Stage 0 (launch day):** activity log for who activated what; note whether fixes 1–3b were made (all 16 bodies already read).
 2. **Delivery (day 1–3):** W1 pooled spend ÷ BC spend. Expect slow: Fab Real's 113k sets took 3 days to spend (12/01 → 12/04). < 5% by day 3 = cap-throttled (volume only, no CPL read).
 3. **Per-ad-set kill (any readout):** spend ≥ Rp 190k with 0 leads, or ≥ Rp 285k with ≤ 1 lead → propose a pause of that ad set.
 4. **Comparative (pooled, 7 full days):** W1 pooled CPL vs the rest of BC on the same days. **Keeper:** ≤ 95k AND ≤ rest-of-BC × 1.2. **Fail:** > 113k on ≥ Rp 600k. **Middle zone:** keep running, re-read at 14 days (no change list).
