@@ -1,5 +1,5 @@
 # Playbook: Weekly ads health report (M-002)
-_Created 2026-11-05 22:01 WIB. **v2 2026-11-21 11:01 WIB** from runs #1 (11/09), #2 (11/16) and the 11/23 skeleton (dry runs 11/14, 11/17; pre-pulls 11/18–11/21)._
+_Created 2026-11-05 22:01 WIB. **v2 2026-11-21 11:01 WIB** from runs #1 (11/09), #2 (11/16) and the 11/23 skeleton (dry runs 11/14, 11/17; pre-pulls 11/18–11/21). · A7 "new team lever" block added 2026-12-17._
 
 **When:** first heartbeat on Monday at/after 07:00 WIB; deliver by 09:00 WIB. Window = last complete Mon→Sun (at Mon 07:00 the last complete day is Sunday).
 **Output:** `fab_advertising/reports/weekly/YYYY-MM-DD.md` (named by the Monday it is delivered) + one [REPORT] in OUTBOX that **replaces** last week's weekly report.
@@ -12,6 +12,12 @@ _Created 2026-11-05 22:01 WIB. **v2 2026-11-21 11:01 WIB** from runs #1 (11/09),
 4. **Pre-pull partial weeks** on quiet runs (campaign / ad-set, `time_increment=1`) and lock finished days. Monday **re-pulls the whole week anyway** (cheaper than stitching) and uses the pre-pull only as a cross-check. No verdict from < 7 days, but a pre-set trigger crossed mid-week (e.g. "> 30k → pick-level split") means the split is pre-pulled before Monday.
 5. **Pre-set every rule before the data** (keep / pause / flag lines with their thresholds) and resolve rule overlaps in advance (keep wins on a tie). Flag lines only from weeks with **≥ 10 leads** (tests A10).
 6. **Wire mid-week state:** when an account changes structurally mid-week (budget, cap, bid strategy, min spend, pause), add a `STATE <date> <time>` line in the tracker and a split rule (capped days / change day / after days) to the skeleton the same run.
+7. **New team lever = standard R2b block (added 12/17 from W1_AS1–AS7, Static Test 01, Fab Real group).** When the log shows the team built new ad sets/campaigns (paused or live), the same run adds to the skeleton, copied from the lever's read card, never re-invented:
+   - **Rule row** `R2b <lever> (<ids/name pattern>, cap X, built <date>)` with 3 branches written verbatim: *paused on report day* → one line "0 spend, paused, ask #N open since <date>" · *live < 7 full days* → stage 0 (who/when activated, open copy/setup asks applied?) + **delivery share by day 3** (< 5% of the parent campaign = throttled at cap, the Static Test 01 pattern) + per-set kill (≥ 2× cap / 0 leads or ≥ 3× cap / ≤ 1 lead → pause proposal) · *≥ 7 full days* → the card's pooled comparative rule (lever vs rest of parent; keeper / fail / re-read thresholds), no other verdict.
+   - **Group-table row** `↳ <lever> (R2b)` with share-of-parent, and the "rest of parent" row re-defined to exclude it (mix-shift guard B4).
+   - **Run-sheet row** pinning the lever's ids + `effective_status` + spend, plus one optional row for any open copy/setup ask on it ("applied?" from the creatives/log, not memory).
+   - **R1 split hook:** activation inside the window → split the parent at the activation-day burst if its spend jumps > 30%.
+   - Name it apart from any site/other ask that shares a label (12/17: team "W1_AS" ad sets ≠ site "W1+W2" asks).
 
 ## B. Monday run (~14–15 read-only calls, ~15 min)
 1. **Activity log FIRST** (each spending account, since Mon 00:00 WIB of the window, limit ≤ 40, group by `actor_id`: Markus/Rudi MCP 61594758338050, TourHub 61557670947597). A budget/cap/min-spend/pause edit changes how every row below is read; log beats the STATE line if they disagree.

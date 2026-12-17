@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-17 10:01 WIB (weekly #7 dry run done; W1 sets paused as of 08:01)_
+_Last updated: 2026-12-17 11:01 WIB (weekly playbook A7 new-team-lever block added; W1 sets paused as of 08:01)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -16,8 +16,8 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 
 ## Groundwork backlog (for quiet runs; must be useful even if no ask is ever applied)
 1. **Retro #9 prep** (due ≈ 12/19): draft `retro_prep/2026-12-18_retro9_prep.md` on 12/18 (topic: 2 [RISK] calls 12/14 ✗ / 12/16 ✓; ask stacking vs team-lever asks; c1 slip 12/17).
-2. **Weekly template:** fold the "new team lever" row (R2b: status, delivery share, kill) into `playbooks` weekly section so it isn't re-invented per lever.
-3. **Dec price/competitor scan refresh:** only if a copy claim needs it (11/28 scan stands).
+2. **Dec price/competitor scan refresh:** only if a copy claim needs it (11/28 scan stands).
+3. **M-002 weekly #8 skeleton (12/28):** first quiet run after the 12/21 report, per playbook A1 + A7.
 
 ## Standing facts
 - Re-scope or revised number → `fuku/bin/sweep.sh "<old>"` same run. Pre-written text: re-pull every dated claim before pasting.
