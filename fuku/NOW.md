@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-18 07:01 WIB (12/18 readout: 12/17 locked; W1 still paused)_
+_Last updated: 2026-12-18 16:01 WIB (quiet run: OUTBOX Open trimmed to one report per mission; W1 still paused)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
