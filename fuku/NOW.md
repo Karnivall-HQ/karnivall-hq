@@ -1,34 +1,34 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-17 16:01 WIB (retro #9 prep drafted; W1 sets paused as of 08:01)_
+_Last updated: 2026-12-18 07:01 WIB (12/18 readout: 12/17 locked; W1 still paused)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
-- **M-001 (P0):** criterion 1 ❌ since 12/17: 7d 12/10–12/16 Rp 1,975,767 / 15 = **131.7k** *(calc)* (met 12/05, reported as a slip). 12/18 ❌ too (base 12/11–12/16 1,502,852 / 10 = 150.3k; needs ≥ 7 leads on 12/17). Criterion 2 ❌ **28%** of Rp 1M.
-- **Team "W1_AS1–AS7"** (NOT site W1+W2): 7 ad sets / 16 ads in BC, PAUSED, cap 113k, starts 12/16–12/18, 0 spend. Read card: `fab_advertising/reports/2026-12-17_team_w1_adsets_read_card.md`. OUTBOX ask #1 = fix 4 broken texts (W1-08/12/14/15) before activation; all 16 bodies read 12/17 08:01, other 12 clean.
-- **M-002 (P1):** weekly #7 on 12/21 (skeleton + dry run ✅ 12/17). **M-003 proposed** (ask #3). M-005 dormant.
+- **M-001 (P0):** criterion 1 ❌ since 12/17: 7d 12/11–12/17 Rp 1,963,717 / 15 = **130.9k** *(calc)* (met 12/05, reported as a slip). 12/17 alone was good: BC 460,421 / 5 = 92.1k, Lead÷LPV 3.0%. 12/19 ❌ unless 12/18 brings ≥ 7 leads at ≈ Rp 300k (base 12/12–12/17 1,525,497 / 13 = 117.3k). Criterion 2 ❌ **28%** of Rp 1M.
+- **Team "W1_AS1–AS7"** (NOT site W1+W2): 7 ad sets / 16 ads in BC, PAUSED, cap 113k, 0 spend, no edits since 12/16 22:20. Read card: `fab_advertising/reports/2026-12-17_team_w1_adsets_read_card.md`. OUTBOX ask #1 = fix 4 broken texts (W1-08/12/14/15) before activation.
+- **M-002 (P1):** weekly #7 on 12/21 (skeleton + dry run ✅; locks to 12/17 filled). **M-003 proposed** (ask #3). M-005 dormant.
 
 ## Next actions (dated or triggered)
 1. **Every run:** INBOX/OUTBOX for answers (asks #1–#3, Kuningan).
-2. **12/18 07:00 readout (only poll unless W1 goes live):** lock 12/17; 7d 12/11–12/17; Log: W1 ad sets activated? If yes → stage 0 same run (who/when, were W1-08/12/14/15 fixed) and add 13:00/19:00 polls for delivery days 1–3.
+2. **12/19 07:00 readout (only poll unless W1 goes live):** lock 12/18; 7d 12/12–12/18; log: W1 activated? If yes → stage 0 same run (who/when, were W1-08/12/14/15 fixed) + 13:00/19:00 polls for delivery days 1–3. Then **retro #9** (fill ☐ cells in `retro_prep/2026-12-18_retro9_prep.md`, run `protocols/retro.md`).
 3. W1 rules (card): delivery share by day 3 (< 5% = throttled); kill ≥ 190k/0 or ≥ 285k/≤1; pooled 7-day read vs rest of BC (keeper ≤ 95k AND ≤ rest × 1.2; fail > 113k on ≥ 600k; else 14-day re-read). Split CPL at activation day if BC spend jumps > 30%.
-4. Spend trigger: BC < Rp 150k/day for 2 days → read 013 delivery + campaign row (12/16 360.6k reset it).
+4. Spend trigger: BC < Rp 150k/day for 2 days → read 013 delivery + campaign row (12/17 460k reset it).
 5. **"W1 W2 done" (site) seen:** runbook at the top of `w1w2_lift_template.md`. **M-003 yes:** hand Alvian §6b WA message.
 
 ## Groundwork backlog (for quiet runs; must be useful even if no ask is ever applied)
-1. **Retro #9** (≈ 12/19): prep drafted ✅ `retro_prep/2026-12-18_retro9_prep.md`; fill its ☐ cells after the 12/18 + 12/19 locks, then run `protocols/retro.md`.
-2. **Dec price/competitor scan refresh:** only if a copy claim needs it (11/28 scan stands).
-3. **M-002 weekly #8 skeleton (12/28):** first quiet run after the 12/21 report, per playbook A1 + A7.
+1. **Retro #9** (12/19 after the readout): prep ✅; 12/18 cells filled.
+2. **M-002 weekly #8 skeleton (12/28):** first quiet run after the 12/21 report, per playbook A1 + A7.
+3. **Dec price/competitor scan refresh:** only if a copy claim needs it (11/28 scan stands).
 
 ## Standing facts
 - Re-scope or revised number → `fuku/bin/sweep.sh "<old>"` same run. Pre-written text: re-pull every dated claim before pasting.
 - Read `playbooks/meta-ads-algorithm.md` + `meta-cpl-diagnosis.md` + `meta-tests-and-proposals.md` before ads work, `meta-modelling-and-planning.md` before any model, `meta-creative-build.md` before any brief, `ad-copy-page-check.md` before copy is paste-ready.
 - Cloud Fuku: routine trig_01NGMFnv9BpvRp1jQjkAwUVJ, hourly 07–22 WIB. Propose-only: never call Meta write tools.
 - Fab account 484578521394893, pixel 405755485775053 (day buckets = PST days). Page https://fabwarehouses.com/sewa-gudang-self-storage-jakarta/. PEIKIRA `120254051672440572` (PAUSED 12/03); BC `120236222888610572` (5M/day, proven sets cap 94,250; 16 Fab Real sets + 7 W1 sets at 113k; Adset013 `120254759731480572`); Static Test 01 `120254733546200572` (PAUSED 12/16).
-- Creative copy = `asset_feed_spec` (body/title fields come back empty). Activity log: pull to file, parse with jq (`extra_data` → `fromjson`). Actor 61594758338050 = Rudi MCP app (Markus); 1684366339 = Markus Power Editor.
-- Locks BC: 12/10 461734/5 · 12/11 429674/2 · 12/12 212484/1 · 12/13 200761/1 · 12/14 115867/3 · 12/15 154570/2 · 12/16 360581/1. Static 12/10–12/16 40,096 / 0. 013: 12/14 73593/2 · 12/15 91275/2 · 12/16 99630/0.
+- Creative copy = `asset_feed_spec` (body/title fields come back empty). Activity log: pull to file, parse with jq (`extra_data` → `fromjson`); empty pages can still carry a cursor. Actor 61594758338050 = Rudi MCP app (Markus); 1684366339 = Markus Power Editor.
+- Locks BC: 12/11 429674/2 · 12/12 212484/1 · 12/13 200761/1 · 12/14 115867/3 · 12/15 154570/2 · 12/16 361025/1 (rev. 12/18) · 12/17 460421/5. Static 12/11–12/16 28,915 / 0, 12/17 0. 013: 12/14 73593/2 · 12/15 91275/2 · 12/16 99630/0 · 12/17 139972/0.
 
 ## Open loops (current state, one line each)
 - Site (12/17 07:0x curl): Jakarta Pusat ×9, Rp 800.000 in FAQ, "akan launching di ITC Kuningan" → NOT MET, unchanged since 11/27. Site ask open since 11/13. WA script NOT sent.
-- Log: last human edits 12/16 13:53–22:16 (W1 build, all paused). Live ad sets untouched since 12/04 except Static pause 12/16.
-- 12/16 split (read 13:01): 013 99,630 / 0 (38 LPV); other Fab Real 108,333 / 0 (004 30.4k, 016 29.3k, 012 18.1k); older BC sets 152,784 / 1 (BC4-08) → 86 LPV / 1 lead = 1.2% *(calc)*: spread wide, a conversion miss, not one set blowing up.
-- Retro #8 done 12/12 (next ≈ 12/19). c2 waits on lead value or the W1 lever's 7-day read.
+- Log: last human edits 12/16 13:53–22:16 (W1 build, all paused). Only a Meta billing entry since (12/18 06:25).
+- Adset013: 2 days, Rp 239,602 / 0 leads (12/16–12/17, 83 LPV) *(calc)*; below its 2×-cap watch line, older BC sets carried 12/17. Read in weekly #7.
+- Retro #8 done 12/12 (next 12/19). c2 waits on lead value or the W1 lever's 7-day read.
