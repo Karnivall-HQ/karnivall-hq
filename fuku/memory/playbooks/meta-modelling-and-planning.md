@@ -45,5 +45,9 @@ Any scenario table ("if X goes live by date D, 7d CPL ≈ …"), break-even for 
 - F3. Competitor prices (ID self-storage): compare per m³ on the 2–3 operators that publish, INFERRED with n; use for copy angle ("all-in", never "termurah"), not for a pricing ask.
 - F4. A capped group that sat throttled can ramp with no edit in the log (12/04: Fab Real Rp 21k → 94k in a day at the same 113k cap). Treat it as delivery change, not a re-base; read it on the card's pre-written comparative date, not on the ramp day.
 
+## G. Next-day 7d projection (retro #9, 2026-12-19)
+- G1. Every readout (daily and weekly) projects tomorrow's 7d: drop the oldest day, add one day, and show it as a **2-way table**: spend at the last-day pace and at the last-3-day pace × 0…4 leads (12/14: a ✅ week hid 70.6k → 210.7k halves).
+- G2. Raise a [RISK] only if the miss holds at the **last-day spend** too (12/15: held spend at the 3-day pace 281k, the day spent 118k, 3 leads gave 89.3k ✅ → false alarm). Score: 12/14 call ✗, 12/16 call ✓ after the fix.
+
 ## Last validated
 2026-11-28 (Retro #6: A6–A7) · 2026-11-21 (Retro #5: A5, C4, E4–E6) · 2026-11-16 (Retro #4: §D, §E, C1 order) · 2026-11-14 · M-001 (11/20 gate brief, 12/05 criterion-1 path, ADSET-3 read card, weekly photo calendar).

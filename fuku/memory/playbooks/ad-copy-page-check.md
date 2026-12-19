@@ -18,7 +18,8 @@ Before any ad copy, sticker, WA script or site replacement text is marked "paste
 6. Re-read numeric facts (sizes, prices) from the page every time; never reuse them from an older audit.
 7. **Map every grep hit to its visible line** before saying "×N fixes": strip script/style; schema copies and footers inflate counts ("Rp 800.000 ×3" = 1 FAQ answer, 11/11). Hand over exact find → replace strings.
 8. **Re-using a sheet older than 3 days → re-run the page count first.** Turn each fact gate the page already answers into the page's own wording (STATED); keep only gates the page can't answer (11/20: Wave 1 held 8 days on "free pickup / no deposit", which the page says ×7 / ×1). (Retro #5)
-9. Write a "Page check" table + "What changed and why" in the deliverable, and fix the source doc too so the old wording can't come back.
+9. **Batch slip = read the whole batch first (retro #9, 12/17).** When one ad in a team batch shows a find/replace slip (blank place name, lost location), pull every ad of the batch in one `ads_get_creatives` call (≤ 100 ids, with `asset_feed_spec`) before writing the fix ask, so the ask goes out complete once (12/17: 3 texts at 07:01, 4th found at 08:01).
+10. Write a "Page check" table + "What changed and why" in the deliverable, and fix the source doc too so the old wording can't come back.
 
 ## Labels
 Page counts = STATED (site). Physical or ad-data backing = INFERRED. Nothing here is confirmed by Alvian until he says so.

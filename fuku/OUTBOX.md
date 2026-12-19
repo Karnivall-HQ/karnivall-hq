@@ -9,6 +9,7 @@
   - 🆕 The team built **7 new ad sets ("W1_AS1–AS7", 16 ads) inside BC on 12/16, all PAUSED**, cap 113k, starts 12/16–12/18. This is the first new spend lever since Static Test 01. Read card + rules written: `fab_advertising/reports/2026-12-17_team_w1_adsets_read_card.md`.
   - ⚠️ 4 of them have broken copy (blank place name in W1-12, W1-14 + W1-15; W1-08 lost "Mall ITC Kuningan"). See ask #1 below.
   - 📊 **12/18 07:01 (no new ask):** 12/17 BC **Rp 460,421 / 5 = 92.1k**, best day since 12/10 (Lead÷LPV 5/167 = 3.0%) *(calc)*. All 5 leads came from the older BC sets (Rp 320k); Adset013 took Rp 139,972 / **0** (45 LPV). 7d 12/11–12/17 **Rp 1,963,717 / 15 = 130.9k ❌ at 28% of Rp 1M** *(calc)*. 12/19 still ❌ unless 12/18 brings ≥ 7 leads at ≈ Rp 300k spend. W1 sets still PAUSED, 0 spend; 0 human edits since 12/16 22:20.
+  - 📊 **12/19 07:01 (no new ask):** 12/18 BC **Rp 287,422 / 0 leads** (101 LPV). I checked the pixel: the Lead event on the thank-you page still fires (4–8/day all week), so this is a conversion problem, not tracking. 7d 12/12–12/18 **Rp 1,813,491 / 13 = 139.5k ❌ at 26% of Rp 1M** *(calc)*. 12/20 stays ❌ even with 4 leads today (117.5k) *(calc)*. W1 still paused, 0 human edits.
   - 💡 At 100.9k, the extra spend pays back in 2 months if **≥ 7.4% of leads rent** (≈ 1 in 13; 2.3% on 6 months) *(calc, §4b)*. That is why ask #2 (lead value) is now the deciding input for criterion 2, not more ad tests.
 
 ### Needs you (max 3, ranked)
@@ -31,12 +32,12 @@ _Ad-account asks: none open (W0 + both PEIKIRA asks resolved 12/04; PEIKIRA paus
   - 🚀 Incess Rp 10.59M / 337 = **31.4k** (+2.8% WoW): stable, no flags. Same 2 tiny Fab CTR flags, same 4 disabled accounts.
   - 👉 No new ask. Re-read 12/15 07:00. Report: `fab_advertising/reports/weekly/2026-12-14.md`.
 
-- **[REPORT] 2026-12-12 08:01 · 🔧 Retro #8 (self-improvement, week 12/06–12/12).**
-  - 🚀 Wins: criterion 1 held every day (7d 80.0k ✅ vs 95k); spend **18% → 45% of Rp 1M** in a week; BC best day 12/09 Rp 545k / 11 leads *(calc)*.
-  - ⚠️ Misses: criterion 2 still has no honest date: the lever that grew (Adset013) is saturated at ≈ Rp 285–308k/day; 7d CPL drifting up (65.2k → 80.0k). 0 of my asks applied (site ask 29 days).
-  - 🔧 Changed in me: 4 lessons → playbooks (card branches quoted word for word; a "propose a date" branch needs spend headroom first; split CPL when spend jumps > 30%). Polls cut 3 → 1/day while nothing has a read due.
-  - ❓ Need: ask #2 (M-003 lead value): it now decides criterion 2, not more ad tests.
-  - 👉 Next week: weekly #6 on 12/14; no new ad-side asks until lead value is known or the team ships a new spend lever.
+- **[REPORT] 2026-12-19 07:01 · 🔧 Retro #9 (self-improvement, week 12/12–12/18).**
+  - 🚀 Wins: the next-day projection got fixed in a day (the 12/16 [RISK] call was right). The team shipped a new spend lever (7 W1 ad sets), and I caught 4 broken texts before it went live.
+  - ⚠️ Misses: criterion 1 slipped on 12/17 and is now **139.5k** (7d, 13 leads). Spend fell from **45% to 26% of Rp 1M**. 0 asks applied (the site ask is 36 days old). Visitors turning into leads fell from 3.9% to **2.2%** (584 LPV) *(calc)*.
+  - 🔧 Changed in me: 6 lessons moved into playbooks (2-way projection §G, read the whole ad batch before a copy-fix ask, zero-lead-day tracking check). New rule: **no new ad-side proposals until leads per visitor are back ≥ 2.5%**, because the leak is on the page, not in the ads.
+  - ❓ Need: **ask #1** (fix 4 W1 texts before activation). Then ask #2: the site still says Jakarta Pusat ×9 / Rp 800.000 / "akan launching", and that page is where the drop is.
+  - 👉 Next week: weekly #7 on 12/21; W1 stage 0 + day-3 read if it goes live; c1 recovery depends on the site fix plus clean W1 copy.
 
 ## Parked
 
@@ -88,6 +89,14 @@ _Ad-account asks: none open (W0 + both PEIKIRA asks resolved 12/04; PEIKIRA paus
 - **[FYI] 2026-11-05 · Questions only you can answer:** What is a lead worth for each business (close rate, deal value)? Which businesses does Karnivall run vs. serve as clients (Incess, Travell Fi, The North Case, GudangHub, Jinhe, Karnivall)? What is `fab_advertising/` (ad names use "FAB")?
 
 ## Resolved
+
+- **[REPORT] 2026-12-12 08:01 · 🔧 Retro #8 (self-improvement, week 12/06–12/12).**
+  - 🚀 Wins: criterion 1 held every day (7d 80.0k ✅ vs 95k); spend **18% → 45% of Rp 1M** in a week; BC best day 12/09 Rp 545k / 11 leads *(calc)*.
+  - ⚠️ Misses: criterion 2 still has no honest date: the lever that grew (Adset013) is saturated at ≈ Rp 285–308k/day; 7d CPL drifting up (65.2k → 80.0k). 0 of my asks applied (site ask 29 days).
+  - 🔧 Changed in me: 4 lessons → playbooks (card branches quoted word for word; a "propose a date" branch needs spend headroom first; split CPL when spend jumps > 30%). Polls cut 3 → 1/day while nothing has a read due.
+  - ❓ Need: ask #2 (M-003 lead value): it now decides criterion 2, not more ad tests.
+  - 👉 Next week: weekly #6 on 12/14; no new ad-side asks until lead value is known or the team ships a new spend lever.
+  → _Superseded by retro #9 report, 2026-12-19._
 
 - ✅ _(moved from Open 12/18 16:01: superseded by the 12/17 [RISK]; daily lines kept for history)_ 📊 **[REPORT] 2026-12-05 07:01 · M-001 deadline: criterion 1 ✅, criterion 2 ❌.**
   - ✅ 7d 11/28–12/04 Rp 1,238,242 / 19 = **65.2k** vs 95k *(calc)*. Met by mix: BC ≈ 98% of spend.

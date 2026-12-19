@@ -28,6 +28,9 @@
 - Activity log (retro #7): poll by time window with `limit` ≥ 500; group by actor **name** + every known ID (Markus = 1684366339 and 61594758338050); big pulls → save to file, jq, `extra_data | fromjson`. `extra_data.campaign_id` can hold an **ad set** id: confirm with the object's own `campaign_id` before calling it a new campaign.
 - Funnel ratios (retro #7): before calling a ratio drop a leak, z-test it and say whether numerator or denominator moved (< 30 conversions/week → noise unless z > 2). Label pre- vs post-click only from link-CTR → LPV÷click → Lead÷LPV for both weeks in one pull.
 - Pixel day buckets (retro #8): `ads_get_dataset_stats` days are Meta **PST days** (each starts 15:00 WIB), so a day-granularity pixel window is 9 h off the WIB ad window and re-pulls shift on alignment alone (12/07: 1,010 → 1,136 VC). For a ratio against ad-window spend, use `granularity=hour` summed over WIB-aligned epochs; day rows only for trend shape, labelled "PST days".
+- Pixel hourly (retro #9): `granularity=hour` with an explicit 7d/14d start+end returned `stats: []`; pull hourly in ≤ 48 h chunks (or start_time only) and sum; if still empty, fall back to PST days and label them.
+- Creative copy (retro #9): Flexible/placement-customized ads return empty `body`/`title`; request `asset_feed_spec` (bodies/titles) in the same call as `link_url`. Write "site W1+W2" vs "team W1 ad sets" so the two never merge.
+- Zero-lead day on ≥ 80 LPV (retro #9, 12/18: Rp 287k, 101 LPV, 0 leads): before calling it conversion, check the pixel `Lead` count by PST day and curl `/thank-you-self-storage-lead/` for the PixelYourSite `"Lead"` + pixel id. Both intact → conversion, not tracking. P(0 | 3 expected) ≈ 5%: one day is a flag, two in a row is a diagnosis.
 
 ## Output
 An apply-ready change list (exact object name + ID, current → proposed value, expected effect, revert rule) in OUTBOX, and a tracker row in `fab_advertising/reports/m001_tracker.md`.
