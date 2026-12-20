@@ -10,6 +10,7 @@
   - ⚠️ 4 of them have broken copy (blank place name in W1-12, W1-14 + W1-15; W1-08 lost "Mall ITC Kuningan"). See ask #1 below.
   - 📊 **12/18 07:01 (no new ask):** 12/17 BC **Rp 460,421 / 5 = 92.1k**, best day since 12/10 (Lead÷LPV 5/167 = 3.0%) *(calc)*. All 5 leads came from the older BC sets (Rp 320k); Adset013 took Rp 139,972 / **0** (45 LPV). 7d 12/11–12/17 **Rp 1,963,717 / 15 = 130.9k ❌ at 28% of Rp 1M** *(calc)*. 12/19 still ❌ unless 12/18 brings ≥ 7 leads at ≈ Rp 300k spend. W1 sets still PAUSED, 0 spend; 0 human edits since 12/16 22:20.
   - 📊 **12/19 07:01 (no new ask):** 12/18 BC **Rp 287,422 / 0 leads** (101 LPV). I checked the pixel: the Lead event on the thank-you page still fires (4–8/day all week), so this is a conversion problem, not tracking. 7d 12/12–12/18 **Rp 1,813,491 / 13 = 139.5k ❌ at 26% of Rp 1M** *(calc)*. 12/20 stays ❌ even with 4 leads today (117.5k) *(calc)*. W1 still paused, 0 human edits.
+  - 📊 **12/20 07:01 (no new ask):** 12/19 BC **Rp 229,851 / 3 leads = 76.6k** (113 LPV, 2.7% became leads) *(calc)*. 7d 12/13–12/19 **Rp 1,810,883 / 15 = 120.7k ❌** (was 139.5k) at 26% of Rp 1M *(calc)*. 12/21 still ❌ unless today brings ≥ 6 leads *(calc)*. W1 still paused, 0 log entries since yesterday.
   - 💡 At 100.9k, the extra spend pays back in 2 months if **≥ 7.4% of leads rent** (≈ 1 in 13; 2.3% on 6 months) *(calc, §4b)*. That is why ask #2 (lead value) is now the deciding input for criterion 2, not more ad tests.
 
 ### Needs you (max 3, ranked)
