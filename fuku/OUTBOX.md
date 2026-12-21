@@ -11,6 +11,7 @@
   - 📊 **12/18 07:01 (no new ask):** 12/17 BC **Rp 460,421 / 5 = 92.1k**, best day since 12/10 (Lead÷LPV 5/167 = 3.0%) *(calc)*. All 5 leads came from the older BC sets (Rp 320k); Adset013 took Rp 139,972 / **0** (45 LPV). 7d 12/11–12/17 **Rp 1,963,717 / 15 = 130.9k ❌ at 28% of Rp 1M** *(calc)*. 12/19 still ❌ unless 12/18 brings ≥ 7 leads at ≈ Rp 300k spend. W1 sets still PAUSED, 0 spend; 0 human edits since 12/16 22:20.
   - 📊 **12/19 07:01 (no new ask):** 12/18 BC **Rp 287,422 / 0 leads** (101 LPV). I checked the pixel: the Lead event on the thank-you page still fires (4–8/day all week), so this is a conversion problem, not tracking. 7d 12/12–12/18 **Rp 1,813,491 / 13 = 139.5k ❌ at 26% of Rp 1M** *(calc)*. 12/20 stays ❌ even with 4 leads today (117.5k) *(calc)*. W1 still paused, 0 human edits.
   - 📊 **12/20 07:01 (no new ask):** 12/19 BC **Rp 229,851 / 3 leads = 76.6k** (113 LPV, 2.7% became leads) *(calc)*. 7d 12/13–12/19 **Rp 1,810,883 / 15 = 120.7k ❌** (was 139.5k) at 26% of Rp 1M *(calc)*. 12/21 still ❌ unless today brings ≥ 6 leads *(calc)*. W1 still paused, 0 log entries since yesterday.
+  - 📊 **12/21 07:01 (weekly #7, no new ask):** 12/20 BC **Rp 207,412 / 4 = 51.9k** *(calc)*. 7d 12/14–12/20 **Rp 1,826,625 / 18 = 101.5k ❌** (was 120.7k) at 26% of Rp 1M *(calc)*. Leads per visitor 2.7% on 659 LPV: the retro #9 gate is met. 12/22 needs ≥ 6 leads today. W1 still paused.
   - 💡 At 100.9k, the extra spend pays back in 2 months if **≥ 7.4% of leads rent** (≈ 1 in 13; 2.3% on 6 months) *(calc, §4b)*. That is why ask #2 (lead value) is now the deciding input for criterion 2, not more ad tests.
 
 ### Needs you (max 3, ranked)
@@ -27,11 +28,12 @@ _Ad-account asks: none open (W0 + both PEIKIRA asks resolved 12/04; PEIKIRA paus
 
 ### Latest report
 
-- **[REPORT] 2026-12-14 07:01 · 📊 Weekly #6 (12/07–12/13): Fab 7d CPL Rp 88.3k ✅ (+31% WoW) at Rp 391k/day (39% of the Rp 1M leg).** Rp 2,737,399 / 31 *(calc)*.
-  - ⚠️ Two halves: 12/07–12/10 BC 70.6k, then 12/11–12/13 **Rp 842,653 / 4 = 210.7k**. Same clicks per Rp, same landing rate; **fewer visitors became leads** (Lead÷LPV 3.9% → 1.3%, 4 leads: small count). 0 human edits, caps and site unchanged.
-  - Fab Real 1,906,950 / 22 = 86.7k (013 = 85%, 95.6k on 17); rest of BC fell to 96.4k (was 50.1k). Static 0.28% of its 3M. PEIKIRA 0.
-  - 🚀 Incess Rp 10.59M / 337 = **31.4k** (+2.8% WoW): stable, no flags. Same 2 tiny Fab CTR flags, same 4 disabled accounts.
-  - 👉 No new ask. Re-read 12/15 07:00. Report: `fab_advertising/reports/weekly/2026-12-14.md`.
+- **[REPORT] 2026-12-21 07:01 · 📊 Weekly #7 (12/14–12/20): Fab 7d CPL Rp 101.5k ❌ (+15% WoW) at Rp 261k/day (26% of the Rp 1M leg).** Rp 1,826,625 / 18 *(calc)*.
+  - 🚀 Leads per visitor recovered: BC **18 / 659 = 2.7%** (2.35% a day ago, 1.3% on 12/11–12/13), so the retro #9 gate (≥ 2.5% on ≥ 500 LPV) is **met** *(calc)*. It's not stable yet: 12/18–12/20 alone was 2.2%. 12/20: Rp 207,412 / 4 leads.
+  - ⚠️ Spend fell 33% WoW with 0 live edits. The caps bind (BC spends 5% of its Rp 5M), and Meta pulled 013 back to ≈ Rp 91k/day. The only volume lever ready is the 7 paused W1 sets → **ask #1**.
+  - Pixel: Form→Lead held at ≈ 76%, so visitors drop before the form, not at it → **ask #2** (site still says Jakarta Pusat ×9 / Rp 800.000 / "akan launching").
+  - 📊 Incess Rp 16.52M / 542 = **30.5k** (−3% WoW). ⚠️ One flag: **OMObatch037** Rp 1,185,028 / 17 = 69.7k (2.3× the account). Watching it one more week; no ask.
+  - 👉 12/22 readout: ≤ 95k needs ≥ 6 leads today *(calc)*. Report: `fab_advertising/reports/weekly/2026-12-21.md`.
 
 - **[REPORT] 2026-12-19 07:01 · 🔧 Retro #9 (self-improvement, week 12/12–12/18).**
   - 🚀 Wins: the next-day projection got fixed in a day (the 12/16 [RISK] call was right). The team shipped a new spend lever (7 W1 ad sets), and I caught 4 broken texts before it went live.
@@ -90,6 +92,12 @@ _Ad-account asks: none open (W0 + both PEIKIRA asks resolved 12/04; PEIKIRA paus
 - **[FYI] 2026-11-05 · Questions only you can answer:** What is a lead worth for each business (close rate, deal value)? Which businesses does Karnivall run vs. serve as clients (Incess, Travell Fi, The North Case, GudangHub, Jinhe, Karnivall)? What is `fab_advertising/` (ad names use "FAB")?
 
 ## Resolved
+
+- _(superseded 12/21 by weekly #7)_ **[REPORT] 2026-12-14 07:01 · 📊 Weekly #6 (12/07–12/13): Fab 7d CPL Rp 88.3k ✅ (+31% WoW) at Rp 391k/day (39% of the Rp 1M leg).** Rp 2,737,399 / 31 *(calc)*.
+  - ⚠️ Two halves: 12/07–12/10 BC 70.6k, then 12/11–12/13 **Rp 842,653 / 4 = 210.7k**. Same clicks per Rp, same landing rate; **fewer visitors became leads** (Lead÷LPV 3.9% → 1.3%, 4 leads: small count). 0 human edits, caps and site unchanged.
+  - Fab Real 1,906,950 / 22 = 86.7k (013 = 85%, 95.6k on 17); rest of BC fell to 96.4k (was 50.1k). Static 0.28% of its 3M. PEIKIRA 0.
+  - 🚀 Incess Rp 10.59M / 337 = **31.4k** (+2.8% WoW): stable, no flags. Same 2 tiny Fab CTR flags, same 4 disabled accounts.
+  - 👉 No new ask. Re-read 12/15 07:00. Report: `fab_advertising/reports/weekly/2026-12-14.md`.
 
 - **[REPORT] 2026-12-12 08:01 · 🔧 Retro #8 (self-improvement, week 12/06–12/12).**
   - 🚀 Wins: criterion 1 held every day (7d 80.0k ✅ vs 95k); spend **18% → 45% of Rp 1M** in a week; BC best day 12/09 Rp 545k / 11 leads *(calc)*.
