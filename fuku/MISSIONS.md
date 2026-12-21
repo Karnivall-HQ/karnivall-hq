@@ -251,6 +251,7 @@
 - **Status:** in progress
 - **Strategy:** The cloud heartbeat runs it on the first Monday run (07:00 WIB). Turn it into a playbook after the first report.
 - **Progress:**
+  - 2026-12-21 08:01: Weekly #8 (12/28) skeleton `fab_advertising/reports/weekly/2026-12-28.md`: prior columns from 12/21; R1–R9 pre-set incl. R2b W1 3 branches (card verbatim), new R4c conversion gate with halves, R5 slimmed to top 5 Fab ads, R6 037 re-check, Christmas note (12/24–12/26); 12-row run sheet (pixel day buckets PST 12/20–12/26 first). Dry run ≈ 12/24. No ask.
   - 2026-12-21 07:01: ✅ Weekly #7 shipped on time (`reports/weekly/2026-12-21.md`): Fab 101.5k ❌ (+15% WoW) at 26% of 1M. Lead÷LPV back to 2.73% (gate met); R4b diagnosis: caps bind, only lever = paused W1. Incess 30.5k (−3%), R6 flag on OMObatch037 (69.7k on 17). Same 4 disabled. Gap: R5 fatigue rows (ad-level) + hourly pixel not pulled → noted in the report; weekly #8 run sheet should drop or slim R5 if it keeps getting skipped.
   - 2026-12-17 11:01: Playbook A7 added: standard "new team lever" R2b block (3 verbatim branches, group row, run-sheet row, activation split hook) so future skeletons copy it instead of re-inventing per lever.
   - 2026-12-17 10:01: Weekly #7 dry run (0 pulls): R1/R2/R4/R8 updated for the 12/16 W1 build + Static pause + c1 slip; new R2b + W1 group row + run-sheet row 5b; locks 12/14–12/16 pre-filled (12/14 → 115,867); OUTBOX numbering synced. Found: 12/16 ≈ Rp 261k of BC spend outside 013 *(calc)* → 12/18 readout. 39 ☐ left for 12/21.

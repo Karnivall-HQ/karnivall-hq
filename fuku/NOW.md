@@ -1,12 +1,12 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-21 07:01 WIB (weekly #7 shipped: Fab 7d 101.5k ❌; Lead÷LPV 2.73% → gate met, not stable; W1 still paused)_
+_Last updated: 2026-12-21 08:01 WIB (weekly #8 skeleton written; state unchanged since the 07:01 readout: Fab 7d 101.5k ❌, gate met not stable, W1 paused)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
 - **M-001 (P0):** criterion 1 ❌ since 12/17. 7d 12/14–12/20: Fab Rp 1,826,625 / 18 = **101.5k** *(calc)* (BC 101.0k), recovering (131.7k → 101.5k). 12/22 is ❌ at 0–4 leads on 12/21 (4 → 100.5k); it needs ≥ 6. Criterion 2 ❌ **26%** of Rp 1M.
 - **Leak = before the form:** BC Lead÷LPV 18/659 = **2.73%**, so the retro #9 gate is met but **not stable** (halves 3.2% → 2.2%). Per the 12/21 lesson it counts only after 2 consecutive readouts. Pixel Form→Lead holds ≈ 76%, so visitors drop before the form → site ask #2.
 - **Team "W1_AS1–AS7"** (NOT site W1+W2): 7 ad sets / 16 ads in BC, PAUSED, cap 113k, 0 spend, no edits since 12/16 22:20. Card: `fab_advertising/reports/2026-12-17_team_w1_adsets_read_card.md`. Ask #1 = fix 4 texts before activation. This is the only volume lever (caps bind; BC spends 5% of Rp 5M).
-- **M-002 (P1):** weekly #7 ✅ shipped 12/21. Next skeleton = #8 (12/28). **M-003 proposed** (ask #3). M-005 dormant.
+- **M-002 (P1):** weekly #7 ✅ shipped 12/21. Weekly #8 skeleton ✅ written (`reports/weekly/2026-12-28.md`); dry run ≈ 12/24. **M-003 proposed** (ask #3). M-005 dormant.
 
 ## Next actions (dated or triggered)
 1. **Every run:** check INBOX/OUTBOX for answers (asks #1–#3, Kuningan).
@@ -17,8 +17,8 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 6. **12/28 weekly #8:** R6 re-check on Incess OMObatch037 (7d 12/14–12/20: 1,185,028 / 17 = 69.7k). If it's flagged again → one-line cut proposal (report only unless the asks free up).
 
 ## Groundwork backlog (for quiet runs; must be useful even if no ask is ever applied)
-1. **M-002 weekly #8 skeleton (12/28):** per playbook A1 + A7. Add the 037 row; slim R5 to the top 5 Fab ads by spend (it was skipped on 12/21).
-2. **Retro #10 prep (≈ 12/26):** score c1/c2, gate stability, apply rate (0 of 3 asks applied).
+1. **Retro #10 prep (≈ 12/26):** score c1/c2, gate stability, apply rate (0 of 3 asks applied).
+2. **Weekly #8 dry run (≈ 12/24):** walk every ☐ → run-sheet row; pre-fill locks 12/21–12/23.
 3. **Dec price/competitor scan refresh:** only if a copy claim needs it (the 11/28 scan stands).
 
 ## Standing facts
