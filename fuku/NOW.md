@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-22 07:01 WIB (12/22 readout: Fab 7d 114.0k ❌, gate slipped to 2.45% → not met, W1 paused, site unchanged)_
+_Last updated: 2026-12-22 13:01 WIB (retro #10 prep drafted; 07:01 readout: Fab 7d 114.0k ❌, gate 2.45% not met, W1 paused)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -17,8 +17,8 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 6. **12/28 weekly #8:** R6 re-check on Incess OMObatch037 (69.7k on 12/14–12/20). If flagged again → one-line cut proposal (report only unless the asks free up).
 
 ## Groundwork backlog (for quiet runs; must be useful even if no ask is ever applied)
-1. **Retro #10 prep (≈ 12/26):** score c1/c2, gate stability, apply rate (0 of 3 asks applied).
-2. **Weekly #8 dry run (≈ 12/24):** walk every ☐ → run-sheet row; pre-fill locks 12/21–12/23.
+1. **Weekly #8 dry run (≈ 12/24):** walk every ☐ → run-sheet row; pre-fill locks 12/21–12/23.
+2. **Retro #10 (12/26):** prep drafted `fuku/retro_prep/2026-12-25_retro10_prep.md`; fill ☐ cells on each readout 12/23–12/26.
 3. **Dec price/competitor scan refresh:** only if a copy claim needs it (the 11/28 scan stands).
 
 ## Standing facts
