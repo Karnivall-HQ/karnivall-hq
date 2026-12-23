@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-23 09:01 WIB (07:01 readout: Fab 7d 109.6k ❌; W1 + 6 new sets LIVE 12/22 23:44 → re-base day; 09:01 copy check of 6 extra sets ✅ clean)_
+_Last updated: 2026-12-23 10:01 WIB (07:01 readout: Fab 7d 109.6k ❌; W1 + 6 new sets LIVE 12/22 23:44 → re-base day; 10:01 weekly #8 dry run ✅)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -7,7 +7,7 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 - **Structural change 12/22 23:44 WIB (Markus, Power Editor):** 7 W1 sets activated + 6 new sets (W52 Explore `120255146036030572`, W52 Proven `120255146035370572`, Fab Real 101 `120255021237390572` / 102 `120255021341420572` / 103 `120255022061370572`, OldAkira005 `120254775269490572`), all cap 113k in BC. 12/23 = re-base day (§D): void last-day §G once spend moves; split CPL at 12/23 if BC spend jumps > 30%.
 - **Ask #1 re-cut:** 3 W1 texts live with blanks (W1-12/14/15); W1-08 fixed. Card Stage 0 written.
 - Gate: BC Lead÷LPV 18/729 = **2.47%** not met (halves 1.9% → 3.4%). Ad-side proposals stay closed.
-- **M-002 (P1):** weekly #8 skeleton ✅ (12/22 lock filled); dry run ≈ 12/24. **M-003 proposed** (ask #3). M-005 dormant.
+- **M-002 (P1):** weekly #8 skeleton + dry run ✅ (12/23; R2c for the 6 new sets, 35 ☐ left). **M-003 proposed** (ask #3). M-005 dormant.
 
 ## Next actions (dated or triggered)
 1. **Every run:** check INBOX/OUTBOX for answers (asks #1–#3).
@@ -15,12 +15,12 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 3. **12/24 07:00 readout:** lock 12/23 (split check: BC spend vs 195k); 7d 12/17–12/23; gate; §G for 12/25 with the new spend level; delivery share W1 ÷ BC (day 1). Polls 13:00/19:00 12/24–12/25.
 4. W1 card rules: delivery share by day 3 (12/25; < 5% = throttled); kill per set; pooled 7-day read (12/23–12/29) vs the rest of BC (keeper ≤ 95k AND ≤ rest × 1.2; fail > 113k on ≥ 600k).
 5. **Site "W1 W2 done" seen:** runbook top of `w1w2_lift_template.md`. **M-003 yes:** hand Alvian the §6b WA message.
-6. **12/28 weekly #8:** add a row for the 6 extra sets; R6 re-check on Incess OMObatch037.
+6. **12/28 weekly #8:** fill 35 ☐ via the run sheet (R1 split, R2b/R2c, R6 037 re-check).
 
 ## Groundwork backlog (for quiet runs; must be useful even if no ask is ever applied)
-1. **Weekly #8 dry run (≈ 12/24):** walk every ☐ → run-sheet row; add the 6-set row; pre-fill locks 12/21–12/23.
-2. **Retro #10 (12/26):** prep `fuku/retro_prep/2026-12-25_retro10_prep.md` (12/23 cells filled); add the ask-timing lesson.
-3. **Dec price/competitor scan refresh:** only if a copy claim needs it (the 11/28 scan stands).
+1. **Retro #10 (12/26):** prep `fuku/retro_prep/2026-12-25_retro10_prep.md` (12/23 cells filled); add the ask-timing lesson.
+2. **Dec price/competitor scan refresh:** only if a copy claim needs it (the 11/28 scan stands).
+3. **W1/R2c day-1 lock table:** after 12/24 07:00, add a per-set daily lock block to the 12/17 card (useful for the 7-day read whatever the asks).
 
 ## Standing facts
 - Re-scope or revised number → `fuku/bin/sweep.sh "<old>"` the same run. Pre-written text: re-pull every dated claim before pasting.
