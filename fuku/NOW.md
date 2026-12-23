@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-23 07:01 WIB (readout: Fab 7d 109.6k ❌; W1 + 6 new sets went LIVE 12/22 23:44 → re-base day)_
+_Last updated: 2026-12-23 09:01 WIB (07:01 readout: Fab 7d 109.6k ❌; W1 + 6 new sets LIVE 12/22 23:44 → re-base day; 09:01 copy check of 6 extra sets ✅ clean)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -11,7 +11,7 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 
 ## Next actions (dated or triggered)
 1. **Every run:** check INBOX/OUTBOX for answers (asks #1–#3).
-2. **12/23 13:00 + 19:00 poll (day 1 of 13 new sets):** today's spend per new set + BC total; kill rule (≥ 190k/0 or ≥ 285k/≤1 per set); log for further edits (W1 text fix?). **13:00 also:** copy check of the 6 extra sets' creatives (W52 ×5 ads, 101/102/103, OldAkira005) vs the page (`ad-copy-page-check.md`).
+2. **12/23 13:00 + 19:00 poll (day 1 of 13 new sets):** today's spend per new set + BC total; kill rule (≥ 190k/0 or ≥ 285k/≤1 per set); log for further edits (W1 text fix?).
 3. **12/24 07:00 readout:** lock 12/23 (split check: BC spend vs 195k); 7d 12/17–12/23; gate; §G for 12/25 with the new spend level; delivery share W1 ÷ BC (day 1). Polls 13:00/19:00 12/24–12/25.
 4. W1 card rules: delivery share by day 3 (12/25; < 5% = throttled); kill per set; pooled 7-day read (12/23–12/29) vs the rest of BC (keeper ≤ 95k AND ≤ rest × 1.2; fail > 113k on ≥ 600k).
 5. **Site "W1 W2 done" seen:** runbook top of `w1w2_lift_template.md`. **M-003 yes:** hand Alvian the §6b WA message.
@@ -31,6 +31,7 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 - BC locks: 12/16 361080/1 · 12/17 461006/5 · 12/18 287866/0 · 12/19 230363/3 · 12/20 207846/4 (98 LPV) · 12/21 230278/2 (83 LPV, rev. 12/23) · 12/22 195047/3 (81 LPV). Static 12/16 24.
 
 ## Open loops (current state, one line each)
-- Site (12/22 07:01 snapshot): Jakarta Pusat ×9, Rp 800.000 FAQ + WA form, "akan launching" → NOT MET since 11/27. Ask open since 11/13. Not re-curled today.
+- Site (12/23 09:01 curl): Jakarta Pusat ×9, 800 ×1, "akan launching" ×1 → NOT MET since 11/27. Ask open since 11/13.
+- 6 extra sets' copy (9 ads): no blanks, no contradiction; W52 promises Medium/Large prices, pickup cap, hours the page lacks → message-match suspect if W52 Lead÷LPV lags (card Stage 0b). No ask.
 - 12/23 partial (to 07:0x): new sets Rp 25.5k total, 0 leads *(calc)*; 013 Rp 7.8k.
 - Retro #9 done 12/19 (next ≈ 12/26). c2 waits on lead value or the W1 lever's 7-day read.

@@ -48,3 +48,22 @@ Day 1 = first full PST day with W1 spend > 0 (activity log gives the activation 
 - **Not on this card, launched the same night in BC (all cap 113k):** FAB-W52-Explore-Bid113 `120255146036030572` (AptMath, Reno) and FAB-W52-Proven-Bid113 `120255146035370572` (SizeGuide, Garage, Parents), built 12/22 15:39–17:08, active 23:44; Fab Real Adset101 `120255021237390572` (22:55), Adset102 – Copy `120255021341420572`, Adset103 – Copy 3 `120255022061370572`, OldAkira005 ExpOnStatOff `120254775269490572` (23:43). **13 new sets in total.** Their copy is not yet checked (next run).
 - 12/23 to 07:0x WIB (today, partial): W1 pooled Rp 8,123 *(calc)*, W52 4,879, 101–103 9,932, OldAkira 2,565; 013 7,812. 0 leads anywhere so far.
 - **Read plan from here:** day 1 = 12/23 (activation 23:44 on 12/22 → 12/22 is not split; 16 min). 12/23 = **re-base day** (playbook §D): void the §G last-day projection once spend moves; polls 13:00/19:00 on 12/23–12/25 for the day-3 delivery share; kill rule 3 applies per set (W1 and the 6 extra sets alike). Comparative read (rule 4) pools W1 only; the 6 extra sets get the same kill rule but no keeper verdict from this card.
+
+## Stage 0b: copy check of the 6 extra sets (2026-12-23 09:01 WIB, cloud; `ads_get_creatives` ×9 + 1 page curl, read-only)
+Page: https://fabwarehouses.com/sewa-gudang-self-storage-jakarta/ (scripts/styles stripped; counts = STATED site). 9 ads: W52 ×5 (Explore: AptMath, Reno · Proven: SizeGuide, Garage, Parents), Fab Real Ad101/102/103, OldAkira005 (existing post). **No blanks or broken find/replace anywhere** (unlike W1-12/14/15).
+
+| Claim (where) | Page count | Verdict |
+|---|---|---|
+| "dari Rp750rb/bulan" (all 9) | 750 ×9 ("Harga Promo Launching") | ✔ |
+| "hanya dari 800rb … Promo Diskon Rp750.000" (101–103) | 800 ×1 (FAQ), Promo ×12 | ✔ matches the page's own 800 → 750 framing |
+| Sudirman / Jakarta Selatan (all) | Sudirman ×9, Jakarta Selatan ×2 (page also says Jakarta Pusat ×9) | ✔ ad side; page conflict = ask #2 |
+| Medium "dari Rp1,3jt", Large "dari Rp2,5jt" (SizeGuide) | 0× (page lists Small/Medium sizes, only one price) | ⚠️ team pricing, not on page → visitor can't confirm on click |
+| Size "±1.87×1×2m" (SizeGuide, AptMath) | page "1,9m x 1m x 2m" | ⚠️ nit, same unit rounded differently |
+| "Gratis Pickup 1x hingga 150rb via GoBox/Lalamove … reimburse" (W52 ×5) | Gratis Pickup ×7; 150 / GoBox / Lalamove / reimburse 0× | ⚠️ cap + method only in the ad (stricter than the page's plain "Gratis Pickup", so no overclaim vs page) |
+| "mobil box parkir depan pintu gudang (tanpa lift) + troli" (W52 ×5) | depan pintu / lift / troli 0× | ⚠️ INFERRED physical fact (W1 copy says "Parkir Mobil Atas P6"); not on page |
+| "survey setiap hari 09.00–19.00 (termasuk Sabtu & Minggu)" (W52 ×4) | survey ×1 (step 2 of "Cara Sewa"), hours 0×; page still says "akan launching" ×1 | ⚠️ status-word risk (playbook step 5): the page tells the visitor it isn't open yet |
+| "bersih, terang, bebas banjir, security 1×24 jam" | bersih ×6, banjir ×3, 1x24 ×7, terang 0× | ✔ (terang = INFERRED) |
+| "kode FAB750 saat chat WhatsApp" (OldAkira005) | FAB750 0× | ⚠️ vocabulary mismatch (same as the 11/12 finding); existing post, low spend |
+| "Jakarta Selatan (Kuningan and Sudirman)" (OldAkira005) | Kuningan ×1 ("ITC Kuningan Ambasador Sudirman") | ⚠️ count-word nit: reads as 2 sites |
+
+**Verdict:** nothing broken, nothing that contradicts the page → **no fix ask** (ask #1 stays the only ad-copy ask; stalled-asks rule). The gaps run the other way: the W52 ads promise more than the page shows (Medium/Large prices, pickup terms, loading, survey hours), and the page still says "akan launching" + Jakarta Pusat ×9. That makes the site ask (#2) more valuable, not a new ad ask. If W52 shows LPV but a low Lead÷LPV vs the rest of BC by 12/29, this table is the first suspect (message match), read before any creative call.
