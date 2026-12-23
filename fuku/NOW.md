@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-23 10:01 WIB (07:01 readout: Fab 7d 109.6k ❌; W1 + 6 new sets LIVE 12/22 23:44 → re-base day; 10:01 weekly #8 dry run ✅)_
+_Last updated: 2026-12-23 11:01 WIB (07:01 readout: Fab 7d 109.6k ❌; W1 + 6 new sets LIVE 12/22 23:44 → re-base day; 11:01 retro #10 prep lessons ✅)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -18,7 +18,7 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 6. **12/28 weekly #8:** fill 35 ☐ via the run sheet (R1 split, R2b/R2c, R6 037 re-check).
 
 ## Groundwork backlog (for quiet runs; must be useful even if no ask is ever applied)
-1. **Retro #10 (12/26):** prep `fuku/retro_prep/2026-12-25_retro10_prep.md` (12/23 cells filled); add the ask-timing lesson.
+1. **Retro #10 (12/26):** prep has the 3 lessons + targets and the re-cut ask #1 branch (12/23 11:01); only ☐ lock cells 12/24–12/26 remain (fill at readouts).
 2. **Dec price/competitor scan refresh:** only if a copy claim needs it (the 11/28 scan stands).
 3. **W1/R2c day-1 lock table:** after 12/24 07:00, add a per-set daily lock block to the 12/17 card (useful for the 7-day read whatever the asks).
 
