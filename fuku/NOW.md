@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-24 13:01 WIB (13:00 poll: BC 213.5k / 7 leads by 13h, W52 Proven 3; 0 human edits; no kill)_
+_Last updated: 2026-12-24 19:01 WIB (19:00 poll: BC 310.6k / 8 leads by 19h, W52 Proven 4; 0 human edits; no kill)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -11,8 +11,8 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 
 ## Next actions (dated or triggered)
 1. **Every run:** check INBOX/OUTBOX for answers (asks #1–#3).
-2. **12/24 19:00 poll (day 2; 13:00 done):** spend per new set + BC total; kill rule (≥ 190k/0 or ≥ 285k/≤1 per set); `user_id` 1684366339 log since 12/24 07:00 (W1 text fix?).
-3. **12/25 07:00 readout:** lock 12/24 (+ fill card Stage 1 row); 7d 12/18–12/24; gate; §G for 12/26; **day-3 delivery share** W1 ÷ BC (< 5% = throttled). Polls 13:00/19:00 12/25.
+2. **12/25 13:00/19:00 polls (day 3):** spend per new set + BC; kill rule (≥ 190k/0 or ≥ 285k/≤1 per set); `user_id` 1684366339 log (W1 text fix?).
+3. **12/25 07:00 readout:** lock 12/24 (+ fill card Stage 1 row); 7d 12/18–12/24; gate; §G for 12/26; **day-3 delivery share** W1 ÷ BC (< 5% = throttled). 
 4. W1 card rules: kill per set; pooled 7-day read (12/23–12/29, on 12/30 07:00) vs the rest of BC (keeper ≤ 95k AND ≤ rest × 1.2; fail > 113k on ≥ 600k).
 5. **Site "W1 W2 done" seen:** runbook top of `w1w2_lift_template.md`. **M-003 yes:** hand Alvian the §6b WA message.
 6. **12/26 retro #10** (prep ready); **12/28 weekly #8:** fill ☐ via the run sheet (R1 split at 12/23, R2b/R2c, R6 037 re-check).
@@ -34,5 +34,5 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 - Site (12/23 09:01 curl): Jakarta Pusat ×9, 800 ×1, "akan launching" ×1 → NOT MET since 11/27. Ask open since 11/13.
 - 6 extra sets' copy (9 ads): no blanks, no contradiction; W52 promises Medium/Large prices, pickup cap, hours the page lacks → message-match suspect if W52 Lead÷LPV lags (card Stage 0b). No ask.
 - 12/23 lock by group: W1 ×7 52,384/0 (8 LPV) · 6 extra 87,962/0 (18 LPV) · rest of BC 196,374/2 (013 68,816/1, batch095 1). Max new set OldAkira005 22.9k → no kill. Table in card Stage 1.
-- 12/24 to 13:0x (partial, not a lock): BC 213,504 / 7 (W1 ×7 16,501 = 7.7% / 0; 6 extra 78,481 / 4 — W52 Proven 50,865 / 3, OldAkira005 9,049 / 1; 013 48,667 / 1; older BC 1+1). If 7 hold, 12/25 7d ≈ 83–87k ✅ *projected* *(calc)*. Backlog #3 drag check not triggered (new sets have 4 leads).
+- 12/24 to 19:0x (partial, not a lock): BC 310,649 / 8 (W1 ×7 23,759 = 7.6% / 0; 6 extra 104,852 / 5 — W52 Proven 69,157 / 4 on 27 LPV, OldAkira005 11,329 / 1, W52 Explore 3,040; 013 79,924 / 1; BC3-21 1, batch201 1). 12/25 7d ≈ 82–90k at 6–8 leads ✅ *projected* *(calc)*. Peer bench 12/17–12/23: 013 CTR p13, lead rate p23 (page leak, known). Backlog #3 not triggered.
 - Retro #9 done 12/19 (next ≈ 12/26). c2 waits on lead value or the W1 lever's 7-day read.
