@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-25 07:01 WIB (readout: 12/24 BC 360,729 / 10; 7d 77.1k ✅ — c1 back; gate 3.21% met; 0 human edits)_
+_Last updated: 2026-12-25 13:01 WIB (13:00 poll: BC 155,110 / 1 partial; no kill; 0 human edits. 07:01 lock: 12/24 360,729 / 10; 7d 77.1k ✅)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -11,7 +11,7 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 
 ## Next actions (dated or triggered)
 1. **Every run:** check INBOX/OUTBOX for answers (asks #1–#3).
-2. **12/25 13:00/19:00 polls (day 3):** spend per new set + BC; kill rule (≥ 190k/0 or ≥ 285k/≤1 per set); `user_id` 1684366339 log (W1 text fix?); day-3 W1 ÷ BC (< 5% = throttled).
+2. **12/25 19:00 poll (day 3; 13:00 done: BC 155,110 / 1 lead / 76 LPV, W1 10,669 = 6.9%, max set W52P 33.7k):** spend per new set + BC; kill rule (≥ 190k/0 or ≥ 285k/≤1 per set); `user_id` 1684366339 log (W1 text fix?); day-3 W1 ÷ BC (< 5% = throttled).
 3. **12/26 07:00 readout:** lock 12/25 (+ card Stage 1 row); 7d 12/19–12/25; gate 2nd readout; §G for 12/27.
 4. W1 card rules: kill per set; pooled 7-day read (12/23–12/29, on 12/30 07:00) vs rest of BC (keeper ≤ 95k AND ≤ rest × 1.2; fail > 113k on ≥ 600k).
 5. **Site "W1 W2 done" seen:** runbook top of `w1w2_lift_template.md`. **M-003 yes:** hand Alvian the §6b WA message.
