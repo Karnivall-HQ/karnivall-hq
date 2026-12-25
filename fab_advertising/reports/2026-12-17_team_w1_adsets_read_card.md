@@ -50,16 +50,17 @@ Day 1 = first full PST day with W1 spend > 0 (activity log gives the activation 
 - **Read plan from here:** day 1 = 12/23 (activation 23:44 on 12/22 → 12/22 is not split; 16 min). 12/23 = **re-base day** (playbook §D): void the §G last-day projection once spend moves; polls 13:00/19:00 on 12/23–12/25 for the day-3 delivery share; kill rule 3 applies per set (W1 and the 6 extra sets alike). Comparative read (rule 4) pools W1 only; the 6 extra sets get the same kill rule but no keeper verdict from this card.
 
 ## Stage 1: day-1 lock table (12/23, read 2026-12-24 07:01 WIB; ad set pull, read-only)
-BC 12/23 **Rp 336,720 / 2 leads / 119 LPV** vs 12/22 195,127 → **+73%** → rule 6 split at 12/23 *(calc)*. Fill one row per readout through 12/29; pooled read on 12/30 07:00.
+BC 12/23 **Rp 337,068 / 2 leads / 119 LPV** (locked 336,720, rev. 12/25) vs 12/22 195,158 → **+73%** → rule 6 split at 12/23 *(calc)*. Fill one row per readout through 12/29; pooled read on 12/30 07:00.
 
 | Day | W1 ×7 spend / leads / LPV | W1 ÷ BC | 6 extra sets spend / leads / LPV | Rest of BC spend / leads | Max set (kill: 190k/0) |
 |---|---|---|---|---|---|
 | 12/23 | 52,384 / 0 / 8 | 15.6% | 87,962 / 0 / 18 | 196,374 / 2 (013 1, batch095 1) | OldAkira005 22,864 |
-| 12/24 | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 12/24 | 28,113 / 0 / 5 | 7.8% | 118,142 / 5 / 38 (W52 Proven 77,535 / 4; OldAkira005 13,207 / 1) | 214,474 / 5 (013 93,921 / 2, batch201 2, BC3-21 1) | 013 93,921 · new: W52 Proven 77,535 (4 leads) |
 | 12/25 | ☐ | ☐ (day 3: < 5% = throttled) | ☐ | ☐ | ☐ |
 | 12/26–12/29 | ☐ | ☐ | ☐ | ☐ | ☐ |
 
 W1 per set 12/23: AS6 12,324 · AS3 10,876 · AS1 10,398 · AS5 7,567 · AS2 5,655 · AS7 3,417 · AS4 2,147. Extra: OldAkira005 22,864 · 102 21,209 · 103 18,380 · W52 Proven 11,550 · 101 10,447 · W52 Explore 3,512. All *(calc)* sums from the ad set rows.
+W1 per set 12/24: AS3 7,974 · AS6 7,950 · AS5 3,799 · AS2 3,109 · AS1 2,606 · AS7 1,821 · AS4 854 (2-day W1 pooled 80,497 / 0). Extra 12/24: W52 Proven 77,535 / 4 · OldAkira005 13,207 / 1 · 103 11,127 · 101 7,612 · 102 5,254 · W52 Explore 3,407. BC 12/24 = 360,729 / 10 / 153 LPV (read 12/25 07:01).
 
 ## Stage 0b: copy check of the 6 extra sets (2026-12-23 09:01 WIB, cloud; `ads_get_creatives` ×9 + 1 page curl, read-only)
 Page: https://fabwarehouses.com/sewa-gudang-self-storage-jakarta/ (scripts/styles stripped; counts = STATED site). 9 ads: W52 ×5 (Explore: AptMath, Reno · Proven: SizeGuide, Garage, Parents), Fab Real Ad101/102/103, OldAkira005 (existing post). **No blanks or broken find/replace anywhere** (unlike W1-12/14/15).
