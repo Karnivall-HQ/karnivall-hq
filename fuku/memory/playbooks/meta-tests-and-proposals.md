@@ -55,8 +55,10 @@ Any new ad, ad set, creative wave, bid-cap or structure change that Fuku propose
 - D-retro8a. **Card branches are quoted verbatim in NOW pre-plans, incl. the no-action middle zone.** A read that lands in the middle zone gets its fixed follow-up read rule written the same run, before the next data (Fab Real 12/09: 100.9k sat between keeper 65.9k and fail 113k → 013 3-day card).
 - D-retro8b. **A card's "propose X" branch is a gate, not a duty.** Before dating a volume target from a lever, check its spend headroom: flat daily spend at a cap for ≥ 3 days = saturated = no headroom → report the branch outcome without the ask (013 12/12: 87.9k ≤ 95k, but flat ≈ Rp 285–308k/day vs +554k/day needed).
 
+- D-retro10a. **A fix tied to a team action that can happen any day ships as a paste-ready message for the editor**, not only an OUTBOX line; the moment the action happens, re-cut the ask the same run to "fix now" with the day-0 cost (12/23: W1 went live with 3 of 4 blank texts after the ask sat 6 days in OUTBOX).
+
 ## Quality bar
 Every proposal names: the lever type, the read rules (absolute + comparative), the window, and labels each number account data / *(calc)* / INFERRED.
 
 ## Last validated
-2026-12-12 (Retro #8: B spend-jump split, D-retro8a/b card branches + headroom gate) · 2026-11-28 (Retro #6: A11–A12, B pending, C cut unit, D per-ad-set cap check) · 2026-11-21 (Retro #5: A8–A10, C per-criterion) · 2026-11-16 (Retro #4 additions) · 2026-11-14 (Retro #3 additions) · 2026-11-11 · M-001 (Wave 1 template, 11/20 gate brief, IG Stories retirement) and M-002 (Incess 019 split).
+2026-12-26 (Retro #10: D-retro10a editor-ready time-bound asks) · 2026-12-12 (Retro #8: B spend-jump split, D-retro8a/b card branches + headroom gate) · 2026-11-28 (Retro #6: A11–A12, B pending, C cut unit, D per-ad-set cap check) · 2026-11-21 (Retro #5: A8–A10, C per-criterion) · 2026-11-16 (Retro #4 additions) · 2026-11-14 (Retro #3 additions) · 2026-11-11 · M-001 (Wave 1 template, 11/20 gate brief, IG Stories retirement) and M-002 (Incess 019 split).

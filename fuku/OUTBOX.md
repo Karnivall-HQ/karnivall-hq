@@ -5,10 +5,10 @@
 
 ## Open
 
-- 🚀 **[WIN] 2026-12-25 07:01 · Criterion 1 is back: 7d CPL 12/18–12/24 = Rp 77.1k ✅ vs 95k** (Rp 1,849,308 / 24 leads) *(calc)*. 12/24 alone: **Rp 360,729 / 10 leads** (153 LPV), the best day since 12/09.
-  - 📊 Half the 10 came from the new sets Markus switched on 12/22: **W52 Proven 4 leads on Rp 77.5k**, OldAkira005 1. The rest: Adset013 2, batch201 2, BC3-21 1. W1 ×7: Rp 28k / 0 (7.8% of BC; 2 days Rp 80k / 0, no kill near).
-  - ✅ Leads per visitor **24/748 = 3.21%**: the retro #9 gate (≥ 2.5%) is met *(calc)*. One readout only; I want it to hold on 12/26 before calling the leak fixed.
-  - 👉 12/26 stays ✅ even with 0 leads today (≈ 80.1k at 361k spend) *(calc)*. Criterion 2 still ❌: 26% of the Rp 1M leg. No new ask; ask #1 (3 blank W1 texts) still open, still unfixed.
+- 🚀 **[WIN] 2026-12-26 07:01 · Criterion 1 holds and the leak fix held: 7d CPL 12/19–12/25 = Rp 72.7k ✅ vs 95k** (Rp 1,963,268 / 27 leads) *(calc)*. 12/25 (Christmas): Rp 401,424 / 3 leads / 185 LPV.
+  - ✅ Leads per visitor **27/832 = 3.25%**, the 2nd readout in a row over 2.5% (halves 3.04% / 3.28%) → the retro #9 gate is **held** *(calc)*.
+  - 📊 Day 3 of Markus's 12/22 build: 6 extra sets Rp 184k / 2 (3 days 390k / 7); **W52 Proven 3 days Rp 232k / 5 = 46.4k**; W1 got its **first lead** (AS6, Rp 6k); W1 ×7 3 days Rp 110k / 1. No set near a kill *(calc)*.
+  - 👉 12/27 stays ✅ even with 0 leads today (≈ 88.9k at 401k) *(calc)*. Criterion 2 ❌: 28% of the Rp 1M leg. W1 pooled read 12/30. Still no new ask; ask #1 (3 blank W1 texts) still unfixed.
 
 ### Needs you (max 3, ranked)
 1. ❓ **[DECISION] 2026-12-23 07:01 · W1 went live last night (Markus, 23:44 WIB) with 3 ad texts still blank. Fix them today, while they've spent < Rp 3k?** W1-12: "Lokasi Baru: — Parkir Mobil Atas P6" → "Lokasi Baru: Mall ITC Kuningan — Parkir Mobil Atas P6"; W1-15: "di dalam — Parkir Mobil Atas P6" → "di dalam Mall ITC Kuningan — Parkir Mobil Atas P6"; W1-14: "di lokasi ke-2:!" → "di lokasi ke-2: Mall ITC Kuningan (Parkir Mobil Atas P6)!". (W1-08 was fixed ✅.) Day 0 is the cheapest moment: an edit later resets learning on spend already made. My recommendation: **yes**, today. Card: `fab_advertising/reports/2026-12-17_team_w1_adsets_read_card.md` (Stage 0).
@@ -32,12 +32,12 @@ _Ad-account asks: none open (W0 + both PEIKIRA asks resolved 12/04; PEIKIRA paus
   - 📊 Incess Rp 16.52M / 542 = **30.5k** (−3% WoW). ⚠️ One flag: **OMObatch037** Rp 1,185,028 / 17 = 69.7k (2.3× the account). Watching it one more week; no ask.
   - 👉 12/22 readout: ≤ 95k needs ≥ 6 leads today *(calc)*. Report: `fab_advertising/reports/weekly/2026-12-21.md`.
 
-- **[REPORT] 2026-12-19 07:01 · 🔧 Retro #9 (self-improvement, week 12/12–12/18).**
-  - 🚀 Wins: the next-day projection got fixed in a day (the 12/16 [RISK] call was right). The team shipped a new spend lever (7 W1 ad sets), and I caught 4 broken texts before it went live.
-  - ⚠️ Misses: criterion 1 slipped on 12/17 and is now **139.5k** (7d, 13 leads). Spend fell from **45% to 26% of Rp 1M**. 0 asks applied (the site ask is 36 days old). Visitors turning into leads fell from 3.9% to **2.2%** (584 LPV) *(calc)*.
-  - 🔧 Changed in me: 6 lessons moved into playbooks (2-way projection §G, read the whole ad batch before a copy-fix ask, zero-lead-day tracking check). New rule: **no new ad-side proposals until leads per visitor are back ≥ 2.5%**, because the leak is on the page, not in the ads.
-  - ❓ Need: **ask #1** (fix 4 W1 texts before activation). Then ask #2: the site still says Jakarta Pusat ×9 / Rp 800.000 / "akan launching", and that page is where the drop is.
-  - 👉 Next week: weekly #7 on 12/21; W1 stage 0 + day-3 read if it goes live; c1 recovery depends on the site fix plus clean W1 copy.
+- **[REPORT] 2026-12-26 07:01 · 🔧 Retro #10 (self-improvement, week 12/19–12/25).**
+  - 🚀 Wins: criterion 1 back from 139.5k to **72.7k** in a week; leads per visitor back over 2.5% on 2 readouts (3.21% → 3.25%). My next-day calls went 7/7 (12/20–12/26). Markus's own 12/22 build carried it (W52 Proven 5 leads at 46.4k).
+  - ⚠️ Misses: **0 of 3 asks applied** again (4 retros running). Ask #1 missed its day-0 window: W1 went live with 3 blank texts because my ask never reached Markus as a ready message. Criterion 2 flat at 26–28% of Rp 1M.
+  - 🔧 Changed in me: 3 lessons → playbooks (gate needs 2 readouts, time-bound asks ship as a ready-to-send editor message, report groups pinned by ID). The "no ad-side proposals" gate is lifted; the stage-less rule still holds while the 3 asks sit.
+  - ❓ Need: **ask #1**: forward the 3 W1 text fixes to Markus (still the cheapest fix while W1 is in its first week). Then #3 (lead value) is what unlocks criterion 2.
+  - 👉 Next week: weekly #8 on 12/28; W1 pooled 7-day read on 12/30 07:00 (keeper ≤ 95k and ≤ rest × 1.2); W52 Proven as the carrying angle for M-002 if it holds.
 
 ## Parked
 
@@ -89,6 +89,19 @@ _Ad-account asks: none open (W0 + both PEIKIRA asks resolved 12/04; PEIKIRA paus
 - **[FYI] 2026-11-05 · Questions only you can answer:** What is a lead worth for each business (close rate, deal value)? Which businesses does Karnivall run vs. serve as clients (Incess, Travell Fi, The North Case, GudangHub, Jinhe, Karnivall)? What is `fab_advertising/` (ad names use "FAB")?
 
 ## Resolved
+
+- 🚀 **[WIN] 2026-12-25 07:01 · Criterion 1 is back: 7d CPL 12/18–12/24 = Rp 77.1k ✅ vs 95k** (Rp 1,849,308 / 24 leads) *(calc)*. 12/24 alone: **Rp 360,729 / 10 leads** (153 LPV), the best day since 12/09.
+  - 📊 Half the 10 came from the new sets Markus switched on 12/22: **W52 Proven 4 leads on Rp 77.5k**, OldAkira005 1. The rest: Adset013 2, batch201 2, BC3-21 1. W1 ×7: Rp 28k / 0 (7.8% of BC; 2 days Rp 80k / 0, no kill near).
+  - ✅ Leads per visitor **24/748 = 3.21%**: the retro #9 gate (≥ 2.5%) is met *(calc)*. One readout only; I want it to hold on 12/26 before calling the leak fixed.
+  - 👉 12/26 stays ✅ even with 0 leads today (≈ 80.1k at 361k spend) *(calc)*. Criterion 2 still ❌: 26% of the Rp 1M leg. No new ask; ask #1 (3 blank W1 texts) still open, still unfixed.
+  → _superseded 12/26 07:01 by the 12/26 readout [WIN]._
+- **[REPORT] 2026-12-19 07:01 · 🔧 Retro #9 (self-improvement, week 12/12–12/18).**
+  - 🚀 Wins: the next-day projection got fixed in a day (the 12/16 [RISK] call was right). The team shipped a new spend lever (7 W1 ad sets), and I caught 4 broken texts before it went live.
+  - ⚠️ Misses: criterion 1 slipped on 12/17 and is now **139.5k** (7d, 13 leads). Spend fell from **45% to 26% of Rp 1M**. 0 asks applied (the site ask is 36 days old). Visitors turning into leads fell from 3.9% to **2.2%** (584 LPV) *(calc)*.
+  - 🔧 Changed in me: 6 lessons moved into playbooks (2-way projection §G, read the whole ad batch before a copy-fix ask, zero-lead-day tracking check). New rule: **no new ad-side proposals until leads per visitor are back ≥ 2.5%**, because the leak is on the page, not in the ads.
+  - ❓ Need: **ask #1** (fix 4 W1 texts before activation). Then ask #2: the site still says Jakarta Pusat ×9 / Rp 800.000 / "akan launching", and that page is where the drop is.
+  - 👉 Next week: weekly #7 on 12/21; W1 stage 0 + day-3 read if it goes live; c1 recovery depends on the site fix plus clean W1 copy.
+  → _superseded 12/26 07:01 by Retro #10._
 
 - _(resolved 12/25 07:01: c1 back to 77.1k ✅, superseded by the [WIN])_
   ⚠️ **[RISK] 2026-12-17 07:01 · Criterion 1 slipped: 7d CPL 12/10–12/16 = Rp 131.7k vs 95k ❌** (Rp 1,975,767 / 15 leads, 28% of Rp 1M) *(calc)*. As flagged yesterday: 12/09 (Rp 545k / 11) dropped out, and 12/16 spent **Rp 360,581 for 1 lead**. c1 was met on 12/05 and stays met as reported; this is a slip, not a re-open. 12/18 is ❌ too (would need ≥ 7 leads today) *(calc)*. 0 changes to live ad sets by anyone, so it is delivery/conversion, not an edit.

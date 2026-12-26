@@ -38,6 +38,7 @@ Any scenario table ("if X goes live by date D, 7d CPL ≈ …"), break-even for 
 4. **Parking or dropping an ask = grep for plans triggered by it** and write their "ask never happens" branch the same run (criterion-2 plan sat unplanned 11/16–11/20). (Retro #5)
 5. **Branch labels carry the target's entry condition** ("revert (caps removed)"); re-check every label the run a recommendation changes (11/16). (Retro #5)
 6. **Chained templates hand off a dated state snapshot** (every setting the next card branches on); the downstream log window starts at it, not at the next readout (11/18). (Retro #5)
+7. **Pin report groups by ID list, never by name.** After any team build, re-check every name-matched group in pre-written reports the same run (12/23: weekly #8 "Fab Real group" would have swallowed day-1 sets Fab Real 101–103). (Retro #10)
 
 ## F. Capacity, external inputs (retro #7, 2026-12-05)
 - F1. Rp/day ceilings and drift floors come from the **campaign (or account) row**, all ad sets, never from an ad-set slice (11/28: a 4-set "8-week" pull covered ≈ 30% of BC).
@@ -48,6 +49,7 @@ Any scenario table ("if X goes live by date D, 7d CPL ≈ …"), break-even for 
 ## G. Next-day 7d projection (retro #9, 2026-12-19)
 - G1. Every readout (daily and weekly) projects tomorrow's 7d: drop the oldest day, add one day, and show it as a **2-way table**: spend at the last-day pace and at the last-3-day pace × 0…4 leads (12/14: a ✅ week hid 70.6k → 210.7k halves).
 - G2. Raise a [RISK] only if the miss holds at the **last-day spend** too (12/15: held spend at the 3-day pace 281k, the day spent 118k, 3 leads gave 89.3k ✅ → false alarm). Score: 12/14 call ✗, 12/16 call ✓ after the fix.
+- G3. **A ratio gate (e.g. Lead÷LPV ≥ 2.5%) is "met" only on 2 consecutive daily readouts, or when both halves of the window pass.** One readout = "met, not stable", and nothing is staged on it (12/21: 3.2% → 2.2% halves passed on one day, slipped 12/22; 12/25–12/26: 3.21% → 3.25%, halves 3.04% / 3.28% = held). (Retro #10)
 
 ## Last validated
-2026-11-28 (Retro #6: A6–A7) · 2026-11-21 (Retro #5: A5, C4, E4–E6) · 2026-11-16 (Retro #4: §D, §E, C1 order) · 2026-11-14 · M-001 (11/20 gate brief, 12/05 criterion-1 path, ADSET-3 read card, weekly photo calendar).
+2026-12-26 (Retro #10: E7 groups by ID, G3 gate holds) · 2026-11-28 (Retro #6: A6–A7) · 2026-11-21 (Retro #5: A5, C4, E4–E6) · 2026-11-16 (Retro #4: §D, §E, C1 order) · 2026-11-14 · M-001 (11/20 gate brief, 12/05 criterion-1 path, ADSET-3 read card, weekly photo calendar).
