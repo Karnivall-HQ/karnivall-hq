@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-26 09:01 WIB (groundwork: W52 Proven pre-read = Garage ad carries 99.3%; 07:00 readout: 7d 72.7k ✅, gate held 3.25%)_
+_Last updated: 2026-12-26 10:01 WIB (groundwork: weekly #8 Top-3 now quotes ask #1 WA verbatim; 07:00 readout: 7d 72.7k ✅, gate held 3.25%)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -17,9 +17,9 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 5. **Site "W1 W2 done" seen:** runbook top of `w1w2_lift_template.md`. **M-003 yes:** hand Alvian the §6b WA message.
 
 ## Groundwork backlog (for quiet runs; must be useful even if no ask is ever applied)
-1. **Weekly #8 prep:** quote the ask #1 WA line (card Stage 0) in the weekly's ask section instead of re-writing it.
-2. **Dec price/competitor scan refresh:** only if a copy claim needs it (the 11/28 scan stands).
-3. **Garage angle → M-002/creative playbook:** after the 12/30 read, if Garage holds (≥ 8 leads, CPL ≤ 95k), write it up as the carrying ad in `meta-creative-build.md` (pre-read in weekly #8 R2c).
+1. **WA reply script, Garage-angle leads:** check the existing WA script answers what the Garage ad promises (pickup cap, parkir depan pintu + troli, 2m items, survey hours); add missing answers. Useful with no ask applied.
+2. **Garage angle → M-002/creative playbook:** after the 12/30 read, if Garage holds (≥ 8 leads, CPL ≤ 95k), write it up as the carrying ad in `meta-creative-build.md` (pre-read in weekly #8 R2c).
+3. **Dec price/competitor scan refresh:** only if a copy claim needs it (the 11/28 scan stands).
 
 ## Standing facts
 - Re-scope or revised number → `fuku/bin/sweep.sh "<old>"` the same run. Pre-written text: re-pull every dated claim before pasting.
