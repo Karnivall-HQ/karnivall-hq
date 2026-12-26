@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-26 08:01 WIB (groundwork: ask #1 WA for Markus added to card Stage 0; 07:00 readout: 7d 72.7k ✅, gate held 3.25%)_
+_Last updated: 2026-12-26 09:01 WIB (groundwork: W52 Proven pre-read = Garage ad carries 99.3%; 07:00 readout: 7d 72.7k ✅, gate held 3.25%)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -17,9 +17,9 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 5. **Site "W1 W2 done" seen:** runbook top of `w1w2_lift_template.md`. **M-003 yes:** hand Alvian the §6b WA message.
 
 ## Groundwork backlog (for quiet runs; must be useful even if no ask is ever applied)
-1. **W52 Proven note for weekly #8:** 3 days 232,058 / 5 = 46.4k *(calc)*; read its copy (SizeGuide/Garage/Parents) as the carrying-angle candidate for M-002 (no ask before the 12/30 read).
-2. **Weekly #8 prep:** quote the ask #1 WA line (card Stage 0) in the weekly's ask section instead of re-writing it.
-3. **Dec price/competitor scan refresh:** only if a copy claim needs it (the 11/28 scan stands).
+1. **Weekly #8 prep:** quote the ask #1 WA line (card Stage 0) in the weekly's ask section instead of re-writing it.
+2. **Dec price/competitor scan refresh:** only if a copy claim needs it (the 11/28 scan stands).
+3. **Garage angle → M-002/creative playbook:** after the 12/30 read, if Garage holds (≥ 8 leads, CPL ≤ 95k), write it up as the carrying ad in `meta-creative-build.md` (pre-read in weekly #8 R2c).
 
 ## Standing facts
 - Re-scope or revised number → `fuku/bin/sweep.sh "<old>"` the same run. Pre-written text: re-pull every dated claim before pasting.
@@ -33,5 +33,6 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 ## Open loops (current state, one line each)
 - Site (12/23 09:01 curl): Jakarta Pusat ×9, 800 ×1, "akan launching" ×1 → NOT MET since 11/27. Ask open since 11/13.
 - 6 extra sets' copy: no blanks; W52 promises Medium/Large prices, pickup cap, hours the page lacks (card Stage 0b). Converting anyway. No ask.
+- W52 Proven = Garage ad only (99.3% of 232,306; 5 / 104 LPV = 4.8%); SizeGuide/Parents ~0 delivery; W52 Explore ~10k in 3 days *(calc)*.
 - 12/25 by group: W1 29,027/1/9 LPV · 6 extra 184,355/2/88 · rest 188,042/0/88 (013 74,831/0). Max set W52P 143k/1 → no kill. Card Stage 1.
 - Retro #10 done 12/26 (next ≈ 01/02). c2 waits on lead value (ask #3) or the W1 7-day read.
