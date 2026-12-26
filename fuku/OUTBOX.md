@@ -13,6 +13,7 @@
 ### Needs you (max 3, ranked)
 1. ❓ **[DECISION] 2026-12-23 07:01 · W1 went live last night (Markus, 23:44 WIB) with 3 ad texts still blank. Fix them today, while they've spent < Rp 3k?** W1-12: "Lokasi Baru: — Parkir Mobil Atas P6" → "Lokasi Baru: Mall ITC Kuningan — Parkir Mobil Atas P6"; W1-15: "di dalam — Parkir Mobil Atas P6" → "di dalam Mall ITC Kuningan — Parkir Mobil Atas P6"; W1-14: "di lokasi ke-2:!" → "di lokasi ke-2: Mall ITC Kuningan (Parkir Mobil Atas P6)!". (W1-08 was fixed ✅.) Day 0 is the cheapest moment: an edit later resets learning on spend already made. My recommendation: **yes**, today. Card: `fab_advertising/reports/2026-12-17_team_w1_adsets_read_card.md` (Stage 0).
    → **12/24 07:01:** still unfixed (0 edits by Markus since 12/22 23:45). W1 spent Rp 52k on 12/23; fixing now still saves the rest of the 7-day read.
+   → **12/26 08:01:** 👉 ready-to-forward WA message for Markus (ID, 3 fixes) now in card Stage 0. Just forward it.
 
 2. ❓ **[DECISION] 2026-11-13 → re-asked 11/23 · Site W1+W2 (10 min): "Jakarta Pusat" → "Jakarta Selatan" ×9 + FAQ "Rp 800.000" → 750?** Still unchanged (curl 12/03 07:0x). Paste-ready: §F of `fab_advertising/reports/2026-11-11_w1w2_paste_ready.md`. My recommendation: **yes**. Reply "W1 W2 done" + who edits.
    → **12/05 07:01:** still unchanged (curl: Pusat ×9, 800 ×1 + WA form ×1). Criterion 1 is met without it; it is now the cheapest lever for criterion 2 (more leads per click on the extra spend the 113k sets just started taking).

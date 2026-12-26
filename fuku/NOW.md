@@ -1,12 +1,12 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-26 07:01 WIB (07:00 readout: lock 12/25 401,424 / 3; 7d 72.7k ✅; gate held 3.25%; retro #10 done)_
+_Last updated: 2026-12-26 08:01 WIB (groundwork: ask #1 WA for Markus added to card Stage 0; 07:00 readout: 7d 72.7k ✅, gate held 3.25%)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
 - **M-001 (P0):** c1 ✅ 7d 12/19–12/25 BC Rp 1,963,268 / 27 = **72.7k** *(calc)*. 12/27 ✅ at 0–4 leads (401k: 88.9 / 85.4 / 82.1 / 79.0 / 76.2k; 3-day 367k: 87.5 … 75.0k) *(calc)*. c2 ❌ 28% of Rp 1M.
 - **Gate held** (27/832 = 3.25%, 2nd readout; halves 3.04% / 3.28%) → retro #9 ad-side block lifted. Stage-less rule still binds (asks #1–#3 unapplied > 3 days): no new staging/asks before weekly #8.
 - **12/22 build, day 3 (12/25):** 6 extra 184,355 / 2 (3-day 390,459 / 7); W52 Proven `120255146035370572` 3-day 232,058 / 5 = 46.4k; W1 ×7 29,027 / 1 (first lead AS6; 7.2% → not throttled; 3-day 109,524 / 1) *(calc)*.
-- **Ask #1:** W1-12/14/15 still blank (0 edits by 1684366339 since 12/22 23:45).
+- **Ask #1:** W1-12/14/15 still blank (0 edits by 1684366339 since 12/22 23:45). Paste-ready WA for Markus now in card Stage 0 (12/26 08:01).
 - **M-002 (P1):** weekly #8 skeleton + dry run ✅ (☐ cells left). **M-003 proposed** (ask #3). M-005 dormant.
 
 ## Next actions (dated or triggered)
@@ -18,7 +18,7 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 
 ## Groundwork backlog (for quiet runs; must be useful even if no ask is ever applied)
 1. **W52 Proven note for weekly #8:** 3 days 232,058 / 5 = 46.4k *(calc)*; read its copy (SizeGuide/Garage/Parents) as the carrying-angle candidate for M-002 (no ask before the 12/30 read).
-2. **Ask #1 editor message (D-retro10a):** is there already a paste-ready WA line for Markus in card Stage 0? If not, add 3 lines there (edit to existing card, not new staging).
+2. **Weekly #8 prep:** quote the ask #1 WA line (card Stage 0) in the weekly's ask section instead of re-writing it.
 3. **Dec price/competitor scan refresh:** only if a copy claim needs it (the 11/28 scan stands).
 
 ## Standing facts
