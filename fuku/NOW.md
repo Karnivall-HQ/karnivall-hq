@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-26 11:01 WIB (groundwork: WA script Garage replies G1–G4; 07:00 readout: 7d 72.7k ✅, gate held 3.25%)_
+_Last updated: 2026-12-26 12:01 WIB (groundwork: WA one-page team sheet; 07:00 readout: 7d 72.7k ✅, gate held 3.25%)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -19,7 +19,7 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 ## Groundwork backlog (for quiet runs; must be useful even if no ask is ever applied)
 1. **Garage angle → M-002/creative playbook:** after the 12/30 read, if Garage holds (≥ 8 leads, CPL ≤ 95k), write it up as the carrying ad in `meta-creative-build.md` (pre-read in weekly #8 R2c).
 2. **Dec price/competitor scan refresh:** only if a copy claim needs it (the 11/28 scan stands).
-3. **WA script one-page handover:** fold M1–M3 + Replies A/B + G1–G4 into a single team-facing sheet with the open gates (750/800, G3 loading spot, All-in) at top. Useful the day the team adopts any WA flow.
+3. **WA sheet page re-check:** if still unsent on 12/30, re-curl the page against `2026-12-26_wa_script_handover.md` gates (750/800, akan launching, All-in); edit only on a change.
 
 ## Standing facts
 - Re-scope or revised number → `fuku/bin/sweep.sh "<old>"` the same run. Pre-written text: re-pull every dated claim before pasting.
@@ -35,5 +35,5 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 - 6 extra sets' copy: no blanks; W52 promises Medium/Large prices, pickup cap, hours the page lacks (card Stage 0b). Converting anyway. No ask.
 - W52 Proven = Garage ad only (99.3% of 232,306; 5 / 104 LPV = 4.8%); SizeGuide/Parents ~0 delivery; W52 Explore ~10k in 3 days *(calc)*.
 - 12/25 by group: W1 29,027/1/9 LPV · 6 extra 184,355/2/88 · rest 188,042/0/88 (013 74,831/0). Max set W52P 143k/1 → no kill. Card Stage 1.
-- WA script: Garage Replies G1–G4 added 12/26; flat "pickup gratis" (M1/Reply A) is for site-form leads only, Garage leads get the 150rb cap (G1).
+- WA script: team one-pager `fab_advertising/creatives/2026-12-26_wa_script_handover.md` (5 gates on top, M1–M3/A/B/G1–G4, never-say, lead log). Garage Replies G1–G4 added 12/26; flat "pickup gratis" (M1/Reply A) is for site-form leads only, Garage leads get the 150rb cap (G1).
 - Retro #10 done 12/26 (next ≈ 01/02). c2 waits on lead value (ask #3) or the W1 7-day read.
