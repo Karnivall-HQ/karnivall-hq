@@ -108,3 +108,30 @@ Placeholders: `{nama}`, `{kebutuhan}` (from the form's "Kebutuhan" field), `{rua
 - Reply A makes no "total cost is the same" claim: no Jakarta pickup-truck price is checked, and deposits are usually refundable. If a lead asks for a cost comparison, the team should not quote a number.
 - Reply B hands the sizing question back instead of discounting: protects the promo-launching 750 price and moves to a photo/pickup step (the same next step as Message 2).
 - Measure: tag chats that raise the 400rb objection; if > 20% of chats raise it in 2 weeks, test a price-led reply (and tell Fuku).
+
+## Garage-angle replies (added 2026-12-26 11:01 WIB, cloud · draft, NOT sent)
+**Why now:** the Garage ad (`120255146885140572`, creative 2191684781555399, in W52 Proven) carried 5 of the 6 extra sets' leads on 12/23–12/25 at 46.1k *(calc, 5 leads = small count)*. Its leads arrive with promises the script above never makes, and in one place the script **promises more than the ad**. Ad copy re-pulled this run (`ads_get_creatives`, read-only); page re-curled (HTTP 200, 288,352 B).
+
+| Garage ad promise (verbatim) | Page 12/26 | Script above | Gap → fix |
+|---|---|---|---|
+| "Gratis Pickup 1x hingga 150rb via GoBox/Lalamove (bisa kami bantu pesankan atau reimburse) + dibantu loading tim Fab" | "Gratis: Pickup" ×7; 150 / GoBox / Lalamove 0× | M1 + Reply A: "pickup gratis" / "kami jemput gratis" with **no cap** | ❌ **script overpromises vs the ad.** A Garage lead with a big load (sofa + kulkas, > 150rb by truck) reads M1 as "unlimited free". → Reply G1 states the ad's own terms. M1/Reply A unchanged for site-form leads (page has no cap). |
+| "Muat barang besar (tinggi unit 2m — bukan loker): sepeda, perlengkapan hobi, lemari, kulkas, kasur, sofa, puluhan box/kardus" | each size lists its items, e.g. Small "1 kulkas, 1 lemari, 1 sepeda, 1 rak … box-box kontainer/kardus"; all units 2m tall | M2 sizes by m³ + INFERRED "± isi 1 kamar kos" | ⚠️ no item-based sizing → Reply G2 uses the **page's own item lists** (STATED; replaces the kos analogy for this angle). |
+| "mobil / mobil box langsung parkir depan pintu gudang (tanpa repot lift barang) + tersedia troli" | depan pintu / lift / troli 0× | 0 | ⚠️ unanswered. W1 ads say "Parkir Mobil Atas P6" → Reply G3 asks the team to confirm both are the same spot before use. |
+| "survey langsung setiap hari 09.00–19.00 WIB (termasuk Sabtu & Minggu)" | hours 0×; "Sabtu & Minggu bisa" ×1; "**akan launching**" ×1 | M3 offers survey, no hours (G6 gate) | ⚠️ the ad already promises open-for-survey; the page says not yet → Reply G4 uses the ad's hours; G6 is effectively answered by the team's own ad, but confirm once. |
+| "security gedung 1×24 jam" | 1x24 ×7, but page contradicts itself (building vs "Satpam Komplek Ruko") | not mentioned | = keep: echo "security gedung 1×24 jam" only if asked (the ad's own words). |
+
+**Reply G1: "Pickup-nya gratis?" (Garage-ad leads)**
+> Iya Kak, gratis pickup 1x sampai Rp150rb pakai GoBox/Lalamove 🙏 Bisa kami bantu pesankan, atau Kakak pesan sendiri lalu kami reimburse, dan tim Fab bantu loading di gudang.
+> Kalau barangnya banyak (misal sofa + kulkas + sepeda), kirim foto/list barangnya ya Kak, kami bantu cek perlu mobil apa.
+
+**Reply G2: "Muat nggak barang garasi saya?"**
+> Bisa Kak, semua unit tingginya 2m (bukan loker) 😊 Contoh: unit Small 3,8 m³ muat kira-kira 1 kulkas, 1 lemari, 1 sepeda, 1 rak + box-box kardus. Medium 7,6 m³ tambah kasur/sofa, Large 15,2 m³ muat sampai 2 kasur + sofa panjang + piano.
+> Barang di garasinya apa aja, Kak? Kami bantu pilihkan unitnya.
+
+**Reply G3: "Loadingnya gimana? Ada lift?"** *(team confirms first: is "depan pintu gudang" = the P6 parking deck in the W1 ads?)*
+> Gampang Kak, mobil / mobil box bisa parkir langsung di depan pintu gudang, nggak perlu naik-turun lift barang, dan ada troli 👍
+
+**Reply G4: "Bisa survey kapan?"**
+> Bisa setiap hari jam 09.00–19.00 WIB, termasuk Sabtu & Minggu Kak 😊 Mau survey hari apa? Nanti kami kirim share-location gudang Fab di ITC Kuningan Ambasador, Sudirman.
+
+**Rules for these replies:** use them only for chats that mention garasi/carport or the Garage ad (the team can tag "W52-Garage"); never add "termurah"; don't quote Medium/Large prices (1,3jt / 2,5jt come from the SizeGuide ad, not the page). Gates: G3 (loading spot), and once: the 150rb cap + survey hours are the team's own ad copy, so the team only confirms they still hold. No new ask: this ships with the script whenever the team adopts it.
