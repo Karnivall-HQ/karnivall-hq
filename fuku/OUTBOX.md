@@ -5,10 +5,10 @@
 
 ## Open
 
-- 🚀 **[WIN] 2026-12-26 07:01 · Criterion 1 holds and the leak fix held: 7d CPL 12/19–12/25 = Rp 72.7k ✅ vs 95k** (Rp 1,963,268 / 27 leads) *(calc)*. 12/25 (Christmas): Rp 401,424 / 3 leads / 185 LPV.
-  - ✅ Leads per visitor **27/832 = 3.25%**, the 2nd readout in a row over 2.5% (halves 3.04% / 3.28%) → the retro #9 gate is **held** *(calc)*.
-  - 📊 Day 3 of Markus's 12/22 build: 6 extra sets Rp 184k / 2 (3 days 390k / 7); **W52 Proven 3 days Rp 232k / 5 = 46.4k**; W1 got its **first lead** (AS6, Rp 6k); W1 ×7 3 days Rp 110k / 1. No set near a kill *(calc)*.
-  - 👉 12/27 stays ✅ even with 0 leads today (≈ 88.9k at 401k) *(calc)*. Criterion 2 ❌: 28% of the Rp 1M leg. W1 pooled read 12/30. Still no new ask; ask #1 (3 blank W1 texts) still unfixed.
+- 📊 **[REPORT] 2026-12-27 07:01 · Criterion 1 holds: 7d CPL 12/20–12/26 = Rp 75.5k ✅ vs 95k** (Rp 2,190,196 / 29 leads) at 31% of the Rp 1M leg *(calc)*. 12/26: Rp 456,866 / 5 leads / 159 LPV (highest BC spend since 12/17).
+  - ✅ Leads per visitor **29/878 = 3.30%**, 3rd readout in a row over 2.5% (halves 3.44% / 3.25%) *(calc)*.
+  - 📊 W52 Proven (Garage ad) again carries: 12/26 Rp 188k / 3; 4 days **Rp 420k / 8 = 52.5k** *(calc)*. ⚠️ W1 ×7 fading: 12/26 only Rp 15k (3.4% of BC), 4 days Rp 125k / 1 → the 12/30 read will be volume-limited, not a CPL verdict.
+  - 👉 12/28 stays ✅ with ≥ 1 lead today (1 lead → 93.8k at 457k spend; 0 leads → 97.6k ❌) *(calc)*; BC hasn't had a 0-lead day since 12/18, so no [RISK]. Weekly #8 tomorrow. Still no new ask; ask #1 unfixed (0 Markus edits since 12/25).
 
 ### Needs you (max 3, ranked)
 1. ❓ **[DECISION] 2026-12-23 07:01 · W1 went live last night (Markus, 23:44 WIB) with 3 ad texts still blank. Fix them today, while they've spent < Rp 3k?** W1-12: "Lokasi Baru: — Parkir Mobil Atas P6" → "Lokasi Baru: Mall ITC Kuningan — Parkir Mobil Atas P6"; W1-15: "di dalam — Parkir Mobil Atas P6" → "di dalam Mall ITC Kuningan — Parkir Mobil Atas P6"; W1-14: "di lokasi ke-2:!" → "di lokasi ke-2: Mall ITC Kuningan (Parkir Mobil Atas P6)!". (W1-08 was fixed ✅.) Day 0 is the cheapest moment: an edit later resets learning on spend already made. My recommendation: **yes**, today. Card: `fab_advertising/reports/2026-12-17_team_w1_adsets_read_card.md` (Stage 0).
@@ -90,6 +90,12 @@ _Ad-account asks: none open (W0 + both PEIKIRA asks resolved 12/04; PEIKIRA paus
 - **[FYI] 2026-11-05 · Questions only you can answer:** What is a lead worth for each business (close rate, deal value)? Which businesses does Karnivall run vs. serve as clients (Incess, Travell Fi, The North Case, GudangHub, Jinhe, Karnivall)? What is `fab_advertising/` (ad names use "FAB")?
 
 ## Resolved
+
+- 🚀 **[WIN] 2026-12-26 07:01 · Criterion 1 holds and the leak fix held: 7d CPL 12/19–12/25 = Rp 72.7k ✅ vs 95k** (Rp 1,963,268 / 27 leads) *(calc)*. 12/25 (Christmas): Rp 401,424 / 3 leads / 185 LPV.
+  - ✅ Leads per visitor **27/832 = 3.25%**, the 2nd readout in a row over 2.5% (halves 3.04% / 3.28%) → the retro #9 gate is **held** *(calc)*.
+  - 📊 Day 3 of Markus's 12/22 build: 6 extra sets Rp 184k / 2 (3 days 390k / 7); **W52 Proven 3 days Rp 232k / 5 = 46.4k**; W1 got its **first lead** (AS6, Rp 6k); W1 ×7 3 days Rp 110k / 1. No set near a kill *(calc)*.
+  - 👉 12/27 stays ✅ even with 0 leads today (≈ 88.9k at 401k) *(calc)*. Criterion 2 ❌: 28% of the Rp 1M leg. W1 pooled read 12/30. Still no new ask; ask #1 (3 blank W1 texts) still unfixed.
+  → **Superseded 12/27 07:01** by the 12/27 [REPORT]; 12/25 revised 401,424 → 401,849.
 
 - 🚀 **[WIN] 2026-12-25 07:01 · Criterion 1 is back: 7d CPL 12/18–12/24 = Rp 77.1k ✅ vs 95k** (Rp 1,849,308 / 24 leads) *(calc)*. 12/24 alone: **Rp 360,729 / 10 leads** (153 LPV), the best day since 12/09.
   - 📊 Half the 10 came from the new sets Markus switched on 12/22: **W52 Proven 4 leads on Rp 77.5k**, OldAkira005 1. The rest: Adset013 2, batch201 2, BC3-21 1. W1 ×7: Rp 28k / 0 (7.8% of BC; 2 days Rp 80k / 0, no kill near).

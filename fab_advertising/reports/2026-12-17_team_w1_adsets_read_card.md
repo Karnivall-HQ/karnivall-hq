@@ -60,11 +60,13 @@ BC 12/23 **Rp 337,068 / 2 leads / 119 LPV** (locked 336,720, rev. 12/25) vs 12/2
 | 12/23 | 52,384 / 0 / 8 | 15.6% | 87,962 / 0 / 18 | 196,374 / 2 (013 1, batch095 1) | OldAkira005 22,864 |
 | 12/24 | 28,113 / 0 / 5 | 7.8% | 118,142 / 5 / 38 (W52 Proven 77,535 / 4; OldAkira005 13,207 / 1) | 214,474 / 5 (013 93,921 / 2, batch201 2, BC3-21 1) | 013 93,921 · new: W52 Proven 77,535 (4 leads) |
 | 12/25 | 29,027 / 1 / 9 (AS6 PickupMuat 5,996 / 1) | 7.2% (day 3 ≥ 5% → not throttled) | 184,355 / 2 / 88 (W52 Proven 142,973 / 1; Fab Real 101 9,298 / 1) | 188,042 / 0 / 88 (013 74,831 / 0) | W52 Proven 142,973 (3-day 232,058 / 5 → no kill) |
-| 12/26–12/29 | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 12/26 | 15,446 / 0 / 8 | 3.4% (day 4 < 5%: delivery fading, volume-limited) | 253,617 / 4 / 90 (W52 Proven 187,997 / 3; OldAkira005 36,353 / 1) | 187,803 / 1 / 61 (013 75,149 / 1) | W52 Proven 187,997 (4-day 420,055 / 8 → no kill) |
+| 12/27–12/29 | ☐ | ☐ | ☐ | ☐ | ☐ |
 
 W1 per set 12/23: AS6 12,324 · AS3 10,876 · AS1 10,398 · AS5 7,567 · AS2 5,655 · AS7 3,417 · AS4 2,147. Extra: OldAkira005 22,864 · 102 21,209 · 103 18,380 · W52 Proven 11,550 · 101 10,447 · W52 Explore 3,512. All *(calc)* sums from the ad set rows.
 W1 per set 12/24: AS3 7,974 · AS6 7,950 · AS5 3,799 · AS2 3,109 · AS1 2,606 · AS7 1,821 · AS4 854 (2-day W1 pooled 80,497 / 0). Extra 12/24: W52 Proven 77,535 / 4 · OldAkira005 13,207 / 1 · 103 11,127 · 101 7,612 · 102 5,254 · W52 Explore 3,407. BC 12/24 = 361,131 / 10 / 153 LPV (locked 360,729 on 12/25, rev. 12/26).
-W1 per set 12/25: AS3 10,540 · AS1 7,209 · AS6 5,996 / 1 · AS2 2,015 · AS5 1,340 · AS7 1,206 · AS4 721 (3-day W1 pooled 109,524 / 1 *(calc)*). Extra 12/25: W52 Proven 142,973 / 1 · OldAkira005 18,826 · 101 9,298 / 1 · 103 6,082 · 102 3,996 · W52 Explore 3,180. BC 12/25 = 401,424 / 3 / 185 LPV (read 12/26 07:01).
+W1 per set 12/25: AS3 10,540 · AS1 7,209 · AS6 5,996 / 1 · AS2 2,015 · AS5 1,340 · AS7 1,206 · AS4 721 (3-day W1 pooled 109,524 / 1 *(calc)*). Extra 12/25: W52 Proven 142,973 / 1 · OldAkira005 18,826 · 101 9,298 / 1 · 103 6,082 · 102 3,996 · W52 Explore 3,180. BC 12/25 = 401,849 / 3 / 185 LPV (read 12/26 07:01 at 401,424, rev. 12/27).
+W1 per set 12/26: AS6 4,766 · AS3 3,951 · AS7 2,083 · AS1 2,031 · AS5 1,411 · AS2 955 · AS4 249 (4-day W1 pooled 124,970 / 1 → the 12/30 read cannot reach the 600k fail bar; read = volume-limited). Extra 12/26: W52 Proven 187,997 / 3 · OldAkira005 36,353 / 1 · 101 14,732 · 103 8,305 · 102 3,938 · W52 Explore 2,292. BC 12/26 = 456,866 / 5 / 159 LPV (read 12/27 07:01). All *(calc)*.
 
 ## Stage 0b: copy check of the 6 extra sets (2026-12-23 09:01 WIB, cloud; `ads_get_creatives` ×9 + 1 page curl, read-only)
 Page: https://fabwarehouses.com/sewa-gudang-self-storage-jakarta/ (scripts/styles stripped; counts = STATED site). 9 ads: W52 ×5 (Explore: AptMath, Reno · Proven: SizeGuide, Garage, Parents), Fab Real Ad101/102/103, OldAkira005 (existing post). **No blanks or broken find/replace anywhere** (unlike W1-12/14/15).
