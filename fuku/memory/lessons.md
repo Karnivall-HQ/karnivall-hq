@@ -16,3 +16,5 @@
 - 2026-11-05 · [env] The network is now Full (fbcdn.net and fabwarehouses.com are reachable from the cloud). **Rule:** if a site fails DNS again, note it under "Needs a local session" and don't retry other sites in the same run.
 - 2026-11-05 · [learning] Big doc sets: pdftotext → split across 3 parallel readers with a strict STATED/INFERRED/not-addressed template → spot-check key quotes → synthesize myself against real account data. **Rule:** reuse this for any knowledge upload.
 - **2026-12-05 · Pull base data before proposing a mission.** M-005 (dormant relaunch) sat as candidate #3 for a week on an assumed 'maybe a cheaper lead'; one 22-call read-only pull showed 20/22 accounts Rp 0 and both spenders above Fab's CPL. Rule: a candidate mission needs its key number pulled before it is written up.
+
+- **2026-12-28 · Connector outage on a readout day.** Rudi_MCP refused its sign-in at the weekly #8 readout. Rule: raise one [RISK] with the fix (re-authorize in claude.ai connectors), do the non-Meta rows (site snapshot), then retry silently each run; no repeat [RISK], no commit on a still-refused retry, never fill cells from earlier numbers.

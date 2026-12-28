@@ -5,6 +5,8 @@
 
 ## Open
 
+- ⚠️ **[RISK] 2026-12-28 07:01 · 🚧 I can't read the ad accounts: the Meta connector (Rudi_MCP) refused its sign-in.** So no 07:00 readout and no weekly #8 today (12/27 lock, 7d CPL, gate, Incess all unread). 👉 Fix: re-authorize **Rudi_MCP** in claude.ai → Settings → Connectors. I retry every hourly run and fill weekly #8 the first run it works. Only non-Meta row done: site still NOT MET (Pusat ×9, 800.000 ×1, akan launching ×1).
+
 - 📊 **[REPORT] 2026-12-27 07:01 · Criterion 1 holds: 7d CPL 12/20–12/26 = Rp 75.5k ✅ vs 95k** (Rp 2,190,196 / 29 leads) at 31% of the Rp 1M leg *(calc)*. 12/26: Rp 456,866 / 5 leads / 159 LPV (highest BC spend since 12/17).
   - ✅ Leads per visitor **29/878 = 3.30%**, 3rd readout in a row over 2.5% (halves 3.44% / 3.25%) *(calc)*.
   - 📊 W52 Proven (Garage ad) again carries: 12/26 Rp 188k / 3; 4 days **Rp 420k / 8 = 52.5k** *(calc)*. ⚠️ W1 ×7 fading: 12/26 only Rp 15k (3.4% of BC), 4 days Rp 125k / 1 → the 12/30 read will be volume-limited, not a CPL verdict.

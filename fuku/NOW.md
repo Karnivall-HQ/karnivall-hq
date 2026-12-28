@@ -1,8 +1,9 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-27 07:01 WIB (07:00 readout: 7d 75.5k ✅, gate 3.30% 3rd readout; W1 fading)_
+_Last updated: 2026-12-28 07:01 WIB (🚧 readout + weekly #8 NOT run: Rudi_MCP sign-in refused; site snapshot only)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
+- 🚧 **12/28 07:01: Meta read tools down** (Rudi_MCP connector refused its sign-in). 12/27 lock, 7d 12/21–12/27, weekly #8 all unfilled. Needs Alvian to re-authorize Rudi_MCP in claude.ai connector settings ([RISK] top of OUTBOX).
 - **M-001 (P0):** c1 ✅ 7d 12/20–12/26 BC Rp 2,190,196 / 29 = **75.5k** *(calc)*. 12/28: ✅ with ≥ 1 lead (457k: 97.6 / 93.8 / 90.3 / 87.1 / 84.1k; 3-day 407k: 95.6 / 91.9 … 82.4k) *(calc)*. No 0-lead BC day since 12/18 → no [RISK]. c2 ❌ 31% of Rp 1M.
 - **Gate held** (29/878 = 3.30%, 3rd readout; halves 3.44% / 3.25%). Stage-less rule still binds (asks #1–#3 unapplied > 3 days): no new staging/asks before weekly #8.
 - **12/22 build, day 4 (12/26):** 6 extra 253,617 / 4; W52 Proven `120255146035370572` 4-day 420,055 / 8 = 52.5k; W1 ×7 15,446 / 0 (3.4% → fading; 4-day 124,970 / 1 → 12/30 read is volume-limited) *(calc)*.
@@ -11,8 +12,8 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 
 ## Next actions (dated or triggered)
 1. **Every run:** check INBOX/OUTBOX for answers (asks #1–#3).
-2. **No further poll today** (next = 12/28 07:00).
-3. **12/28 07:00:** weekly #8 via the run sheet (fill ☐; groups by ID list, playbook E7) + daily readout.
+2. **Every run until done:** try one Rudi_MCP call; if it works, run weekly #8 (run sheet rows 1–9, 11–12; row 10 done 07:01) + 12/27 lock + §G 12/29 table. If still refused, exit with no commit (no repeat [RISK]).
+3. **12/29 07:00:** daily readout (incl. 12/27 + 12/28 locks if 12/28 never ran).
 4. **12/30 07:00:** W1 pooled 7-day read (12/23–12/29) vs rest of BC (keeper ≤ 95k AND ≤ rest × 1.2; fail > 113k on ≥ 600k); kill per set any readout (≥ 190k/0 or ≥ 285k/≤ 1).
 5. **Site "W1 W2 done" seen:** runbook top of `w1w2_lift_template.md`. **M-003 yes:** hand Alvian the §6b WA message.
 
