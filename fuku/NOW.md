@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-28 07:01 WIB (🚧 readout + weekly #8 NOT run: Rudi_MCP sign-in refused; site snapshot only)_
+_Last updated: 2026-12-30 15:01 WIB (🚧 Rudi_MCP still refused since 12/28; push sent to Alvian 12/30 15:01, don't re-notify; 12/28–12/30 readouts + W1 7-day read unrun)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -12,7 +12,7 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 
 ## Next actions (dated or triggered)
 1. **Every run:** check INBOX/OUTBOX for answers (asks #1–#3).
-2. **Every run until done:** try one Rudi_MCP call; if it works, run weekly #8 (run sheet rows 1–9, 11–12; row 10 done 07:01) + 12/27 lock + §G 12/29 table. If still refused, exit with no commit (no repeat [RISK]).
+2. **Every run until done:** try one Rudi_MCP call; if it works, run weekly #8 (run sheet rows 1–9, 11–12; row 10 done 07:01) + 12/27 lock + §G 12/29 table. If still refused, exit with no commit (no repeat [RISK], no repeat push: sent 12/30 15:01).
 3. **12/29 07:00:** daily readout (incl. 12/27 + 12/28 locks if 12/28 never ran).
 4. **12/30 07:00:** W1 pooled 7-day read (12/23–12/29) vs rest of BC (keeper ≤ 95k AND ≤ rest × 1.2; fail > 113k on ≥ 600k); kill per set any readout (≥ 190k/0 or ≥ 285k/≤ 1).
 5. **Site "W1 W2 done" seen:** runbook top of `w1w2_lift_template.md`. **M-003 yes:** hand Alvian the §6b WA message.
@@ -20,7 +20,7 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 ## Groundwork backlog (for quiet runs; must be useful even if no ask is ever applied)
 1. **Garage angle → M-002/creative playbook:** after the 12/30 read, if Garage holds (≥ 8 leads, CPL ≤ 95k), write it up as the carrying ad in `meta-creative-build.md` (pre-read in weekly #8 R2c).
 2. **Dec price/competitor scan refresh:** only if a copy claim needs it (the 11/28 scan stands).
-3. **WA sheet page re-check:** if still unsent on 12/30, re-curl the page against `2026-12-26_wa_script_handover.md` gates (750/800, akan launching, All-in); edit only on a change.
+3. **WA sheet page re-check:** re-curl weekly (next 01/06) against `2026-12-26_wa_script_handover.md` gates; edit only on a change.
 
 ## Standing facts
 - Re-scope or revised number → `fuku/bin/sweep.sh "<old>"` the same run. Pre-written text: re-pull every dated claim before pasting.
@@ -32,7 +32,7 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 - BC locks: 12/18 287866/0 (101 LPV) · 12/19 230363/3 (113) · 12/20 207846/4 (98) · 12/21 230278/2 (83) · 12/22 195158/3 (81) · 12/23 337068/2 (119) · 12/24 361131/10 (153, rev. 12/26) · 12/25 401849/3 (185, rev. 12/27) · 12/26 456866/5 (159).
 
 ## Open loops (current state, one line each)
-- Site (12/23 09:01 curl): Jakarta Pusat ×9, 800 ×1, "akan launching" ×1 → NOT MET since 11/27. Ask open since 11/13.
+- Site (12/30 15:01 curl): Jakarta Pusat ×9, 800 ×1, "akan launching" ×1 → NOT MET since 11/27. WA sheet gates unchanged → no edit (backlog #3 done). Ask open since 11/13.
 - 6 extra sets' copy: no blanks; W52 promises Medium/Large prices, pickup cap, hours the page lacks (card Stage 0b). Converting anyway. No ask.
 - W52 Proven = Garage ad only (99.3% of 232,306; 5 / 104 LPV = 4.8%); SizeGuide/Parents ~0 delivery; W52 Explore ~10k in 3 days *(calc)*.
 - 12/26 by group: W1 15,446/0/8 LPV · 6 extra 253,617/4/90 · rest 187,803/1/61 (013 75,149/1). Max set W52P 188k/3 → no kill. Card Stage 1.
