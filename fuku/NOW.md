@@ -1,5 +1,5 @@
 # NOW — Fuku's working memory
-_Last updated: 2026-12-30 15:01 WIB (🚧 Rudi_MCP still refused since 12/28; push sent to Alvian 12/30 15:01, don't re-notify; 12/28–12/30 readouts + W1 7-day read unrun)_
+_Last updated: 2027-01-02 09:01 WIB (🚧 Rudi_MCP still refused since 12/28; pushes sent 12/30 15:01 + 01/02 09:01 (retro #11), don't re-notify before ≈ 01/09; readouts 12/28→, weekly #8, W1 7-day read unrun)_
 _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `protocols/heartbeat.md` (quiet-run rule)._
 
 ## Current focus
@@ -12,9 +12,9 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 
 ## Next actions (dated or triggered)
 1. **Every run:** check INBOX/OUTBOX for answers (asks #1–#3).
-2. **Every run until done:** try one Rudi_MCP call; if it works, run weekly #8 (run sheet rows 1–9, 11–12; row 10 done 07:01) + 12/27 lock + §G 12/29 table. If still refused, exit with no commit (no repeat [RISK], no repeat push: sent 12/30 15:01).
-3. **12/29 07:00:** daily readout (incl. 12/27 + 12/28 locks if 12/28 never ran).
-4. **12/30 07:00:** W1 pooled 7-day read (12/23–12/29) vs rest of BC (keeper ≤ 95k AND ≤ rest × 1.2; fail > 113k on ≥ 600k); kill per set any readout (≥ 190k/0 or ≥ 285k/≤ 1).
+2. **Every run until done:** try one Rudi_MCP call. If still refused → exit, no commit. If it works → catch-up newest-first (`fuku-scripts-and-runbooks.md` § Connector outage): locks 12/27→yesterday + current 7d + gate + tomorrow's §G table → W1 pooled read 12/23–12/29 (keeper ≤ 95k AND ≤ rest × 1.2; fail > 113k on ≥ 600k; kills ≥ 190k/0 or ≥ 285k/≤ 1) → weekly #8 late if before 01/04, else fold into #9.
+3. **01/04 07:00:** weekly #9 (12/28–01/03) if Meta is back; skeleton from `reports/weekly/2026-12-28.md`.
+4. **On return:** re-cut ask #1 from fresh data (W1 ran 10+ days with blank texts; may be moot).
 5. **Site "W1 W2 done" seen:** runbook top of `w1w2_lift_template.md`. **M-003 yes:** hand Alvian the §6b WA message.
 
 ## Groundwork backlog (for quiet runs; must be useful even if no ask is ever applied)
@@ -37,4 +37,4 @@ _Rules: rewrite, never append. Max 45 lines. History lives in the journal. See `
 - W52 Proven = Garage ad only (99.3% of 232,306; 5 / 104 LPV = 4.8%); SizeGuide/Parents ~0 delivery; W52 Explore ~10k in 3 days *(calc)*.
 - 12/26 by group: W1 15,446/0/8 LPV · 6 extra 253,617/4/90 · rest 187,803/1/61 (013 75,149/1). Max set W52P 188k/3 → no kill. Card Stage 1.
 - WA script: team one-pager `fab_advertising/creatives/2026-12-26_wa_script_handover.md` (5 gates on top, M1–M3/A/B/G1–G4, never-say, lead log). Garage Replies G1–G4 added 12/26; flat "pickup gratis" (M1/Reply A) is for site-form leads only, Garage leads get the 150rb cap (G1).
-- Retro #10 done 12/26 (next ≈ 01/02). c2 waits on lead value (ask #3) or the W1 7-day read.
+- Retro #11 done 01/02 (next ≈ 01/09). c2 waits on lead value (ask #3) or the W1 7-day read.

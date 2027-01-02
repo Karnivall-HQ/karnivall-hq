@@ -19,6 +19,11 @@ Any time Fuku writes or changes a script in `fuku/bin/`, a runbook step in NOW.m
 
 - Step (retro #10): groups in pre-written reports are ID lists; after any build, re-check name-matched groups (see `meta-modelling-and-planning.md` E7).
 
+## Connector outage (retro #11, 2027-01-02; from lesson 12/28 + outage 12/28–01/02)
+- Day 1: one [RISK] with the fix (re-authorize the connector in claude.ai), do the non-Meta rows, then retry silently each run. A still-refused retry = no commit, never fill cells from earlier numbers.
+- While it stays down: at most one push per retro week (12/30, then 01/02 with the retro report). No repeat [RISK] entries.
+- Meta insights are historical: an outage costs timeliness, not data. On the first working run, catch up newest-first: (1) locks for every missed day + the current 7d CPL + gate; (2) dated reads over their original windows (W1 pooled 12/23–12/29); (3) weekly: before Monday 01/04 ship #8 as "late" (12/21–12/27); on/after 01/04 fold #8 into #9 (12/28–01/03) as the prior-week column. Skip superseded next-day §G tables; run only tomorrow's.
+
 ## Quality bar
 A run 5 days from now can paste the runbook command as written and get today-correct output, or a loud error.
 
@@ -26,4 +31,4 @@ A run 5 days from now can paste the runbook command as written and get today-cor
 - Building a new script for an ask that is still unapplied (see Evolving rule "stage less, unblock more"): only build when the next readout needs it.
 
 ## Last validated
-2026-12-26 (Retro #10: groups by ID) · 2026-12-12 (Retro #8: card branches verbatim) · 2026-11-28 (Retro #6, from 6 lessons 11/23–11/28) · M-001 (`c1_closeout.py`, `bc_ladder_read.py`, `w1w2_read.py`, 11/30 weekly run sheet).
+2027-01-02 (Retro #11: connector outage) · 2026-12-26 (Retro #10: groups by ID) · 2026-12-12 (Retro #8: card branches verbatim) · 2026-11-28 (Retro #6, from 6 lessons 11/23–11/28) · M-001 (`c1_closeout.py`, `bc_ladder_read.py`, `w1w2_read.py`, 11/30 weekly run sheet).

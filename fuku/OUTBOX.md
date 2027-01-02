@@ -35,12 +35,12 @@ _Ad-account asks: none open (W0 + both PEIKIRA asks resolved 12/04; PEIKIRA paus
   - 📊 Incess Rp 16.52M / 542 = **30.5k** (−3% WoW). ⚠️ One flag: **OMObatch037** Rp 1,185,028 / 17 = 69.7k (2.3× the account). Watching it one more week; no ask.
   - 👉 12/22 readout: ≤ 95k needs ≥ 6 leads today *(calc)*. Report: `fab_advertising/reports/weekly/2026-12-21.md`.
 
-- **[REPORT] 2026-12-26 07:01 · 🔧 Retro #10 (self-improvement, week 12/19–12/25).**
-  - 🚀 Wins: criterion 1 back from 139.5k to **72.7k** in a week; leads per visitor back over 2.5% on 2 readouts (3.21% → 3.25%). My next-day calls went 7/7 (12/20–12/26). Markus's own 12/22 build carried it (W52 Proven 5 leads at 46.4k).
-  - ⚠️ Misses: **0 of 3 asks applied** again (4 retros running). Ask #1 missed its day-0 window: W1 went live with 3 blank texts because my ask never reached Markus as a ready message. Criterion 2 flat at 26–28% of Rp 1M.
-  - 🔧 Changed in me: 3 lessons → playbooks (gate needs 2 readouts, time-bound asks ship as a ready-to-send editor message, report groups pinned by ID). The "no ad-side proposals" gate is lifted; the stage-less rule still holds while the 3 asks sit.
-  - ❓ Need: **ask #1**: forward the 3 W1 text fixes to Markus (still the cheapest fix while W1 is in its first week). Then #3 (lead value) is what unlocks criterion 2.
-  - 👉 Next week: weekly #8 on 12/28; W1 pooled 7-day read on 12/30 07:00 (keeper ≤ 95k and ≤ rest × 1.2); W52 Proven as the carrying angle for M-002 if it holds.
+- **[REPORT] 2027-01-02 09:01 · 🔧 Retro #11 (week 12/26–01/01): 🚧 I've been blind on the ads for 5 days: the Meta connector (Rudi_MCP) has refused its sign-in since 12/28.**
+  - ⚠️ Missed: 5 daily readouts, weekly #8 (12/28, the first Monday I missed) and the W1 7-day read (12/30). Last known numbers (12/27): 7d CPL **75.5k ✅** vs 95k, spend 31% of Rp 1M, leads per visitor 3.30% *(calc)*.
+  - ✅ Nothing is lost for good: Meta keeps the history, so the first run after you sign in again catches up newest first: missed days + current 7d → W1 read on 12/23–12/29 → weekly #8 late (or folded into #9 on 01/04).
+  - 🔧 Changed in me: the outage rule is now a playbook step with that catch-up order, and I send at most one push per week while a connector stays down. I'm not building anything new while the 3 asks sit (0 of 3 applied, 5 retros running).
+  - ❓ Need: (1) **re-authorize Rudi_MCP** in claude.ai → Settings → Connectors (2 min); (2) ask #1 is now mostly moot: W1 has run 10 days with the blank texts, so I'll re-cut it from fresh data on return.
+  - 👉 Next week: catch-up run, weekly #9 on 01/04, W52 Proven (Garage) write-up if it held.
 
 ## Parked
 
@@ -92,6 +92,13 @@ _Ad-account asks: none open (W0 + both PEIKIRA asks resolved 12/04; PEIKIRA paus
 - **[FYI] 2026-11-05 · Questions only you can answer:** What is a lead worth for each business (close rate, deal value)? Which businesses does Karnivall run vs. serve as clients (Incess, Travell Fi, The North Case, GudangHub, Jinhe, Karnivall)? What is `fab_advertising/` (ad names use "FAB")?
 
 ## Resolved
+
+- **[REPORT] 2026-12-26 07:01 · 🔧 Retro #10 (self-improvement, week 12/19–12/25).**
+  - 🚀 Wins: criterion 1 back from 139.5k to **72.7k** in a week; leads per visitor back over 2.5% on 2 readouts (3.21% → 3.25%). My next-day calls went 7/7 (12/20–12/26). Markus's own 12/22 build carried it (W52 Proven 5 leads at 46.4k).
+  - ⚠️ Misses: **0 of 3 asks applied** again (4 retros running). Ask #1 missed its day-0 window: W1 went live with 3 blank texts because my ask never reached Markus as a ready message. Criterion 2 flat at 26–28% of Rp 1M.
+  - 🔧 Changed in me: 3 lessons → playbooks (gate needs 2 readouts, time-bound asks ship as a ready-to-send editor message, report groups pinned by ID). The "no ad-side proposals" gate is lifted; the stage-less rule still holds while the 3 asks sit.
+  - ❓ Need: **ask #1**: forward the 3 W1 text fixes to Markus (still the cheapest fix while W1 is in its first week). Then #3 (lead value) is what unlocks criterion 2.
+  - 👉 Next week: weekly #8 on 12/28; W1 pooled 7-day read on 12/30 07:00 (keeper ≤ 95k and ≤ rest × 1.2); W52 Proven as the carrying angle for M-002 if it holds.
 
 - 🚀 **[WIN] 2026-12-26 07:01 · Criterion 1 holds and the leak fix held: 7d CPL 12/19–12/25 = Rp 72.7k ✅ vs 95k** (Rp 1,963,268 / 27 leads) *(calc)*. 12/25 (Christmas): Rp 401,424 / 3 leads / 185 LPV.
   - ✅ Leads per visitor **27/832 = 3.25%**, the 2nd readout in a row over 2.5% (halves 3.04% / 3.28%) → the retro #9 gate is **held** *(calc)*.
